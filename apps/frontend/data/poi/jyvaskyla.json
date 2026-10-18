@@ -1,6 +1,6 @@
 {
   "city": "jyvaskyla",
-  "generatedAt": "2026-10-11T10:02:26.289Z",
+  "generatedAt": "2026-10-18T08:04:10.073Z",
   "categories": {
     "toilets": {
       "count": 39,
@@ -39,11 +39,11 @@
         },
         {
           "id": "node/3540766344",
-          "name": "Kirjaston yleisövessa",
           "lat": 62.238832,
           "lon": 25.74288,
           "wheelchair": "limited",
-          "fee": "yes"
+          "fee": "no",
+          "context": "Pääkirjasto"
         },
         {
           "id": "node/12463216767",
@@ -128,12 +128,12 @@
         }
       ],
       "stats": {
-        "free": 13,
-        "paid": 4,
+        "free": 14,
+        "paid": 3,
         "stepFree": 9,
         "partlyStepFree": 4
       },
-      "updatedAt": "2026-10-11T10:02:03.867Z"
+      "updatedAt": "2026-10-18T08:03:50.824Z"
     },
     "drinking-water": {
       "count": 9,
@@ -177,7 +177,7 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:05.392Z"
+      "updatedAt": "2026-10-18T08:03:52.357Z"
     },
     "playgrounds": {
       "count": 226,
@@ -203,6 +203,13 @@
           "wheelchair": "yes"
         },
         {
+          "id": "way/959822388",
+          "name": "Aatoksenpuisto",
+          "lat": 62.24992,
+          "lon": 25.738696,
+          "address": "Aatoksenkatu 26"
+        },
+        {
           "id": "way/840919784",
           "name": "Kankaanpuiston metsäleikkipaikka",
           "lat": 62.250309,
@@ -216,21 +223,17 @@
           "address": "Paperitehtaankatu 2A"
         },
         {
+          "id": "way/1564881254",
+          "name": "Viitaniemen liikennepuisto",
+          "lat": 62.252133,
+          "lon": 25.737664
+        },
+        {
           "id": "way/110097730",
           "name": "Eilan puisto",
           "lat": 62.250688,
           "lon": 25.73223,
           "address": "Tiedepolku 5"
-        },
-        {
-          "id": "way/10810271",
-          "name": "Viitaniemen liikennepuisto",
-          "lat": 62.252512,
-          "lon": 25.737067,
-          "address": "Eeronkatu 11",
-          "openingHours": "Jun 8-Aug 10: Mo-Sa 09:00-17:00",
-          "wheelchair": "yes",
-          "fee": "no"
         },
         {
           "id": "way/509030105",
@@ -367,24 +370,18 @@
           "name": "Mankolan koulun pihan leikkialue",
           "lat": 62.268533,
           "lon": 25.725134
-        },
-        {
-          "id": "way/581501940",
-          "name": "Mankolan koulun leikkialue",
-          "lat": 62.26836,
-          "lon": 25.723979
         }
       ],
       "stats": {
-        "free": 1,
+        "free": 0,
         "paid": 0,
-        "stepFree": 2,
+        "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:06.417Z"
+      "updatedAt": "2026-10-18T08:03:53.085Z"
     },
     "parking": {
-      "count": 1098,
+      "count": 1103,
       "pois": [
         {
           "id": "node/8238090674",
@@ -413,8 +410,8 @@
         {
           "id": "node/360798885",
           "name": "P-Tori",
-          "lat": 62.244306,
-          "lon": 25.745329,
+          "lat": 62.244349,
+          "lon": 25.745184,
           "fee": "yes"
         },
         {
@@ -561,12 +558,12 @@
         }
       ],
       "stats": {
-        "free": 332,
-        "paid": 49,
+        "free": 333,
+        "paid": 46,
         "stepFree": 8,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:07.454Z"
+      "updatedAt": "2026-10-18T08:03:53.819Z"
     },
     "charging-stations": {
       "count": 20,
@@ -668,7 +665,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:07.910Z"
+      "updatedAt": "2026-10-18T08:03:54.263Z"
     },
     "gas-stations": {
       "count": 31,
@@ -900,7 +897,7 @@
         "stepFree": 5,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:08.432Z"
+      "updatedAt": "2026-10-18T08:03:54.768Z"
     },
     "ice-cream": {
       "count": 2,
@@ -924,7 +921,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:08.949Z"
+      "updatedAt": "2026-10-18T08:03:55.205Z"
     },
     "dog-parks": {
       "count": 6,
@@ -965,10 +962,10 @@
         "stepFree": 2,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-11T10:02:09.382Z"
+      "updatedAt": "2026-10-18T08:03:55.595Z"
     },
     "picnic-spots": {
-      "count": 47,
+      "count": 51,
       "pois": [
         {
           "id": "node/2150437019",
@@ -995,7 +992,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:10.389Z"
+      "updatedAt": "2026-10-18T08:03:56.602Z"
     },
     "viewpoints": {
       "count": 38,
@@ -1054,7 +1051,7 @@
         "stepFree": 4,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-11T10:02:10.955Z"
+      "updatedAt": "2026-10-18T08:03:57.154Z"
     },
     "beaches": {
       "count": 41,
@@ -1213,10 +1210,10 @@
         "stepFree": 0,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-11T10:02:11.483Z"
+      "updatedAt": "2026-10-18T08:03:57.597Z"
     },
     "atms": {
-      "count": 27,
+      "count": 28,
       "pois": [
         {
           "id": "node/300433665",
@@ -1224,6 +1221,14 @@
           "lat": 62.242423,
           "lon": 25.747142,
           "wheelchair": "no"
+        },
+        {
+          "id": "node/459518197",
+          "name": "OP, Kauppakatu",
+          "lat": 62.242404,
+          "lon": 25.747291,
+          "address": "Kauppakatu 22",
+          "wheelchair": "yes"
         },
         {
           "id": "node/3398913637",
@@ -1277,10 +1282,10 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 6,
+        "stepFree": 7,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:12.003Z"
+      "updatedAt": "2026-10-18T08:03:58.102Z"
     },
     "post-boxes": {
       "count": 50,
@@ -1472,7 +1477,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:13.017Z"
+      "updatedAt": "2026-10-18T08:03:59.033Z"
     },
     "recycling": {
       "count": 120,
@@ -1678,7 +1683,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:14.916Z"
+      "updatedAt": "2026-10-18T08:04:00.635Z"
     },
     "luggage-storage": {
       "count": 0,
@@ -1689,7 +1694,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:15.497Z"
+      "updatedAt": "2026-10-18T08:04:00.964Z"
     },
     "libraries": {
       "count": 14,
@@ -1700,7 +1705,7 @@
           "lat": 62.238763,
           "lon": 25.742673,
           "address": "Vapaudenkatu 39 - 41-41",
-          "openingHours": "Mo-Fr 08:00-20:00; Sa 10:00-16:00; Su 12:00-16:00",
+          "openingHours": "Mo-Fr 08:00-20:00; Sa 10:00-16:00; Su 12:00-16:00 \"vain 1. kerros\"",
           "wheelchair": "limited"
         },
         {
@@ -1802,7 +1807,7 @@
         "stepFree": 3,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-10-11T10:02:16.336Z"
+      "updatedAt": "2026-10-18T08:04:01.402Z"
     },
     "outdoor-gyms": {
       "count": 30,
@@ -1863,7 +1868,7 @@
         "stepFree": 2,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-11T10:02:17.257Z"
+      "updatedAt": "2026-10-18T08:04:02.223Z"
     },
     "camp-sites": {
       "count": 6,
@@ -1884,7 +1889,7 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:17.777Z"
+      "updatedAt": "2026-10-18T08:04:02.642Z"
     },
     "shelters": {
       "count": 17,
@@ -1944,7 +1949,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:19.496Z"
+      "updatedAt": "2026-10-18T08:04:04.025Z"
     },
     "rest-areas": {
       "count": 0,
@@ -1955,7 +1960,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:19.967Z"
+      "updatedAt": "2026-10-18T08:04:04.447Z"
     },
     "dump-stations": {
       "count": 1,
@@ -1966,7 +1971,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:20.403Z"
+      "updatedAt": "2026-10-18T08:04:04.782Z"
     },
     "post-offices": {
       "count": 1,
@@ -1985,7 +1990,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:20.865Z"
+      "updatedAt": "2026-10-18T08:04:05.183Z"
     },
     "showers": {
       "count": 1,
@@ -1996,7 +2001,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:21.297Z"
+      "updatedAt": "2026-10-18T08:04:05.521Z"
     },
     "fireplaces": {
       "count": 38,
@@ -2044,7 +2049,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:22.528Z"
+      "updatedAt": "2026-10-18T08:04:06.562Z"
     },
     "bicycle-repair": {
       "count": 4,
@@ -2055,10 +2060,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:23.777Z"
+      "updatedAt": "2026-10-18T08:04:07.695Z"
     },
     "benches": {
-      "count": 497,
+      "count": 504,
       "pois": [
         {
           "id": "node/8088231536",
@@ -2163,10 +2168,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:24.848Z"
+      "updatedAt": "2026-10-18T08:04:08.659Z"
     },
     "trash-bins": {
-      "count": 189,
+      "count": 191,
       "pois": [
         {
           "id": "node/5060848792",
@@ -2289,6 +2294,12 @@
           "street": "Martti Korpilahden polku"
         },
         {
+          "id": "node/14248063174",
+          "lat": 62.252738,
+          "lon": 25.737347,
+          "street": "Eeronkatu"
+        },
+        {
           "id": "node/13797777503",
           "lat": 62.254803,
           "lon": 25.753311,
@@ -2329,18 +2340,6 @@
           "lat": 62.226327,
           "lon": 25.770551,
           "street": "Kolmospesänkatu"
-        },
-        {
-          "id": "node/697014738",
-          "lat": 62.226218,
-          "lon": 25.771179,
-          "street": "Tahkonkaari"
-        },
-        {
-          "id": "node/8013800852",
-          "lat": 62.244135,
-          "lon": 25.704855,
-          "street": "Laajavuorentie"
         }
       ],
       "stats": {
@@ -2349,7 +2348,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-11T10:02:26.188Z"
+      "updatedAt": "2026-10-18T08:04:09.972Z"
     }
   }
 }

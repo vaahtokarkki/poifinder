@@ -1,9 +1,9 @@
 {
   "city": "ghent",
-  "generatedAt": "2026-10-18T08:26:24.213Z",
+  "generatedAt": "2026-10-25T08:51:29.298Z",
   "categories": {
     "toilets": {
-      "count": 150,
+      "count": 158,
       "pois": [
         {
           "id": "node/12531851955",
@@ -49,6 +49,14 @@
           "lat": 51.062241,
           "lon": 3.720293,
           "context": "H"
+        },
+        {
+          "id": "node/14253213981",
+          "lat": 51.045675,
+          "lon": 3.715609,
+          "wheelchair": "yes",
+          "fee": "no",
+          "context": "Klinisch en Poliklinisch Instituut"
         },
         {
           "id": "way/104385257",
@@ -146,6 +154,7 @@
           "id": "node/1972625268",
           "lat": 51.035992,
           "lon": 3.710866,
+          "openingHours": "Mo-Su 06:30-22:00",
           "wheelchair": "yes",
           "fee": "yes",
           "context": "Gent-Sint-Pieters"
@@ -154,6 +163,7 @@
           "id": "node/10960391160",
           "lat": 51.034933,
           "lon": 3.722628,
+          "fee": "no",
           "context": "Victoria hall L8"
         },
         {
@@ -199,9 +209,9 @@
         }
       ],
       "stats": {
-        "free": 94,
+        "free": 105,
         "paid": 4,
-        "stepFree": 28,
+        "stepFree": 29,
         "partlyStepFree": 4
       },
       "near": [
@@ -233,10 +243,10 @@
           "lon": 3.720861
         }
       ],
-      "updatedAt": "2026-10-18T08:26:00.346Z"
+      "updatedAt": "2026-10-25T08:51:04.381Z"
     },
     "drinking-water": {
-      "count": 34,
+      "count": 37,
       "pois": [
         {
           "id": "node/7989720906",
@@ -416,10 +426,10 @@
           "lon": 3.72637
         }
       ],
-      "updatedAt": "2026-10-18T08:26:03.191Z"
+      "updatedAt": "2026-10-25T08:51:06.524Z"
     },
     "playgrounds": {
-      "count": 257,
+      "count": 259,
       "pois": [
         {
           "id": "way/232872153",
@@ -614,10 +624,10 @@
         "stepFree": 2,
         "partlyStepFree": 4
       },
-      "updatedAt": "2026-10-18T08:26:04.106Z"
+      "updatedAt": "2026-10-25T08:51:07.643Z"
     },
     "parking": {
-      "count": 1843,
+      "count": 1845,
       "pois": [
         {
           "id": "node/310469809",
@@ -835,15 +845,15 @@
         }
       ],
       "stats": {
-        "free": 256,
-        "paid": 225,
+        "free": 264,
+        "paid": 315,
         "stepFree": 19,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-10-18T08:26:05.051Z"
+      "updatedAt": "2026-10-25T08:51:08.869Z"
     },
     "charging-stations": {
-      "count": 610,
+      "count": 621,
       "pois": [
         {
           "id": "node/8845957893",
@@ -859,21 +869,6 @@
           "lat": 51.036251,
           "lon": 3.714994,
           "openingHours": "24/7",
-          "fee": "yes"
-        },
-        {
-          "id": "node/11947095892",
-          "name": "Tuinwijklaan 24",
-          "lat": 51.03223,
-          "lon": 3.71132,
-          "openingHours": "24/7",
-          "fee": "yes"
-        },
-        {
-          "id": "node/11497574820",
-          "name": "Tuinwijklaan 20",
-          "lat": 51.032187,
-          "lon": 3.711517,
           "fee": "yes"
         },
         {
@@ -963,12 +958,12 @@
         }
       ],
       "stats": {
-        "free": 8,
-        "paid": 331,
+        "free": 9,
+        "paid": 336,
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:05.549Z"
+      "updatedAt": "2026-10-25T08:51:09.445Z"
     },
     "gas-stations": {
       "count": 70,
@@ -1065,7 +1060,8 @@
           "name": "DATS 24 Gent Wiedauwkaai",
           "lat": 51.086491,
           "lon": 3.725133,
-          "address": "Wiedauwkaai 104"
+          "address": "Wiedauwkaai 104",
+          "openingHours": "Mo-Su,PH 00:00-24:00"
         },
         {
           "id": "node/7086308563",
@@ -1136,6 +1132,13 @@
           "openingHours": "24/7"
         },
         {
+          "id": "node/260451360",
+          "name": "Maes",
+          "lat": 51.032835,
+          "lon": 3.804134,
+          "address": "Laarnebaan 1"
+        },
+        {
           "id": "way/318080802",
           "name": "G&V",
           "lat": 51.109192,
@@ -1147,14 +1150,6 @@
           "lat": 50.988696,
           "lon": 3.746187,
           "address": "Hundelgemsesteenweg 742"
-        },
-        {
-          "id": "node/7091253335",
-          "name": "Maes",
-          "lat": 50.995892,
-          "lon": 3.658345,
-          "address": "Baron de Gieylaan 103",
-          "openingHours": "24/7"
         },
         {
           "id": "node/706673731",
@@ -1170,7 +1165,7 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:06.282Z"
+      "updatedAt": "2026-10-25T08:51:10.111Z"
     },
     "ice-cream": {
       "count": 20,
@@ -1325,7 +1320,7 @@
         "stepFree": 2,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:26:07.250Z"
+      "updatedAt": "2026-10-25T08:51:10.761Z"
     },
     "dog-parks": {
       "count": 33,
@@ -1333,13 +1328,13 @@
       "stats": {
         "free": 1,
         "paid": 0,
-        "stepFree": 7,
+        "stepFree": 8,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:26:07.943Z"
+      "updatedAt": "2026-10-25T08:51:11.281Z"
     },
     "picnic-spots": {
-      "count": 479,
+      "count": 478,
       "pois": [
         {
           "id": "node/2225073609",
@@ -1360,10 +1355,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:09.302Z"
+      "updatedAt": "2026-10-25T08:51:12.510Z"
     },
     "viewpoints": {
-      "count": 28,
+      "count": 29,
       "pois": [
         {
           "id": "way/461398127",
@@ -1392,7 +1387,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:10.022Z"
+      "updatedAt": "2026-10-25T08:51:13.158Z"
     },
     "beaches": {
       "count": 13,
@@ -1416,10 +1411,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:10.524Z"
+      "updatedAt": "2026-10-25T08:51:13.732Z"
     },
     "atms": {
-      "count": 74,
+      "count": 73,
       "pois": [
         {
           "id": "way/493993669",
@@ -1544,10 +1539,10 @@
         "stepFree": 9,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:11.042Z"
+      "updatedAt": "2026-10-25T08:51:14.390Z"
     },
     "post-boxes": {
-      "count": 144,
+      "count": 142,
       "pois": [
         {
           "id": "node/12913394143",
@@ -1736,10 +1731,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:12.018Z"
+      "updatedAt": "2026-10-25T08:51:15.589Z"
     },
     "recycling": {
-      "count": 256,
+      "count": 259,
       "pois": [
         {
           "id": "way/238668698",
@@ -1804,6 +1799,12 @@
           "address": "Bilksken 1"
         },
         {
+          "id": "node/14253126996",
+          "lat": 51.049284,
+          "lon": 3.721135,
+          "street": "Koophandelsplein"
+        },
+        {
           "id": "node/14225274163",
           "lat": 51.060965,
           "lon": 3.721419,
@@ -1823,8 +1824,8 @@
         },
         {
           "id": "node/13661657820",
-          "lat": 51.045956,
-          "lon": 3.716213,
+          "lat": 51.045902,
+          "lon": 3.716158,
           "street": "Bijlokehof"
         },
         {
@@ -1923,12 +1924,6 @@
           "lon": 3.693647,
           "openingHours": "24/7",
           "street": "Zesseptemberlaan"
-        },
-        {
-          "id": "node/13910495700",
-          "lat": 51.03969,
-          "lon": 3.723098,
-          "street": "Charles de Kerchovelaan"
         }
       ],
       "stats": {
@@ -1937,10 +1932,10 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:13.508Z"
+      "updatedAt": "2026-10-25T08:51:17.346Z"
     },
     "luggage-storage": {
-      "count": 2,
+      "count": 4,
       "pois": [],
       "stats": {
         "free": 0,
@@ -1948,7 +1943,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:13.994Z"
+      "updatedAt": "2026-10-25T08:51:17.843Z"
     },
     "libraries": {
       "count": 131,
@@ -2002,7 +1997,7 @@
           "name": "Kunstenbibliotheek",
           "lat": 51.043583,
           "lon": 3.718125,
-          "address": "Godshuizenlaan 2a",
+          "address": "Godshuizenlaan 2A",
           "openingHours": "Mo-We 09:00-18:00; Th 09:00-20:00; Fr 09:00-16:00"
         },
         {
@@ -2164,7 +2159,7 @@
         "stepFree": 9,
         "partlyStepFree": 3
       },
-      "updatedAt": "2026-10-18T08:26:14.506Z"
+      "updatedAt": "2026-10-25T08:51:18.444Z"
     },
     "outdoor-gyms": {
       "count": 36,
@@ -2189,7 +2184,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:15.359Z"
+      "updatedAt": "2026-10-25T08:51:19.420Z"
     },
     "camp-sites": {
       "count": 3,
@@ -2215,7 +2210,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:15.854Z"
+      "updatedAt": "2026-10-25T08:51:20.001Z"
     },
     "shelters": {
       "count": 8,
@@ -2263,10 +2258,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:17.409Z"
+      "updatedAt": "2026-10-25T08:51:21.682Z"
     },
     "rest-areas": {
-      "count": 5,
+      "count": 4,
       "pois": [
         {
           "id": "way/851905492",
@@ -2301,7 +2296,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:17.916Z"
+      "updatedAt": "2026-10-25T08:51:22.202Z"
     },
     "dump-stations": {
       "count": 1,
@@ -2312,7 +2307,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:18.269Z"
+      "updatedAt": "2026-10-25T08:51:22.621Z"
     },
     "post-offices": {
       "count": 13,
@@ -2405,7 +2400,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:18.722Z"
+      "updatedAt": "2026-10-25T08:51:23.153Z"
     },
     "showers": {
       "count": 10,
@@ -2416,7 +2411,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:19.055Z"
+      "updatedAt": "2026-10-25T08:51:23.622Z"
     },
     "fireplaces": {
       "count": 2,
@@ -2427,7 +2422,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:20.274Z"
+      "updatedAt": "2026-10-25T08:51:24.747Z"
     },
     "air-pumps": {
       "count": 0,
@@ -2435,7 +2430,7 @@
       "updatedAt": "2026-08-17T04:04:03.103Z"
     },
     "benches": {
-      "count": 2413,
+      "count": 2412,
       "pois": [
         {
           "id": "node/9579027933",
@@ -2558,6 +2553,12 @@
           "street": "Twaalfkameren"
         },
         {
+          "id": "node/14255119982",
+          "lat": 51.050775,
+          "lon": 3.713422,
+          "street": "Papegaaistraat"
+        },
+        {
           "id": "node/12156265305",
           "lat": 51.050203,
           "lon": 3.71983,
@@ -2610,12 +2611,6 @@
           "lat": 51.052336,
           "lon": 3.725025,
           "street": "Kalandestraat"
-        },
-        {
-          "id": "node/13175361205",
-          "lat": 51.053815,
-          "lon": 3.709096,
-          "street": "Coupure Links"
         }
       ],
       "stats": {
@@ -2624,7 +2619,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:22.630Z"
+      "updatedAt": "2026-10-25T08:51:27.605Z"
     },
     "compressed-air": {
       "count": 0,
@@ -2632,7 +2627,7 @@
       "updatedAt": "2026-08-18T03:58:16.766Z"
     },
     "bicycle-repair": {
-      "count": 51,
+      "count": 52,
       "pois": [
         {
           "id": "node/8558424246",
@@ -2683,8 +2678,8 @@
         },
         {
           "id": "node/8164544846",
-          "lat": 51.048336,
-          "lon": 3.728837,
+          "lat": 51.048327,
+          "lon": 3.72882,
           "openingHours": "24/7",
           "fee": "no",
           "street": "Miriam Makebaplein"
@@ -2717,8 +2712,8 @@
         },
         {
           "id": "node/9738238723",
-          "lat": 51.04276,
-          "lon": 3.727361,
+          "lat": 51.042723,
+          "lon": 3.72759,
           "openingHours": "24/7",
           "street": "Tweekerkenstraat"
         },
@@ -2852,10 +2847,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:21.590Z"
+      "updatedAt": "2026-10-25T08:51:26.348Z"
     },
     "trash-bins": {
-      "count": 1090,
+      "count": 1096,
       "pois": [
         {
           "id": "node/6933061285",
@@ -3044,7 +3039,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:26:24.112Z"
+      "updatedAt": "2026-10-25T08:51:29.197Z"
     }
   }
 }

@@ -1,9 +1,9 @@
 {
   "city": "espoo",
-  "generatedAt": "2026-10-18T08:02:15.617Z",
+  "generatedAt": "2026-10-25T08:24:01.050Z",
   "categories": {
     "toilets": {
-      "count": 66,
+      "count": 67,
       "pois": [
         {
           "id": "node/13338295686",
@@ -37,6 +37,13 @@
           "lat": 60.209834,
           "lon": 24.651749,
           "context": "Espoon toimituskappeli"
+        },
+        {
+          "id": "node/14289315937",
+          "lat": 60.205783,
+          "lon": 24.644442,
+          "fee": "no",
+          "context": "Espoon siunauskappeli"
         },
         {
           "id": "node/5819801155",
@@ -142,12 +149,12 @@
         }
       ],
       "stats": {
-        "free": 32,
+        "free": 33,
         "paid": 0,
         "stepFree": 16,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:01:53.934Z"
+      "updatedAt": "2026-10-25T08:23:31.638Z"
     },
     "drinking-water": {
       "count": 22,
@@ -316,17 +323,11 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:01:55.655Z"
+      "updatedAt": "2026-10-25T08:23:34.263Z"
     },
     "playgrounds": {
-      "count": 451,
+      "count": 463,
       "pois": [
-        {
-          "id": "way/1256875799",
-          "name": "Lakelanpuiston leikkipaikka",
-          "lat": 60.207002,
-          "lon": 24.657332
-        },
         {
           "id": "relation/19705631",
           "name": "Entressen leikkipaikka",
@@ -426,9 +427,11 @@
         },
         {
           "id": "way/25036565",
-          "name": "Hösmärinniityn leikkipaikka",
-          "lat": 60.197806,
-          "lon": 24.677477
+          "name": "Ankkapuisto",
+          "lat": 60.197801,
+          "lon": 24.677489,
+          "address": "Hösmärinahde 3",
+          "openingHours": "24/7"
         },
         {
           "id": "way/659776449",
@@ -503,6 +506,12 @@
           "name": "Rusakkopuiston leikkipaikka",
           "lat": 60.224936,
           "lon": 24.700412
+        },
+        {
+          "id": "way/84403237",
+          "name": "Puuhkalakinpuiston leikkipaikka",
+          "lat": 60.195322,
+          "lon": 24.596905
         }
       ],
       "stats": {
@@ -511,10 +520,10 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:01:56.581Z"
+      "updatedAt": "2026-10-25T08:23:35.695Z"
     },
     "parking": {
-      "count": 1709,
+      "count": 1705,
       "pois": [
         {
           "id": "way/24366789",
@@ -553,7 +562,8 @@
           "name": "Suviniityn pysäköinti 1",
           "lat": 60.205662,
           "lon": 24.664315,
-          "address": "Suviniitynkatu 2"
+          "address": "Suviniitynkatu 2",
+          "fee": "yes"
         },
         {
           "id": "relation/20102434",
@@ -643,8 +653,8 @@
         {
           "id": "way/488118497",
           "name": "Espoonlahden pysäköintialue",
-          "lat": 60.180738,
-          "lon": 24.574151,
+          "lat": 60.180755,
+          "lon": 24.574259,
           "openingHours": "24/7"
         },
         {
@@ -739,12 +749,12 @@
         }
       ],
       "stats": {
-        "free": 519,
-        "paid": 27,
+        "free": 517,
+        "paid": 28,
         "stepFree": 6,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:01:57.536Z"
+      "updatedAt": "2026-10-25T08:23:37.338Z"
     },
     "charging-stations": {
       "count": 55,
@@ -804,8 +814,8 @@
         {
           "id": "node/9347611264",
           "name": "ABC-lataus S-market Nöykkiö",
-          "lat": 60.168551,
-          "lon": 24.662361,
+          "lat": 60.168641,
+          "lon": 24.662302,
           "openingHours": "24/7",
           "fee": "yes"
         },
@@ -955,7 +965,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:01:57.961Z"
+      "updatedAt": "2026-10-25T08:23:38.013Z"
     },
     "gas-stations": {
       "count": 46,
@@ -1087,11 +1097,10 @@
         },
         {
           "id": "node/58699845",
-          "name": "Neste Mankki",
+          "name": "Neste",
           "lat": 60.19193,
           "lon": 24.570252,
-          "address": "Lapinkyläntie 5",
-          "openingHours": "Mo-Fr 05:00-19:00; Sa-Su 08:00-18:00"
+          "address": "Lapinkyläntie 5"
         },
         {
           "id": "way/322063349",
@@ -1099,13 +1108,6 @@
           "lat": 60.20756,
           "lon": 24.748563,
           "address": "Nihtisilta 4"
-        },
-        {
-          "id": "way/225885016",
-          "name": "Neste",
-          "lat": 60.22618,
-          "lon": 24.742617,
-          "address": "Rajamännynahde 1"
         },
         {
           "id": "way/322063029",
@@ -1191,6 +1193,12 @@
           "lon": 24.664418,
           "address": "Höyrylaivantie 29",
           "openingHours": "24/7"
+        },
+        {
+          "id": "way/168926753",
+          "name": "St1 Espoo Lähderanta",
+          "lat": 60.240161,
+          "lon": 24.741569
         }
       ],
       "stats": {
@@ -1199,7 +1207,7 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:01:58.469Z"
+      "updatedAt": "2026-10-25T08:23:38.661Z"
     },
     "ice-cream": {
       "count": 2,
@@ -1219,7 +1227,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:01:58.982Z"
+      "updatedAt": "2026-10-25T08:23:39.396Z"
     },
     "dog-parks": {
       "count": 27,
@@ -1242,8 +1250,8 @@
         {
           "id": "way/383357444",
           "name": "Ymmerstanniityn koirapuisto",
-          "lat": 60.207632,
-          "lon": 24.71501,
+          "lat": 60.207606,
+          "lon": 24.714841,
           "address": "Ullanmäentie"
         },
         {
@@ -1403,10 +1411,10 @@
         "stepFree": 4,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-10-18T08:01:59.423Z"
+      "updatedAt": "2026-10-25T08:23:40.064Z"
     },
     "picnic-spots": {
-      "count": 285,
+      "count": 286,
       "pois": [
         {
           "id": "node/13773428533",
@@ -1427,6 +1435,12 @@
           "lon": 24.648222
         },
         {
+          "id": "node/10721688931",
+          "name": "Metsäbaari",
+          "lat": 60.22975,
+          "lon": 24.778844
+        },
+        {
           "id": "way/86199159",
           "name": "Hynkänlammen keittokatos",
           "lat": 60.269601,
@@ -1445,10 +1459,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:00.456Z"
+      "updatedAt": "2026-10-25T08:23:41.295Z"
     },
     "viewpoints": {
-      "count": 26,
+      "count": 25,
       "pois": [
         {
           "id": "node/8418774352",
@@ -1482,15 +1496,9 @@
         },
         {
           "id": "node/972271827",
-          "name": "Fiskarsinmäen lintutorni",
-          "lat": 60.176431,
-          "lon": 24.571062
-        },
-        {
-          "id": "node/1167723755",
           "name": "Espoonlahden lintutorni",
-          "lat": 60.176243,
-          "lon": 24.570825
+          "lat": 60.176425,
+          "lon": 24.571093
         },
         {
           "id": "node/454121666",
@@ -1511,7 +1519,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:01.007Z"
+      "updatedAt": "2026-10-25T08:23:42.243Z"
     },
     "beaches": {
       "count": 30,
@@ -1612,7 +1620,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:01.582Z"
+      "updatedAt": "2026-10-25T08:23:42.902Z"
     },
     "atms": {
       "count": 27,
@@ -1657,7 +1665,7 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:02.085Z"
+      "updatedAt": "2026-10-25T08:23:43.622Z"
     },
     "post-boxes": {
       "count": 64,
@@ -1690,7 +1698,7 @@
           "id": "node/300540303",
           "lat": 60.205955,
           "lon": 24.68157,
-          "street": "Tuomarila"
+          "street": "Tuomarilan asema"
         },
         {
           "id": "node/9922137305",
@@ -1849,7 +1857,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:03.285Z"
+      "updatedAt": "2026-10-25T08:23:45.290Z"
     },
     "recycling": {
       "count": 234,
@@ -2052,7 +2060,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:05.039Z"
+      "updatedAt": "2026-10-25T08:23:47.477Z"
     },
     "luggage-storage": {
       "count": 0,
@@ -2063,7 +2071,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:05.483Z"
+      "updatedAt": "2026-10-25T08:23:47.961Z"
     },
     "libraries": {
       "count": 11,
@@ -2161,7 +2169,7 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:05.982Z"
+      "updatedAt": "2026-10-25T08:23:48.601Z"
     },
     "outdoor-gyms": {
       "count": 109,
@@ -2272,7 +2280,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:06.962Z"
+      "updatedAt": "2026-10-25T08:23:49.874Z"
     },
     "camp-sites": {
       "count": 2,
@@ -2292,7 +2300,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:07.445Z"
+      "updatedAt": "2026-10-25T08:23:50.610Z"
     },
     "shelters": {
       "count": 17,
@@ -2322,7 +2330,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:08.915Z"
+      "updatedAt": "2026-10-25T08:23:52.622Z"
     },
     "rest-areas": {
       "count": 0,
@@ -2333,7 +2341,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:09.344Z"
+      "updatedAt": "2026-10-25T08:23:53.302Z"
     },
     "dump-stations": {
       "count": 0,
@@ -2344,7 +2352,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:09.682Z"
+      "updatedAt": "2026-10-25T08:23:53.753Z"
     },
     "post-offices": {
       "count": 6,
@@ -2352,8 +2360,8 @@
         {
           "id": "node/14009622004",
           "name": "Posti, K-Supermarket Malminmäki",
-          "lat": 60.180572,
-          "lon": 24.678141,
+          "lat": 60.180554,
+          "lon": 24.678089,
           "openingHours": "Mo-Sa 07:00-22:00; Su 09:00-22:00"
         },
         {
@@ -2394,7 +2402,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:10.077Z"
+      "updatedAt": "2026-10-25T08:23:54.282Z"
     },
     "showers": {
       "count": 5,
@@ -2405,7 +2413,7 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:10.483Z"
+      "updatedAt": "2026-10-25T08:23:54.841Z"
     },
     "fireplaces": {
       "count": 15,
@@ -2450,7 +2458,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:11.723Z"
+      "updatedAt": "2026-10-25T08:23:56.265Z"
     },
     "air-pumps": {
       "count": 0,
@@ -2458,7 +2466,7 @@
       "updatedAt": "2026-08-17T04:02:24.050Z"
     },
     "benches": {
-      "count": 959,
+      "count": 961,
       "pois": [
         {
           "id": "node/12655735261",
@@ -2516,7 +2524,7 @@
         },
         {
           "id": "node/12722140791",
-          "lat": 60.206931,
+          "lat": 60.206923,
           "lon": 24.656974,
           "street": "Vaakunapolku"
         },
@@ -2552,8 +2560,8 @@
         },
         {
           "id": "node/12722140740",
-          "lat": 60.207124,
-          "lon": 24.65839,
+          "lat": 60.207118,
+          "lon": 24.658383,
           "street": "Kristianstadinaukio"
         },
         {
@@ -2587,7 +2595,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:14.046Z"
+      "updatedAt": "2026-10-25T08:23:59.290Z"
     },
     "compressed-air": {
       "count": 4,
@@ -2653,16 +2661,16 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:12.982Z"
+      "updatedAt": "2026-10-25T08:23:58.032Z"
     },
     "trash-bins": {
-      "count": 689,
+      "count": 690,
       "pois": [
         {
           "id": "node/11733844710",
           "name": "Molok",
-          "lat": 60.169459,
-          "lon": 24.662694
+          "lat": 60.169455,
+          "lon": 24.662685
         },
         {
           "id": "node/13057900546",
@@ -2845,7 +2853,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:02:15.516Z"
+      "updatedAt": "2026-10-25T08:24:00.949Z"
     }
   }
 }

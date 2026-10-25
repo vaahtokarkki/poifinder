@@ -1,9 +1,9 @@
 {
   "city": "stuttgart",
-  "generatedAt": "2026-10-18T08:19:50.932Z",
+  "generatedAt": "2026-10-25T08:44:18.911Z",
   "categories": {
     "toilets": {
-      "count": 200,
+      "count": 199,
       "pois": [
         {
           "id": "node/10881540880",
@@ -50,7 +50,9 @@
           "id": "node/13785627987",
           "name": "Toilette",
           "lat": 48.774554,
-          "lon": 9.176861
+          "lon": 9.176861,
+          "wheelchair": "yes",
+          "fee": "no"
         },
         {
           "id": "node/1397163272",
@@ -247,7 +249,7 @@
       "near": [
         {
           "landmark": "Q384841",
-          "within": 20,
+          "within": 19,
           "distance": 76,
           "bearing": 220,
           "poi": "node/10881540880",
@@ -255,10 +257,10 @@
           "lon": 9.179027
         }
       ],
-      "updatedAt": "2026-10-18T08:19:24.490Z"
+      "updatedAt": "2026-10-25T08:43:48.985Z"
     },
     "drinking-water": {
-      "count": 193,
+      "count": 192,
       "pois": [
         {
           "id": "node/10219432473",
@@ -335,14 +337,6 @@
           "name": "Aquamobil",
           "lat": 48.781263,
           "lon": 9.180898
-        },
-        {
-          "id": "node/13564484695",
-          "name": "Trinkwasserbrunnen Lautenschlagerstraße",
-          "lat": 48.781342,
-          "lon": 9.17826,
-          "wheelchair": "yes",
-          "fee": "no"
         },
         {
           "id": "node/2286744691",
@@ -450,18 +444,26 @@
           "name": "Jünglingsbrunnen",
           "lat": 48.78634,
           "lon": 9.205672
+        },
+        {
+          "id": "node/1454369460",
+          "name": "Ventilbrunnen Ostendplatz",
+          "lat": 48.786058,
+          "lon": 9.207552,
+          "wheelchair": "yes",
+          "fee": "no"
         }
       ],
       "stats": {
-        "free": 39,
+        "free": 38,
         "paid": 0,
-        "stepFree": 17,
+        "stepFree": 16,
         "partlyStepFree": 2
       },
       "near": [
         {
           "landmark": "Q384841",
-          "within": 12,
+          "within": 11,
           "distance": 44,
           "bearing": 44,
           "poi": "node/285602705",
@@ -469,10 +471,10 @@
           "lon": 9.180115
         }
       ],
-      "updatedAt": "2026-10-18T08:19:26.647Z"
+      "updatedAt": "2026-10-25T08:43:51.733Z"
     },
     "playgrounds": {
-      "count": 771,
+      "count": 770,
       "pois": [
         {
           "id": "way/380726718",
@@ -677,7 +679,7 @@
         "stepFree": 56,
         "partlyStepFree": 37
       },
-      "updatedAt": "2026-10-18T08:19:27.766Z"
+      "updatedAt": "2026-10-25T08:43:52.746Z"
     },
     "parking": {
       "count": 2211,
@@ -941,7 +943,7 @@
         "stepFree": 158,
         "partlyStepFree": 65
       },
-      "updatedAt": "2026-10-18T08:19:29.111Z"
+      "updatedAt": "2026-10-25T08:43:54.181Z"
     },
     "charging-stations": {
       "count": 509,
@@ -1150,11 +1152,11 @@
       ],
       "stats": {
         "free": 16,
-        "paid": 269,
+        "paid": 270,
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:29.686Z"
+      "updatedAt": "2026-10-25T08:43:54.828Z"
     },
     "gas-stations": {
       "count": 84,
@@ -1385,7 +1387,7 @@
         "stepFree": 23,
         "partlyStepFree": 13
       },
-      "updatedAt": "2026-10-18T08:19:30.322Z"
+      "updatedAt": "2026-10-25T08:43:55.551Z"
     },
     "ice-cream": {
       "count": 54,
@@ -1638,7 +1640,7 @@
         "stepFree": 13,
         "partlyStepFree": 11
       },
-      "updatedAt": "2026-10-18T08:19:30.981Z"
+      "updatedAt": "2026-10-25T08:43:56.303Z"
     },
     "dog-parks": {
       "count": 8,
@@ -1654,7 +1656,8 @@
           "id": "way/219259977",
           "name": "Hundeauslaufbereich",
           "lat": 48.829715,
-          "lon": 9.203041
+          "lon": 9.203041,
+          "wheelchair": "limited"
         },
         {
           "id": "way/149111909",
@@ -1667,9 +1670,9 @@
         "free": 0,
         "paid": 0,
         "stepFree": 2,
-        "partlyStepFree": 0
+        "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:19:31.418Z"
+      "updatedAt": "2026-10-25T08:43:56.798Z"
     },
     "picnic-spots": {
       "count": 216,
@@ -1735,7 +1738,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:32.626Z"
+      "updatedAt": "2026-10-25T08:43:58.093Z"
     },
     "viewpoints": {
       "count": 154,
@@ -1951,7 +1954,7 @@
         "stepFree": 28,
         "partlyStepFree": 13
       },
-      "updatedAt": "2026-10-18T08:19:33.438Z"
+      "updatedAt": "2026-10-25T08:43:58.923Z"
     },
     "beaches": {
       "count": 4,
@@ -1969,10 +1972,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:34.022Z"
+      "updatedAt": "2026-10-25T08:43:59.566Z"
     },
     "atms": {
-      "count": 189,
+      "count": 190,
       "pois": [
         {
           "id": "node/845907958",
@@ -2218,10 +2221,10 @@
         "stepFree": 88,
         "partlyStepFree": 21
       },
-      "updatedAt": "2026-10-18T08:19:34.683Z"
+      "updatedAt": "2026-10-25T08:44:00.303Z"
     },
     "post-boxes": {
-      "count": 394,
+      "count": 393,
       "pois": [
         {
           "id": "node/278077392",
@@ -2393,16 +2396,16 @@
           "street": "Tübinger Straße"
         },
         {
-          "id": "node/451617504",
-          "lat": 48.78303,
-          "lon": 9.181983,
-          "street": "Klett-Passage"
-        },
-        {
           "id": "node/247436795",
           "lat": 48.779549,
           "lon": 9.192938,
           "street": "Gerokstraße"
+        },
+        {
+          "id": "node/312253244",
+          "lat": 48.769066,
+          "lon": 9.177276,
+          "street": "Sophienstraße"
         }
       ],
       "stats": {
@@ -2411,10 +2414,10 @@
         "stepFree": 4,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:19:35.877Z"
+      "updatedAt": "2026-10-25T08:44:01.637Z"
     },
     "recycling": {
-      "count": 591,
+      "count": 593,
       "pois": [
         {
           "id": "way/374411344",
@@ -2617,7 +2620,7 @@
         "stepFree": 32,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:38.078Z"
+      "updatedAt": "2026-10-25T08:44:03.778Z"
     },
     "luggage-storage": {
       "count": 7,
@@ -2628,7 +2631,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:38.634Z"
+      "updatedAt": "2026-10-25T08:44:04.442Z"
     },
     "libraries": {
       "count": 79,
@@ -2867,10 +2870,10 @@
         "stepFree": 16,
         "partlyStepFree": 6
       },
-      "updatedAt": "2026-10-18T08:19:39.207Z"
+      "updatedAt": "2026-10-25T08:44:05.172Z"
     },
     "outdoor-gyms": {
-      "count": 111,
+      "count": 112,
       "pois": [
         {
           "id": "way/800656698",
@@ -2997,7 +3000,7 @@
         "stepFree": 4,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:40.335Z"
+      "updatedAt": "2026-10-25T08:44:06.477Z"
     },
     "camp-sites": {
       "count": 4,
@@ -3042,7 +3045,7 @@
         "stepFree": 2,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:19:40.982Z"
+      "updatedAt": "2026-10-25T08:44:07.122Z"
     },
     "shelters": {
       "count": 58,
@@ -3216,7 +3219,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:43.055Z"
+      "updatedAt": "2026-10-25T08:44:09.551Z"
     },
     "rest-areas": {
       "count": 4,
@@ -3227,7 +3230,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:43.622Z"
+      "updatedAt": "2026-10-25T08:44:10.182Z"
     },
     "dump-stations": {
       "count": 1,
@@ -3238,7 +3241,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:43.996Z"
+      "updatedAt": "2026-10-25T08:44:10.652Z"
     },
     "post-offices": {
       "count": 65,
@@ -3490,7 +3493,7 @@
         "stepFree": 15,
         "partlyStepFree": 7
       },
-      "updatedAt": "2026-10-18T08:19:44.500Z"
+      "updatedAt": "2026-10-25T08:44:11.303Z"
     },
     "showers": {
       "count": 7,
@@ -3501,7 +3504,7 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:44.941Z"
+      "updatedAt": "2026-10-25T08:44:11.817Z"
     },
     "fireplaces": {
       "count": 52,
@@ -3561,7 +3564,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:46.194Z"
+      "updatedAt": "2026-10-25T08:44:13.343Z"
     },
     "air-pumps": {
       "count": 0,
@@ -3569,7 +3572,7 @@
       "updatedAt": "2026-08-17T04:03:31.484Z"
     },
     "benches": {
-      "count": 6123,
+      "count": 6122,
       "pois": [
         {
           "id": "way/1558343529",
@@ -3586,8 +3589,8 @@
         {
           "id": "node/9498075765",
           "name": "Solarbank",
-          "lat": 48.773528,
-          "lon": 9.194458,
+          "lat": 48.773563,
+          "lon": 9.194464,
           "address": "Albrecht-Goes-Platz",
           "openingHours": "Mo-Su 07:00-22:00"
         },
@@ -3757,7 +3760,7 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:49.186Z"
+      "updatedAt": "2026-10-25T08:44:16.930Z"
     },
     "compressed-air": {
       "count": 10,
@@ -3978,10 +3981,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:19:47.883Z"
+      "updatedAt": "2026-10-25T08:44:15.288Z"
     },
     "trash-bins": {
-      "count": 3424,
+      "count": 3425,
       "pois": [
         {
           "id": "node/14029616889",
@@ -4171,7 +4174,7 @@
         "stepFree": 6,
         "partlyStepFree": 7
       },
-      "updatedAt": "2026-10-18T08:19:50.830Z"
+      "updatedAt": "2026-10-25T08:44:18.809Z"
     }
   }
 }

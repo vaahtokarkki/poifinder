@@ -1,6 +1,6 @@
 {
   "city": "hamburg",
-  "generatedAt": "2026-10-18T08:18:27.651Z",
+  "generatedAt": "2026-10-25T08:42:41.614Z",
   "categories": {
     "toilets": {
       "count": 270,
@@ -198,6 +198,7 @@
           "id": "node/11854120195",
           "lat": 53.556628,
           "lon": 9.963571,
+          "openingHours": "\"gleiche wie Grüner Jäger\"",
           "wheelchair": "limited",
           "context": "Grüner Jäger"
         },
@@ -252,7 +253,7 @@
         "free": 113,
         "paid": 80,
         "stepFree": 154,
-        "partlyStepFree": 16
+        "partlyStepFree": 15
       },
       "near": [
         {
@@ -292,7 +293,7 @@
           "lon": 9.979009
         }
       ],
-      "updatedAt": "2026-10-18T08:18:00.644Z"
+      "updatedAt": "2026-10-25T08:42:11.986Z"
     },
     "drinking-water": {
       "count": 41,
@@ -554,10 +555,10 @@
           "lon": 9.971924
         }
       ],
-      "updatedAt": "2026-10-18T08:18:04.264Z"
+      "updatedAt": "2026-10-25T08:42:14.764Z"
     },
     "playgrounds": {
-      "count": 993,
+      "count": 992,
       "pois": [
         {
           "id": "way/44421125",
@@ -612,6 +613,12 @@
           "lon": 9.974538
         },
         {
+          "id": "way/444835765",
+          "name": "Glacischaussee",
+          "lat": 53.553983,
+          "lon": 9.973857
+        },
+        {
           "id": "way/865326551",
           "name": "Spielplatz im Sonninpark",
           "lat": 53.54755,
@@ -657,7 +664,7 @@
           "id": "way/32807649",
           "name": "Abenteuerspielplatz Am Brunnenhof",
           "lat": 53.553873,
-          "lon": 9.958841,
+          "lon": 9.958846,
           "address": "Am Brunnenhof 14",
           "openingHours": "Mo-Fr 13:00-18:30; Sa 13:00-18:00"
         },
@@ -758,24 +765,18 @@
           "lat": 53.567635,
           "lon": 9.957998,
           "wheelchair": "limited"
-        },
-        {
-          "id": "way/1284383078",
-          "name": "Spielplatz im Suttnerpark",
-          "lat": 53.559999,
-          "lon": 9.950882
         }
       ],
       "stats": {
         "free": 3,
         "paid": 1,
-        "stepFree": 113,
+        "stepFree": 114,
         "partlyStepFree": 49
       },
-      "updatedAt": "2026-10-18T08:18:05.276Z"
+      "updatedAt": "2026-10-25T08:42:16.066Z"
     },
     "parking": {
-      "count": 3000,
+      "count": 3001,
       "pois": [
         {
           "id": "way/39186606",
@@ -1015,10 +1016,10 @@
         "stepFree": 196,
         "partlyStepFree": 18
       },
-      "updatedAt": "2026-10-18T08:18:06.733Z"
+      "updatedAt": "2026-10-25T08:42:17.601Z"
     },
     "charging-stations": {
-      "count": 852,
+      "count": 862,
       "pois": [
         {
           "id": "node/6514259861",
@@ -1069,6 +1070,12 @@
           "lon": 10.038879,
           "openingHours": "24/7",
           "fee": "yes"
+        },
+        {
+          "id": "node/14273315597",
+          "name": "EZE Network",
+          "lat": 53.568382,
+          "lon": 9.956079
         },
         {
           "id": "node/11181009923",
@@ -1159,11 +1166,11 @@
       ],
       "stats": {
         "free": 7,
-        "paid": 131,
+        "paid": 133,
         "stepFree": 15,
         "partlyStepFree": 13
       },
-      "updatedAt": "2026-10-18T08:18:07.217Z"
+      "updatedAt": "2026-10-25T08:42:18.252Z"
     },
     "gas-stations": {
       "count": 119,
@@ -1414,10 +1421,10 @@
         "stepFree": 60,
         "partlyStepFree": 12
       },
-      "updatedAt": "2026-10-18T08:18:07.781Z"
+      "updatedAt": "2026-10-25T08:42:18.902Z"
     },
     "ice-cream": {
-      "count": 127,
+      "count": 126,
       "pois": [
         {
           "id": "node/12936568595",
@@ -1525,15 +1532,6 @@
           "lat": 53.55601,
           "lon": 9.990322,
           "openingHours": "Tu-Fr 13:00-18:00; Sa 12:00-19:00; Su 13:00-17:00; Mo off"
-        },
-        {
-          "id": "node/12122561001",
-          "name": "Luicella’s Ice Cream",
-          "lat": 53.552407,
-          "lon": 10.003634,
-          "address": "Spitalerstraße 8",
-          "openingHours": "Mo-Fr 11:30-21:00; Sa 11:00-21:00; Su 13:00-21:00",
-          "wheelchair": "yes"
         },
         {
           "id": "node/11766722237",
@@ -1648,15 +1646,23 @@
           "lon": 9.970579,
           "openingHours": "Mo-Su,PH 10:00-18:00",
           "wheelchair": "yes"
+        },
+        {
+          "id": "node/12188688076",
+          "name": "Waffeleria",
+          "lat": 53.557502,
+          "lon": 9.969025,
+          "address": "Feldstraße 26",
+          "openingHours": "Tu-Th,Sa 12:00-20:00, Fr,Sa 12:00-21:00"
         }
       ],
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 41,
+        "stepFree": 40,
         "partlyStepFree": 18
       },
-      "updatedAt": "2026-10-18T08:18:08.527Z"
+      "updatedAt": "2026-10-25T08:42:19.566Z"
     },
     "dog-parks": {
       "count": 50,
@@ -1734,13 +1740,13 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 31,
+        "stepFree": 32,
         "partlyStepFree": 7
       },
-      "updatedAt": "2026-10-18T08:18:09.110Z"
+      "updatedAt": "2026-10-25T08:42:20.144Z"
     },
     "picnic-spots": {
-      "count": 260,
+      "count": 265,
       "pois": [
         {
           "id": "way/89124544",
@@ -1761,7 +1767,7 @@
         "stepFree": 1,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-10-18T08:18:10.226Z"
+      "updatedAt": "2026-10-25T08:42:21.337Z"
     },
     "viewpoints": {
       "count": 103,
@@ -1954,7 +1960,7 @@
         "stepFree": 25,
         "partlyStepFree": 5
       },
-      "updatedAt": "2026-10-18T08:18:10.857Z"
+      "updatedAt": "2026-10-25T08:42:22.158Z"
     },
     "beaches": {
       "count": 13,
@@ -1988,10 +1994,10 @@
         "stepFree": 0,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:18:11.523Z"
+      "updatedAt": "2026-10-25T08:42:22.790Z"
     },
     "atms": {
-      "count": 388,
+      "count": 386,
       "pois": [
         {
           "id": "node/280360882",
@@ -2231,7 +2237,7 @@
         "stepFree": 140,
         "partlyStepFree": 24
       },
-      "updatedAt": "2026-10-18T08:18:12.265Z"
+      "updatedAt": "2026-10-25T08:42:23.628Z"
     },
     "post-boxes": {
       "count": 553,
@@ -2427,10 +2433,10 @@
         "stepFree": 33,
         "partlyStepFree": 8
       },
-      "updatedAt": "2026-10-18T08:18:13.367Z"
+      "updatedAt": "2026-10-25T08:42:24.887Z"
     },
     "recycling": {
-      "count": 749,
+      "count": 747,
       "pois": [
         {
           "id": "node/12291742189",
@@ -2641,7 +2647,7 @@
         "stepFree": 89,
         "partlyStepFree": 14
       },
-      "updatedAt": "2026-10-18T08:18:15.189Z"
+      "updatedAt": "2026-10-25T08:42:27.023Z"
     },
     "luggage-storage": {
       "count": 7,
@@ -2676,7 +2682,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:18:15.743Z"
+      "updatedAt": "2026-10-25T08:42:27.670Z"
     },
     "libraries": {
       "count": 139,
@@ -2919,7 +2925,7 @@
         "stepFree": 51,
         "partlyStepFree": 9
       },
-      "updatedAt": "2026-10-18T08:18:16.270Z"
+      "updatedAt": "2026-10-25T08:42:28.425Z"
     },
     "outdoor-gyms": {
       "count": 62,
@@ -3028,7 +3034,7 @@
         "stepFree": 6,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-10-18T08:18:17.361Z"
+      "updatedAt": "2026-10-25T08:42:29.682Z"
     },
     "camp-sites": {
       "count": 4,
@@ -3073,7 +3079,7 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:18:17.921Z"
+      "updatedAt": "2026-10-25T08:42:30.323Z"
     },
     "shelters": {
       "count": 24,
@@ -3109,10 +3115,10 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:18:19.554Z"
+      "updatedAt": "2026-10-25T08:42:32.286Z"
     },
     "rest-areas": {
-      "count": 7,
+      "count": 5,
       "pois": [
         {
           "id": "way/109071628",
@@ -3152,7 +3158,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:18:20.026Z"
+      "updatedAt": "2026-10-25T08:42:33.023Z"
     },
     "dump-stations": {
       "count": 0,
@@ -3163,10 +3169,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:18:20.419Z"
+      "updatedAt": "2026-10-25T08:42:33.475Z"
     },
     "post-offices": {
-      "count": 103,
+      "count": 107,
       "pois": [
         {
           "id": "node/2717405981",
@@ -3260,6 +3266,13 @@
           "openingHours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00"
         },
         {
+          "id": "node/14270450531",
+          "name": "Postfiliale 457",
+          "lat": 53.54914,
+          "lon": 9.962033,
+          "openingHours": "Mo-Sa 08:00-20:00; Su 10:00-20:00"
+        },
+        {
           "id": "node/11027586891",
           "name": "DHL Paketshop 428",
           "lat": 53.555955,
@@ -3279,7 +3292,7 @@
           "name": "Postfiliale 537",
           "lat": 53.560322,
           "lon": 9.963647,
-          "openingHours": "Mo 08:00-20; Tu-Th 07:00-20:00; Fr 07:00-18:00; Sa 10:00-16:00; Su off"
+          "openingHours": "Mo 08:00-20:00; Tu-Th 07:00-20:00; Fr 07:00-18:00; Sa 10:00-16:00; Su off"
         },
         {
           "id": "node/4581541197",
@@ -3300,6 +3313,13 @@
           "wheelchair": "yes"
         },
         {
+          "id": "node/14277563243",
+          "name": "Postfiliale 624",
+          "lat": 53.550034,
+          "lon": 9.955043,
+          "openingHours": "Mo-Sa 08:00-20:00; Su off"
+        },
+        {
           "id": "node/1577044266",
           "name": "Postshop am Hofweg",
           "lat": 53.572953,
@@ -3315,6 +3335,14 @@
           "address": "Bürgerweide 63",
           "openingHours": "Mo-Fr 07:00-13:00,14:00-18:00; Sa 07:00-14:00, PH,Su off",
           "wheelchair": "yes"
+        },
+        {
+          "id": "node/14270370824",
+          "name": "Postfiliale 445",
+          "lat": 53.550868,
+          "lon": 9.948714,
+          "address": "Louise-Schroeder-Straße 30",
+          "openingHours": "Mo-Su 08:00-21:00"
         },
         {
           "id": "node/297260128",
@@ -3380,29 +3408,6 @@
           "lon": 9.971675,
           "openingHours": "Mo-Fr 08:00-18:30; Sa 09:00-16:00",
           "wheelchair": "yes"
-        },
-        {
-          "id": "node/12698908967",
-          "name": "DHL Paketshop 568",
-          "lat": 53.558283,
-          "lon": 9.937034,
-          "address": "Harkortstraße 81c",
-          "openingHours": "Mo-Sa 07:00-21:00; PH closed",
-          "wheelchair": "yes"
-        },
-        {
-          "id": "node/14268441735",
-          "name": "Hermes",
-          "lat": 53.516528,
-          "lon": 9.990576
-        },
-        {
-          "id": "node/945904723",
-          "name": "Hammer Post",
-          "lat": 53.557685,
-          "lon": 10.051362,
-          "address": "Carl-Petersen-Straße 107",
-          "openingHours": "Mo-We,Fr 09:00-12:00,16:00-18:00; Th,Sa 09:00-14:00"
         }
       ],
       "stats": {
@@ -3411,7 +3416,7 @@
         "stepFree": 35,
         "partlyStepFree": 12
       },
-      "updatedAt": "2026-10-18T08:18:20.923Z"
+      "updatedAt": "2026-10-25T08:42:34.134Z"
     },
     "showers": {
       "count": 12,
@@ -3422,7 +3427,7 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:18:21.364Z"
+      "updatedAt": "2026-10-25T08:42:34.661Z"
     },
     "fireplaces": {
       "count": 16,
@@ -3454,7 +3459,7 @@
         "stepFree": 1,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-10-18T08:18:22.706Z"
+      "updatedAt": "2026-10-25T08:42:36.077Z"
     },
     "air-pumps": {
       "count": 0,
@@ -3462,7 +3467,7 @@
       "updatedAt": "2026-08-17T04:03:24.568Z"
     },
     "benches": {
-      "count": 8180,
+      "count": 8216,
       "pois": [
         {
           "id": "node/14065978172",
@@ -3597,7 +3602,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-10-18T08:18:26.147Z"
+      "updatedAt": "2026-10-25T08:42:39.927Z"
     },
     "compressed-air": {
       "count": 24,
@@ -3826,10 +3831,10 @@
         "stepFree": 5,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-10-18T08:18:24.665Z"
+      "updatedAt": "2026-10-25T08:42:38.290Z"
     },
     "trash-bins": {
-      "count": 4871,
+      "count": 4904,
       "pois": [
         {
           "id": "node/11663036202",
@@ -3916,6 +3921,12 @@
           "lat": 53.549476,
           "lon": 9.993438,
           "street": "Schauenburgerstraße"
+        },
+        {
+          "id": "node/14282885546",
+          "lat": 53.549913,
+          "lon": 9.996327,
+          "street": "Schmiedestraße"
         },
         {
           "id": "node/11966052671",
@@ -4007,21 +4018,15 @@
           "lat": 53.552278,
           "lon": 9.986577,
           "street": "Hohe Bleichen"
-        },
-        {
-          "id": "node/6479363068",
-          "lat": 53.547449,
-          "lon": 9.99797,
-          "street": "Willy-Brandt-Straße"
         }
       ],
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 42,
+        "stepFree": 43,
         "partlyStepFree": 6
       },
-      "updatedAt": "2026-10-18T08:18:27.549Z"
+      "updatedAt": "2026-10-25T08:42:41.513Z"
     }
   }
 }

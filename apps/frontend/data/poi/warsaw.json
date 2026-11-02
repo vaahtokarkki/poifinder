@@ -1,6 +1,6 @@
 {
   "city": "warsaw",
-  "generatedAt": "2026-11-01T10:38:21.105Z",
+  "generatedAt": "2026-11-02T05:33:26.957Z",
   "categories": {
     "toilets": {
       "count": 458,
@@ -308,7 +308,92 @@
           "lon": 21.036425
         }
       ],
-      "updatedAt": "2026-11-01T10:37:47.054Z"
+      "districts": {
+        "districts": 40,
+        "counted": 253,
+        "covered": 32,
+        "top": [
+          {
+            "place": "Q11782027",
+            "count": 26
+          },
+          {
+            "place": "Q7095",
+            "count": 22
+          },
+          {
+            "place": "Q11753163",
+            "count": 22
+          },
+          {
+            "place": "Q3909693",
+            "count": 19
+          },
+          {
+            "place": "Q3648191",
+            "count": 14
+          },
+          {
+            "place": "Q11833730",
+            "count": 13
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4937226",
+            "distance": 1145
+          },
+          {
+            "place": "Q4821619",
+            "distance": 781
+          },
+          {
+            "place": "Q127098",
+            "distance": 630
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 152,
+        "parsed": 142,
+        "allDay": 32,
+        "sundayOpen": 127,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Metro Warszawskie Sp. z o.o.",
+            "count": 16
+          },
+          {
+            "name": "Toi Toi",
+            "count": 11
+          },
+          {
+            "name": "Zarząd Zieleni m.st. Warszawy",
+            "count": 11
+          }
+        ],
+        "operated": 108,
+        "price": {
+          "currency": "PLN",
+          "count": 23,
+          "min": 1,
+          "max": 5
+        },
+        "changingTable": 126,
+        "customersOnly": 10,
+        "seasonal": 2
+      },
+      "freshness": {
+        "dated": 458,
+        "recent": 239,
+        "checked": 88,
+        "medianYear": 2024,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:32:55.447Z"
     },
     "drinking-water": {
       "count": 153,
@@ -576,7 +661,78 @@
           "lon": 21.034037
         }
       ],
-      "updatedAt": "2026-11-01T10:37:49.990Z"
+      "districts": {
+        "districts": 40,
+        "counted": 85,
+        "covered": 22,
+        "top": [
+          {
+            "place": "Q1108280",
+            "count": 7
+          },
+          {
+            "place": "Q127098",
+            "count": 6
+          },
+          {
+            "place": "Q1017790",
+            "count": 6
+          },
+          {
+            "place": "Q1128426",
+            "count": 6
+          },
+          {
+            "place": "Q9303696",
+            "count": 6
+          },
+          {
+            "place": "Q7101",
+            "count": 5
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7082802",
+            "distance": 1756
+          },
+          {
+            "place": "Q1247360",
+            "distance": 1702
+          },
+          {
+            "place": "Q5575662",
+            "distance": 1348
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 26,
+        "parsed": 18,
+        "allDay": 4,
+        "sundayOpen": 18,
+        "medianClose": 1200
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "PPL",
+            "count": 5
+          }
+        ],
+        "operated": 19,
+        "customersOnly": 6,
+        "bottle": 38,
+        "seasonal": 1
+      },
+      "freshness": {
+        "dated": 153,
+        "recent": 73,
+        "checked": 4,
+        "medianYear": 2024,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:32:58.307Z"
     },
     "playgrounds": {
       "count": 1247,
@@ -782,7 +938,69 @@
         "stepFree": 7,
         "partlyStepFree": 10
       },
-      "updatedAt": "2026-11-01T10:37:51.289Z"
+      "districts": {
+        "districts": 40,
+        "counted": 626,
+        "covered": 37,
+        "top": [
+          {
+            "place": "Q127098",
+            "count": 38
+          },
+          {
+            "place": "Q4981889",
+            "count": 36
+          },
+          {
+            "place": "Q7101",
+            "count": 34
+          },
+          {
+            "place": "Q11788209",
+            "count": 33
+          },
+          {
+            "place": "Q11701010",
+            "count": 28
+          },
+          {
+            "place": "Q7425174",
+            "count": 27
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4821619",
+            "distance": 700
+          },
+          {
+            "place": "Q4937226",
+            "distance": 631
+          },
+          {
+            "place": "Q7095",
+            "distance": 551
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 27,
+        "parsed": 25,
+        "allDay": 15,
+        "sundayOpen": 23,
+        "medianClose": 1260
+      },
+      "details": {
+        "customersOnly": 51
+      },
+      "freshness": {
+        "dated": 1247,
+        "recent": 313,
+        "checked": 3,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:32:59.429Z"
     },
     "parking": {
       "count": 12231,
@@ -1004,7 +1222,76 @@
         "stepFree": 44,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-11-01T10:37:52.871Z"
+      "districts": {
+        "districts": 40,
+        "counted": 6732,
+        "covered": 40,
+        "top": [
+          {
+            "place": "Q11782027",
+            "count": 472
+          },
+          {
+            "place": "Q7095",
+            "count": 394
+          },
+          {
+            "place": "Q1017790",
+            "count": 369
+          },
+          {
+            "place": "Q3648191",
+            "count": 360
+          },
+          {
+            "place": "Q11753163",
+            "count": 316
+          },
+          {
+            "place": "Q9303696",
+            "count": 295
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 81,
+        "parsed": 81,
+        "allDay": 68,
+        "sundayOpen": 79,
+        "medianClose": 1380
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "APCOA Parking",
+            "count": 35
+          },
+          {
+            "name": "APCOA",
+            "count": 18
+          },
+          {
+            "name": "Zarząd Dróg Miejskich w Warszawie",
+            "count": 17
+          }
+        ],
+        "operated": 219,
+        "price": {
+          "currency": "PLN",
+          "count": 36,
+          "min": 2,
+          "max": 15
+        },
+        "customersOnly": 705
+      },
+      "freshness": {
+        "dated": 12231,
+        "recent": 5033,
+        "checked": 1,
+        "medianYear": 2024,
+        "oldestYear": 2008
+      },
+      "updatedAt": "2026-11-02T05:33:02.066Z"
     },
     "charging-stations": {
       "count": 137,
@@ -1149,7 +1436,90 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:37:53.462Z"
+      "districts": {
+        "districts": 40,
+        "counted": 62,
+        "covered": 11,
+        "top": [
+          {
+            "place": "Q11782027",
+            "count": 8
+          },
+          {
+            "place": "Q1128426",
+            "count": 5
+          },
+          {
+            "place": "Q3909693",
+            "count": 4
+          },
+          {
+            "place": "Q6358262",
+            "count": 4
+          },
+          {
+            "place": "Q11753163",
+            "count": 4
+          },
+          {
+            "place": "Q11833730",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q5201987",
+            "distance": 1913
+          },
+          {
+            "place": "Q4821619",
+            "distance": 1471
+          },
+          {
+            "place": "Q109419869",
+            "distance": 1312
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 19,
+        "parsed": 19,
+        "allDay": 15,
+        "sundayOpen": 17,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "E.ON",
+            "count": 25
+          },
+          {
+            "name": "ZTM Warszawa",
+            "count": 12
+          },
+          {
+            "name": "GreenWay",
+            "count": 11
+          }
+        ],
+        "operated": 108,
+        "price": {
+          "currency": "PLN",
+          "count": 2,
+          "min": 1.6,
+          "max": 2
+        },
+        "customersOnly": 2
+      },
+      "freshness": {
+        "dated": 137,
+        "recent": 76,
+        "checked": 11,
+        "medianYear": 2024,
+        "oldestYear": 2020
+      },
+      "updatedAt": "2026-11-02T05:33:02.646Z"
     },
     "gas-stations": {
       "count": 124,
@@ -1381,7 +1751,83 @@
         "stepFree": 43,
         "partlyStepFree": 4
       },
-      "updatedAt": "2026-11-01T10:37:54.286Z"
+      "districts": {
+        "districts": 40,
+        "counted": 52,
+        "covered": 12,
+        "top": [
+          {
+            "place": "Q11701010",
+            "count": 5
+          },
+          {
+            "place": "Q11833730",
+            "count": 4
+          },
+          {
+            "place": "Q1671187",
+            "count": 3
+          },
+          {
+            "place": "Q5575662",
+            "count": 3
+          },
+          {
+            "place": "Q11788209",
+            "count": 3
+          },
+          {
+            "place": "Q2752878",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7095",
+            "distance": 1339
+          },
+          {
+            "place": "Q1128426",
+            "distance": 1318
+          },
+          {
+            "place": "Q4821619",
+            "distance": 1309
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 84,
+        "parsed": 84,
+        "allDay": 78,
+        "sundayOpen": 83,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Orlen",
+            "count": 39
+          },
+          {
+            "name": "Circle K",
+            "count": 14
+          },
+          {
+            "name": "BP",
+            "count": 12
+          }
+        ],
+        "operated": 103
+      },
+      "freshness": {
+        "dated": 124,
+        "recent": 68,
+        "checked": 34,
+        "medianYear": 2025,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:33:03.472Z"
     },
     "ice-cream": {
       "count": 162,
@@ -1641,7 +2087,77 @@
         "stepFree": 48,
         "partlyStepFree": 22
       },
-      "updatedAt": "2026-11-01T10:37:55.329Z"
+      "districts": {
+        "districts": 40,
+        "counted": 110,
+        "covered": 25,
+        "top": [
+          {
+            "place": "Q1128426",
+            "count": 9
+          },
+          {
+            "place": "Q11753163",
+            "count": 9
+          },
+          {
+            "place": "Q7095",
+            "count": 7
+          },
+          {
+            "place": "Q127098",
+            "count": 7
+          },
+          {
+            "place": "Q3648191",
+            "count": 7
+          },
+          {
+            "place": "Q7425174",
+            "count": 6
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4937226",
+            "distance": 1518
+          },
+          {
+            "place": "Q2107497",
+            "distance": 1108
+          },
+          {
+            "place": "Q11798154",
+            "distance": 1074
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 96,
+        "parsed": 95,
+        "allDay": 0,
+        "sundayOpen": 91,
+        "medianClose": 1200
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Grycan",
+            "count": 13
+          }
+        ],
+        "operated": 18,
+        "seasonal": 1,
+        "disused": 1
+      },
+      "freshness": {
+        "dated": 162,
+        "recent": 106,
+        "checked": 57,
+        "medianYear": 2025,
+        "oldestYear": 2016
+      },
+      "updatedAt": "2026-11-02T05:33:04.226Z"
     },
     "dog-parks": {
       "count": 33,
@@ -1672,7 +2188,58 @@
         "stepFree": 4,
         "partlyStepFree": 3
       },
-      "updatedAt": "2026-11-01T10:37:56.078Z"
+      "districts": {
+        "districts": 40,
+        "counted": 20,
+        "covered": 4,
+        "top": [
+          {
+            "place": "Q3648191",
+            "count": 2
+          },
+          {
+            "place": "Q11782027",
+            "count": 2
+          },
+          {
+            "place": "Q7398155",
+            "count": 2
+          },
+          {
+            "place": "Q104805768",
+            "count": 2
+          },
+          {
+            "place": "Q2107492",
+            "count": 1
+          },
+          {
+            "place": "Q1671187",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q932405",
+            "distance": 2294
+          },
+          {
+            "place": "Q109419869",
+            "distance": 2206
+          },
+          {
+            "place": "Q6440725",
+            "distance": 1975
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 33,
+        "recent": 18,
+        "medianYear": 2024,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:33:04.784Z"
     },
     "picnic-spots": {
       "count": 251,
@@ -1696,7 +2263,62 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:37:57.467Z"
+      "districts": {
+        "districts": 40,
+        "counted": 157,
+        "covered": 15,
+        "top": [
+          {
+            "place": "Q9364515",
+            "count": 55
+          },
+          {
+            "place": "Q104816854",
+            "count": 10
+          },
+          {
+            "place": "Q127098",
+            "count": 8
+          },
+          {
+            "place": "Q1017790",
+            "count": 8
+          },
+          {
+            "place": "Q2107492",
+            "count": 8
+          },
+          {
+            "place": "Q11753163",
+            "count": 8
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1671187",
+            "distance": 2698
+          },
+          {
+            "place": "Q7082802",
+            "distance": 2042
+          },
+          {
+            "place": "Q1247360",
+            "distance": 1898
+          }
+        ]
+      },
+      "details": {
+        "seasonal": 1
+      },
+      "freshness": {
+        "dated": 251,
+        "recent": 148,
+        "checked": 6,
+        "medianYear": 2025,
+        "oldestYear": 2015
+      },
+      "updatedAt": "2026-11-02T05:33:06.022Z"
     },
     "viewpoints": {
       "count": 77,
@@ -1808,7 +2430,58 @@
         "stepFree": 5,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:37:58.479Z"
+      "districts": {
+        "districts": 40,
+        "counted": 57,
+        "covered": 7,
+        "top": [
+          {
+            "place": "Q7398155",
+            "count": 18
+          },
+          {
+            "place": "Q9364515",
+            "count": 8
+          },
+          {
+            "place": "Q11753163",
+            "count": 7
+          },
+          {
+            "place": "Q1128426",
+            "count": 6
+          },
+          {
+            "place": "Q3909693",
+            "count": 3
+          },
+          {
+            "place": "Q1671187",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1247360",
+            "distance": 2682
+          },
+          {
+            "place": "Q5575662",
+            "distance": 2251
+          },
+          {
+            "place": "Q932405",
+            "distance": 2123
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 77,
+        "recent": 30,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:33:06.809Z"
     },
     "beaches": {
       "count": 24,
@@ -1865,7 +2538,59 @@
         "stepFree": 0,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:37:59.298Z"
+      "districts": {
+        "districts": 40,
+        "counted": 17,
+        "covered": 3,
+        "top": [
+          {
+            "place": "Q1108280",
+            "count": 4
+          },
+          {
+            "place": "Q7425174",
+            "count": 3
+          },
+          {
+            "place": "Q7398155",
+            "count": 3
+          },
+          {
+            "place": "Q1020136",
+            "count": 2
+          },
+          {
+            "place": "Q3909693",
+            "count": 2
+          },
+          {
+            "place": "Q1128426",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7082802",
+            "distance": 5495
+          },
+          {
+            "place": "Q1671187",
+            "distance": 4769
+          },
+          {
+            "place": "Q11833730",
+            "distance": 4361
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 24,
+        "recent": 2,
+        "checked": 1,
+        "medianYear": 2021,
+        "oldestYear": 2020
+      },
+      "updatedAt": "2026-11-02T05:33:07.505Z"
     },
     "atms": {
       "count": 1005,
@@ -2114,7 +2839,84 @@
         "stepFree": 504,
         "partlyStepFree": 57
       },
-      "updatedAt": "2026-11-01T10:38:00.226Z"
+      "districts": {
+        "districts": 40,
+        "counted": 630,
+        "covered": 35,
+        "top": [
+          {
+            "place": "Q11782027",
+            "count": 99
+          },
+          {
+            "place": "Q7095",
+            "count": 84
+          },
+          {
+            "place": "Q2107492",
+            "count": 37
+          },
+          {
+            "place": "Q11753163",
+            "count": 32
+          },
+          {
+            "place": "Q1017790",
+            "count": 28
+          },
+          {
+            "place": "Q3648191",
+            "count": 28
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4937226",
+            "distance": 831
+          },
+          {
+            "place": "Q1247360",
+            "distance": 823
+          },
+          {
+            "place": "Q9364515",
+            "distance": 721
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 661,
+        "parsed": 652,
+        "allDay": 523,
+        "sundayOpen": 551,
+        "medianClose": 1080
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Euronet",
+            "count": 468
+          },
+          {
+            "name": "PKO BP",
+            "count": 110
+          },
+          {
+            "name": "Planet Cash",
+            "count": 67
+          }
+        ],
+        "operated": 969,
+        "disused": 6
+      },
+      "freshness": {
+        "dated": 1005,
+        "recent": 667,
+        "checked": 540,
+        "medianYear": 2025,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:33:08.471Z"
     },
     "post-boxes": {
       "count": 197,
@@ -2309,7 +3111,78 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:01.649Z"
+      "districts": {
+        "districts": 40,
+        "counted": 118,
+        "covered": 28,
+        "top": [
+          {
+            "place": "Q7095",
+            "count": 8
+          },
+          {
+            "place": "Q127098",
+            "count": 7
+          },
+          {
+            "place": "Q1017790",
+            "count": 7
+          },
+          {
+            "place": "Q11782027",
+            "count": 7
+          },
+          {
+            "place": "Q11753163",
+            "count": 7
+          },
+          {
+            "place": "Q5202220",
+            "count": 6
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q11796187",
+            "distance": 1447
+          },
+          {
+            "place": "Q4821619",
+            "distance": 1434
+          },
+          {
+            "place": "Q2752878",
+            "distance": 903
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 3,
+        "parsed": 3,
+        "allDay": 3,
+        "sundayOpen": 3
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Poczta Polska",
+            "count": 141
+          },
+          {
+            "name": "Poczta Polska S.A.",
+            "count": 5
+          }
+        ],
+        "operated": 146
+      },
+      "freshness": {
+        "dated": 197,
+        "recent": 148,
+        "checked": 4,
+        "medianYear": 2025,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:33:09.661Z"
     },
     "recycling": {
       "count": 426,
@@ -2520,7 +3393,83 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:04.063Z"
+      "districts": {
+        "districts": 40,
+        "counted": 224,
+        "covered": 29,
+        "top": [
+          {
+            "place": "Q11701010",
+            "count": 32
+          },
+          {
+            "place": "Q2107492",
+            "count": 19
+          },
+          {
+            "place": "Q127098",
+            "count": 11
+          },
+          {
+            "place": "Q11796187",
+            "count": 11
+          },
+          {
+            "place": "Q5575662",
+            "count": 10
+          },
+          {
+            "place": "Q9303696",
+            "count": 10
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1671187",
+            "distance": 1177
+          },
+          {
+            "place": "Q1128426",
+            "distance": 1098
+          },
+          {
+            "place": "Q1108280",
+            "distance": 958
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 221,
+        "parsed": 207,
+        "allDay": 198,
+        "sundayOpen": 198,
+        "medianClose": 960
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "ElektroEko",
+            "count": 161
+          },
+          {
+            "name": "Asekol",
+            "count": 21
+          },
+          {
+            "name": "Polski Czerwony Krzyż",
+            "count": 15
+          }
+        ],
+        "operated": 227
+      },
+      "freshness": {
+        "dated": 426,
+        "recent": 258,
+        "checked": 4,
+        "medianYear": 2026,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:33:12.025Z"
     },
     "luggage-storage": {
       "count": 16,
@@ -2540,7 +3489,70 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:04.627Z"
+      "districts": {
+        "districts": 40,
+        "counted": 9,
+        "covered": 3,
+        "top": [
+          {
+            "place": "Q7095",
+            "count": 3
+          },
+          {
+            "place": "Q5202220",
+            "count": 2
+          },
+          {
+            "place": "Q11788209",
+            "count": 2
+          },
+          {
+            "place": "Q1020136",
+            "count": 1
+          },
+          {
+            "place": "Q6358262",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4821619",
+            "distance": 6732
+          },
+          {
+            "place": "Q7398155",
+            "distance": 6268
+          },
+          {
+            "place": "Q5575662",
+            "distance": 4896
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 5,
+        "parsed": 5,
+        "allDay": 4,
+        "sundayOpen": 5
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stołeczne Centrum Sportu AKTYWNA WARSZAWA",
+            "count": 3
+          }
+        ],
+        "operated": 4
+      },
+      "freshness": {
+        "dated": 16,
+        "recent": 11,
+        "checked": 10,
+        "medianYear": 2026,
+        "oldestYear": 2022
+      },
+      "updatedAt": "2026-11-02T05:33:12.517Z"
     },
     "libraries": {
       "count": 203,
@@ -2791,7 +3803,84 @@
         "stepFree": 35,
         "partlyStepFree": 4
       },
-      "updatedAt": "2026-11-01T10:38:05.469Z"
+      "districts": {
+        "districts": 40,
+        "counted": 131,
+        "covered": 28,
+        "top": [
+          {
+            "place": "Q11753163",
+            "count": 11
+          },
+          {
+            "place": "Q7084555",
+            "count": 8
+          },
+          {
+            "place": "Q7095",
+            "count": 7
+          },
+          {
+            "place": "Q1017790",
+            "count": 7
+          },
+          {
+            "place": "Q9303696",
+            "count": 7
+          },
+          {
+            "place": "Q127098",
+            "count": 6
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7082802",
+            "distance": 1782
+          },
+          {
+            "place": "Q4821619",
+            "distance": 1381
+          },
+          {
+            "place": "Q11833730",
+            "distance": 1263
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 138,
+        "parsed": 126,
+        "allDay": 3,
+        "sundayOpen": 8,
+        "medianClose": 1140
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Biblioteka Publiczna m.st. Warszawy",
+            "count": 46
+          },
+          {
+            "name": "Biblioteka Publiczna w Dzielnicy Śródmieście m.st. Warszawy",
+            "count": 14
+          },
+          {
+            "name": "Biblioteka Publiczna w Dzielnicy Mokotów m.st. Warszawy",
+            "count": 5
+          }
+        ],
+        "operated": 110,
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 203,
+        "recent": 128,
+        "checked": 51,
+        "medianYear": 2025,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:33:13.226Z"
     },
     "outdoor-gyms": {
       "count": 341,
@@ -2855,7 +3944,65 @@
         "stepFree": 9,
         "partlyStepFree": 5
       },
-      "updatedAt": "2026-11-01T10:38:06.975Z"
+      "districts": {
+        "districts": 40,
+        "counted": 163,
+        "covered": 29,
+        "top": [
+          {
+            "place": "Q11701010",
+            "count": 14
+          },
+          {
+            "place": "Q127098",
+            "count": 12
+          },
+          {
+            "place": "Q11796187",
+            "count": 9
+          },
+          {
+            "place": "Q7101",
+            "count": 8
+          },
+          {
+            "place": "Q2107492",
+            "count": 8
+          },
+          {
+            "place": "Q3648191",
+            "count": 8
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7082802",
+            "distance": 1055
+          },
+          {
+            "place": "Q1671187",
+            "distance": 960
+          },
+          {
+            "place": "Q4937226",
+            "distance": 900
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 29,
+        "parsed": 29,
+        "allDay": 29,
+        "sundayOpen": 29
+      },
+      "freshness": {
+        "dated": 341,
+        "recent": 143,
+        "checked": 14,
+        "medianYear": 2024,
+        "oldestYear": 2016
+      },
+      "updatedAt": "2026-11-02T05:33:14.587Z"
     },
     "camp-sites": {
       "count": 1,
@@ -2866,7 +4013,32 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:07.579Z"
+      "districts": {
+        "districts": 40,
+        "counted": 1,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q1128426",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q104816854",
+            "distance": 9539
+          },
+          {
+            "place": "Q104805768",
+            "distance": 9482
+          },
+          {
+            "place": "Q1671187",
+            "distance": 8597
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:33:15.182Z"
     },
     "shelters": {
       "count": 17,
@@ -2902,7 +4074,46 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:09.977Z"
+      "districts": {
+        "districts": 40,
+        "counted": 6,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q11788209",
+            "count": 4
+          },
+          {
+            "place": "Q1671187",
+            "count": 1
+          },
+          {
+            "place": "Q11798154",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4821619",
+            "distance": 5230
+          },
+          {
+            "place": "Q5201987",
+            "distance": 4609
+          },
+          {
+            "place": "Q9364515",
+            "distance": 4566
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 17,
+        "recent": 8,
+        "medianYear": 2024,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:33:17.262Z"
     },
     "rest-areas": {
       "count": 0,
@@ -2913,7 +4124,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:10.576Z"
+      "updatedAt": "2026-11-02T05:33:17.804Z"
     },
     "dump-stations": {
       "count": 0,
@@ -2924,7 +4135,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:11.117Z"
+      "updatedAt": "2026-11-02T05:33:18.137Z"
     },
     "post-offices": {
       "count": 187,
@@ -3175,7 +4386,83 @@
         "stepFree": 84,
         "partlyStepFree": 8
       },
-      "updatedAt": "2026-11-01T10:38:12.044Z"
+      "districts": {
+        "districts": 40,
+        "counted": 98,
+        "covered": 27,
+        "top": [
+          {
+            "place": "Q7095",
+            "count": 8
+          },
+          {
+            "place": "Q11782027",
+            "count": 8
+          },
+          {
+            "place": "Q1017790",
+            "count": 7
+          },
+          {
+            "place": "Q11701010",
+            "count": 5
+          },
+          {
+            "place": "Q2107492",
+            "count": 4
+          },
+          {
+            "place": "Q1128426",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4937226",
+            "distance": 1574
+          },
+          {
+            "place": "Q4821619",
+            "distance": 1427
+          },
+          {
+            "place": "Q9364515",
+            "distance": 1136
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 147,
+        "parsed": 142,
+        "allDay": 1,
+        "sundayOpen": 10,
+        "medianClose": 1200
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Poczta Polska",
+            "count": 129
+          },
+          {
+            "name": "DPD",
+            "count": 9
+          },
+          {
+            "name": "Nova Post",
+            "count": 4
+          }
+        ],
+        "operated": 153
+      },
+      "freshness": {
+        "dated": 187,
+        "recent": 152,
+        "checked": 65,
+        "medianYear": 2025,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:33:18.723Z"
     },
     "showers": {
       "count": 13,
@@ -3186,7 +4473,50 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:12.921Z"
+      "districts": {
+        "districts": 40,
+        "counted": 12,
+        "covered": 3,
+        "top": [
+          {
+            "place": "Q1020136",
+            "count": 7
+          },
+          {
+            "place": "Q3648191",
+            "count": 3
+          },
+          {
+            "place": "Q11782027",
+            "count": 1
+          },
+          {
+            "place": "Q7398155",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q11798154",
+            "distance": 7327
+          },
+          {
+            "place": "Q5575662",
+            "distance": 6473
+          },
+          {
+            "place": "Q2107492",
+            "distance": 5894
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 13,
+        "recent": 3,
+        "medianYear": 2024,
+        "oldestYear": 2022
+      },
+      "updatedAt": "2026-11-02T05:33:19.094Z"
     },
     "fireplaces": {
       "count": 41,
@@ -3197,7 +4527,54 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:15.318Z"
+      "districts": {
+        "districts": 40,
+        "counted": 11,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q7101",
+            "count": 4
+          },
+          {
+            "place": "Q7425174",
+            "count": 4
+          },
+          {
+            "place": "Q1108280",
+            "count": 2
+          },
+          {
+            "place": "Q2107492",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7082802",
+            "distance": 5140
+          },
+          {
+            "place": "Q9303696",
+            "distance": 4894
+          },
+          {
+            "place": "Q11833730",
+            "distance": 4819
+          }
+        ]
+      },
+      "details": {
+        "seasonal": 2
+      },
+      "freshness": {
+        "dated": 41,
+        "recent": 21,
+        "checked": 3,
+        "medianYear": 2025,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:33:20.693Z"
     },
     "air-pumps": {
       "count": 0,
@@ -3397,7 +4774,60 @@
         "stepFree": 16,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:18.980Z"
+      "districts": {
+        "districts": 40,
+        "counted": 9612,
+        "covered": 40,
+        "top": [
+          {
+            "place": "Q11753163",
+            "count": 722
+          },
+          {
+            "place": "Q1128426",
+            "count": 613
+          },
+          {
+            "place": "Q11782027",
+            "count": 494
+          },
+          {
+            "place": "Q7095",
+            "count": 466
+          },
+          {
+            "place": "Q127098",
+            "count": 453
+          },
+          {
+            "place": "Q6358262",
+            "count": 429
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 15,
+        "parsed": 15,
+        "allDay": 15,
+        "sundayOpen": 15
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Zarząd Zieleni",
+            "count": 15
+          }
+        ],
+        "operated": 15
+      },
+      "freshness": {
+        "dated": 16524,
+        "recent": 5834,
+        "checked": 290,
+        "medianYear": 2023,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:33:24.665Z"
     },
     "compressed-air": {
       "count": 0,
@@ -3607,7 +5037,78 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:17.444Z"
+      "districts": {
+        "districts": 40,
+        "counted": 91,
+        "covered": 22,
+        "top": [
+          {
+            "place": "Q11782027",
+            "count": 11
+          },
+          {
+            "place": "Q127098",
+            "count": 8
+          },
+          {
+            "place": "Q6440725",
+            "count": 8
+          },
+          {
+            "place": "Q1017790",
+            "count": 5
+          },
+          {
+            "place": "Q9303696",
+            "count": 5
+          },
+          {
+            "place": "Q11753163",
+            "count": 5
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7398155",
+            "distance": 1506
+          },
+          {
+            "place": "Q1671187",
+            "distance": 1291
+          },
+          {
+            "place": "Q7425174",
+            "distance": 1177
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 33,
+        "parsed": 33,
+        "allDay": 32,
+        "sundayOpen": 32
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Orlen",
+            "count": 4
+          },
+          {
+            "name": "PKN Orlen",
+            "count": 3
+          }
+        ],
+        "operated": 28
+      },
+      "freshness": {
+        "dated": 184,
+        "recent": 105,
+        "checked": 39,
+        "medianYear": 2025,
+        "oldestYear": 2016
+      },
+      "updatedAt": "2026-11-02T05:33:22.439Z"
     },
     "trash-bins": {
       "count": 8184,
@@ -3709,7 +5210,60 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:38:21.004Z"
+      "districts": {
+        "districts": 40,
+        "counted": 4487,
+        "covered": 39,
+        "top": [
+          {
+            "place": "Q11782027",
+            "count": 330
+          },
+          {
+            "place": "Q11788209",
+            "count": 311
+          },
+          {
+            "place": "Q11796187",
+            "count": 251
+          },
+          {
+            "place": "Q11753163",
+            "count": 241
+          },
+          {
+            "place": "Q127098",
+            "count": 197
+          },
+          {
+            "place": "Q2107492",
+            "count": 197
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7082802",
+            "distance": 947
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "McDonald's",
+            "count": 3
+          }
+        ],
+        "operated": 9
+      },
+      "freshness": {
+        "dated": 8184,
+        "recent": 2910,
+        "checked": 419,
+        "medianYear": 2023,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:33:26.852Z"
     }
   }
 }

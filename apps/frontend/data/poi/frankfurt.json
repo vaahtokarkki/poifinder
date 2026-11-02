@@ -1,9 +1,9 @@
 {
   "city": "frankfurt",
-  "generatedAt": "2026-11-01T10:45:50.808Z",
+  "generatedAt": "2026-11-02T05:34:42.815Z",
   "categories": {
     "toilets": {
-      "count": 163,
+      "count": 164,
       "pois": [
         {
           "id": "node/11990670036",
@@ -238,8 +238,8 @@
       ],
       "stats": {
         "free": 79,
-        "paid": 33,
-        "stepFree": 76,
+        "paid": 34,
+        "stepFree": 77,
         "partlyStepFree": 13
       },
       "near": [
@@ -254,7 +254,7 @@
         },
         {
           "landmark": "Q198106",
-          "within": 13,
+          "within": 14,
           "distance": 68,
           "bearing": 101,
           "poi": "node/270127797",
@@ -280,7 +280,77 @@
           "lon": 8.649847
         }
       ],
-      "updatedAt": "2026-11-01T10:45:23.051Z"
+      "districts": {
+        "districts": 12,
+        "counted": 50,
+        "covered": 9,
+        "top": [
+          {
+            "place": "Q449266",
+            "count": 12
+          },
+          {
+            "place": "Q1376033",
+            "count": 8
+          },
+          {
+            "place": "Q1236497",
+            "count": 7
+          },
+          {
+            "place": "Q451033",
+            "count": 6
+          },
+          {
+            "place": "Q151535",
+            "count": 6
+          },
+          {
+            "place": "Q1662047",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1343216",
+            "distance": 1494
+          },
+          {
+            "place": "Q1094030",
+            "distance": 915
+          },
+          {
+            "place": "Q1922140",
+            "distance": 705
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 31,
+        "parsed": 24,
+        "allDay": 13,
+        "sundayOpen": 19,
+        "medianClose": 1320
+      },
+      "details": {
+        "price": {
+          "currency": "EUR",
+          "count": 7,
+          "min": 0.5,
+          "max": 1
+        },
+        "changingTable": 26,
+        "customersOnly": 28,
+        "seasonal": 2
+      },
+      "freshness": {
+        "dated": 164,
+        "recent": 77,
+        "checked": 11,
+        "medianYear": 2024,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:34:16.151Z"
     },
     "drinking-water": {
       "count": 38,
@@ -544,7 +614,79 @@
           "lon": 8.65322
         }
       ],
-      "updatedAt": "2026-11-01T10:45:25.296Z"
+      "districts": {
+        "districts": 12,
+        "counted": 14,
+        "covered": 4,
+        "top": [
+          {
+            "place": "Q151535",
+            "count": 4
+          },
+          {
+            "place": "Q449266",
+            "count": 3
+          },
+          {
+            "place": "Q1236497",
+            "count": 3
+          },
+          {
+            "place": "Q451033",
+            "count": 2
+          },
+          {
+            "place": "Q1206173",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 3178
+          },
+          {
+            "place": "Q1444858",
+            "distance": 3166
+          },
+          {
+            "place": "Q1662047",
+            "distance": 1869
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 23,
+        "parsed": 23,
+        "allDay": 16,
+        "sundayOpen": 23,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Frankfurt am Main",
+            "count": 17
+          },
+          {
+            "name": "Mainova",
+            "count": 7
+          }
+        ],
+        "operated": 24,
+        "customersOnly": 1,
+        "bottle": 25,
+        "seasonal": 4,
+        "disused": 1
+      },
+      "freshness": {
+        "dated": 38,
+        "recent": 27,
+        "checked": 1,
+        "medianYear": 2026,
+        "oldestYear": 2015
+      },
+      "updatedAt": "2026-11-02T05:34:18.087Z"
     },
     "playgrounds": {
       "count": 681,
@@ -761,7 +903,70 @@
         "stepFree": 59,
         "partlyStepFree": 26
       },
-      "updatedAt": "2026-11-01T10:45:26.285Z"
+      "districts": {
+        "districts": 12,
+        "counted": 120,
+        "covered": 12,
+        "top": [
+          {
+            "place": "Q1094030",
+            "count": 19
+          },
+          {
+            "place": "Q449905",
+            "count": 17
+          },
+          {
+            "place": "Q1922140",
+            "count": 16
+          },
+          {
+            "place": "Q1662047",
+            "count": 15
+          },
+          {
+            "place": "Q1206173",
+            "count": 12
+          },
+          {
+            "place": "Q451033",
+            "count": 9
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 21,
+        "parsed": 16,
+        "allDay": 2,
+        "sundayOpen": 16,
+        "medianClose": 1200
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Neu-Isenburg",
+            "count": 22
+          },
+          {
+            "name": "Stadt Frankfurt am Main",
+            "count": 9
+          },
+          {
+            "name": "Abenteuerspielplatz Riederwald e.V.",
+            "count": 3
+          }
+        ],
+        "operated": 54,
+        "customersOnly": 17
+      },
+      "freshness": {
+        "dated": 681,
+        "recent": 127,
+        "checked": 1,
+        "medianYear": 2022,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:34:19.071Z"
     },
     "parking": {
       "count": 2364,
@@ -1039,7 +1244,77 @@
         "stepFree": 213,
         "partlyStepFree": 31
       },
-      "updatedAt": "2026-11-01T10:45:27.417Z"
+      "districts": {
+        "districts": 12,
+        "counted": 569,
+        "covered": 12,
+        "top": [
+          {
+            "place": "Q1094030",
+            "count": 284
+          },
+          {
+            "place": "Q1662047",
+            "count": 73
+          },
+          {
+            "place": "Q449266",
+            "count": 41
+          },
+          {
+            "place": "Q449905",
+            "count": 36
+          },
+          {
+            "place": "Q1444858",
+            "count": 32
+          },
+          {
+            "place": "Q1376033",
+            "count": 23
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 79,
+        "parsed": 73,
+        "allDay": 43,
+        "sundayOpen": 64,
+        "medianClose": 1440
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Parkhaus Betriebs-Gesellschaft",
+            "count": 19
+          },
+          {
+            "name": "Messe Frankfurt",
+            "count": 16
+          },
+          {
+            "name": "REWE",
+            "count": 5
+          }
+        ],
+        "operated": 137,
+        "price": {
+          "currency": "EUR",
+          "count": 21,
+          "min": 0.5,
+          "max": 11
+        },
+        "customersOnly": 419,
+        "seasonal": 2
+      },
+      "freshness": {
+        "dated": 2364,
+        "recent": 657,
+        "checked": 16,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:34:20.717Z"
     },
     "charging-stations": {
       "count": 334,
@@ -1139,7 +1414,86 @@
         "stepFree": 4,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:28.001Z"
+      "districts": {
+        "districts": 12,
+        "counted": 106,
+        "covered": 10,
+        "top": [
+          {
+            "place": "Q449266",
+            "count": 22
+          },
+          {
+            "place": "Q449905",
+            "count": 21
+          },
+          {
+            "place": "Q1094030",
+            "count": 11
+          },
+          {
+            "place": "Q1376033",
+            "count": 10
+          },
+          {
+            "place": "Q1206173",
+            "count": 10
+          },
+          {
+            "place": "Q1236497",
+            "count": 9
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 715
+          },
+          {
+            "place": "Q1343216",
+            "distance": 711
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 28,
+        "parsed": 28,
+        "allDay": 23,
+        "sundayOpen": 26,
+        "medianClose": 1260
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "EZE",
+            "count": 44
+          },
+          {
+            "name": "Qwello",
+            "count": 34
+          },
+          {
+            "name": "Mainova",
+            "count": 27
+          }
+        ],
+        "operated": 267,
+        "price": {
+          "currency": "EUR",
+          "count": 3,
+          "min": 0.5,
+          "max": 0.59
+        },
+        "customersOnly": 21
+      },
+      "freshness": {
+        "dated": 334,
+        "recent": 275,
+        "checked": 2,
+        "medianYear": 2025,
+        "oldestYear": 2017
+      },
+      "updatedAt": "2026-11-02T05:34:21.226Z"
     },
     "gas-stations": {
       "count": 76,
@@ -1332,6 +1686,7 @@
           "name": "Tankstation Offenbach",
           "lat": 50.084191,
           "lon": 8.773666,
+          "openingHours": "Mo-Fr 06:00-22:00; Sa,Su 08:00-22:00",
           "wheelchair": "limited"
         },
         {
@@ -1342,13 +1697,6 @@
           "address": "Martin-Behaim-Straße 3",
           "openingHours": "Mo-Fr 06:00-22:00; Sa 06:00-20:00; Su,PH off",
           "wheelchair": "limited"
-        },
-        {
-          "id": "way/61408754",
-          "name": "Esso Tankstelle",
-          "lat": 50.082785,
-          "lon": 8.775103,
-          "address": "Waldstraße 255"
         },
         {
           "id": "node/387870088",
@@ -1381,6 +1729,14 @@
           "address": "An der A5",
           "openingHours": "24/7",
           "wheelchair": "yes"
+        },
+        {
+          "id": "node/199297058",
+          "name": "bft",
+          "lat": 50.122989,
+          "lon": 8.789704,
+          "openingHours": "Mo-Fr 05:00-24:00; Sa,Su 07:00-24:00",
+          "wheelchair": "yes"
         }
       ],
       "stats": {
@@ -1389,7 +1745,80 @@
         "stepFree": 36,
         "partlyStepFree": 13
       },
-      "updatedAt": "2026-11-01T10:45:28.653Z"
+      "districts": {
+        "districts": 12,
+        "counted": 9,
+        "covered": 3,
+        "top": [
+          {
+            "place": "Q1662047",
+            "count": 3
+          },
+          {
+            "place": "Q1444858",
+            "count": 2
+          },
+          {
+            "place": "Q1206173",
+            "count": 2
+          },
+          {
+            "place": "Q451033",
+            "count": 1
+          },
+          {
+            "place": "Q449905",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1376033",
+            "distance": 1725
+          },
+          {
+            "place": "Q1922140",
+            "distance": 1263
+          },
+          {
+            "place": "Q1343216",
+            "distance": 1169
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 63,
+        "parsed": 62,
+        "allDay": 36,
+        "sundayOpen": 58,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Aral",
+            "count": 14
+          },
+          {
+            "name": "Esso",
+            "count": 11
+          },
+          {
+            "name": "Shell",
+            "count": 10
+          }
+        ],
+        "operated": 69,
+        "customersOnly": 2
+      },
+      "freshness": {
+        "dated": 76,
+        "recent": 42,
+        "checked": 9,
+        "medianYear": 2025,
+        "oldestYear": 2015
+      },
+      "updatedAt": "2026-11-02T05:34:21.778Z"
     },
     "ice-cream": {
       "count": 89,
@@ -1627,7 +2056,66 @@
         "stepFree": 14,
         "partlyStepFree": 15
       },
-      "updatedAt": "2026-11-01T10:45:29.303Z"
+      "districts": {
+        "districts": 12,
+        "counted": 42,
+        "covered": 7,
+        "top": [
+          {
+            "place": "Q449905",
+            "count": 15
+          },
+          {
+            "place": "Q449266",
+            "count": 9
+          },
+          {
+            "place": "Q151535",
+            "count": 6
+          },
+          {
+            "place": "Q1236497",
+            "count": 4
+          },
+          {
+            "place": "Q1376033",
+            "count": 3
+          },
+          {
+            "place": "Q451033",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 1415
+          },
+          {
+            "place": "Q1444858",
+            "distance": 1297
+          },
+          {
+            "place": "Q1343216",
+            "distance": 1072
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 54,
+        "parsed": 42,
+        "allDay": 0,
+        "sundayOpen": 37,
+        "medianClose": 1260
+      },
+      "freshness": {
+        "dated": 89,
+        "recent": 61,
+        "checked": 12,
+        "medianYear": 2025,
+        "oldestYear": 2020
+      },
+      "updatedAt": "2026-11-02T05:34:22.467Z"
     },
     "dog-parks": {
       "count": 18,
@@ -1679,7 +2167,43 @@
         "stepFree": 7,
         "partlyStepFree": 4
       },
-      "updatedAt": "2026-11-01T10:45:29.881Z"
+      "districts": {
+        "districts": 12,
+        "counted": 4,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q449905",
+            "count": 2
+          },
+          {
+            "place": "Q1444858",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1343216",
+            "distance": 3700
+          },
+          {
+            "place": "Q151535",
+            "distance": 2004
+          },
+          {
+            "place": "Q451033",
+            "distance": 1849
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 18,
+        "recent": 5,
+        "checked": 1,
+        "medianYear": 2023,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:34:22.900Z"
     },
     "picnic-spots": {
       "count": 189,
@@ -1710,7 +2234,62 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:31.234Z"
+      "districts": {
+        "districts": 12,
+        "counted": 54,
+        "covered": 4,
+        "top": [
+          {
+            "place": "Q1922140",
+            "count": 27
+          },
+          {
+            "place": "Q451033",
+            "count": 4
+          },
+          {
+            "place": "Q449905",
+            "count": 4
+          },
+          {
+            "place": "Q1094030",
+            "count": 4
+          },
+          {
+            "place": "Q449266",
+            "count": 3
+          },
+          {
+            "place": "Q1444858",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1376033",
+            "distance": 1085
+          },
+          {
+            "place": "Q1343216",
+            "distance": 654
+          },
+          {
+            "place": "Q151535",
+            "distance": 651
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 189,
+        "recent": 103,
+        "checked": 48,
+        "medianYear": 2025,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:34:24.017Z"
     },
     "viewpoints": {
       "count": 42,
@@ -1814,7 +2393,64 @@
         "stepFree": 5,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:45:32.061Z"
+      "districts": {
+        "districts": 12,
+        "counted": 7,
+        "covered": 6,
+        "top": [
+          {
+            "place": "Q449266",
+            "count": 2
+          },
+          {
+            "place": "Q151535",
+            "count": 1
+          },
+          {
+            "place": "Q1236497",
+            "count": 1
+          },
+          {
+            "place": "Q1444858",
+            "count": 1
+          },
+          {
+            "place": "Q1206173",
+            "count": 1
+          },
+          {
+            "place": "Q1343216",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 2147
+          },
+          {
+            "place": "Q1662047",
+            "distance": 2040
+          },
+          {
+            "place": "Q1376033",
+            "distance": 1349
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 4,
+        "parsed": 1,
+        "allDay": 0,
+        "sundayOpen": 1
+      },
+      "freshness": {
+        "dated": 42,
+        "recent": 16,
+        "medianYear": 2024,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:34:24.744Z"
     },
     "beaches": {
       "count": 4,
@@ -1825,10 +2461,30 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:32.694Z"
+      "districts": {
+        "districts": 12,
+        "counted": 0,
+        "covered": 0,
+        "top": [],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 10318
+          },
+          {
+            "place": "Q1662047",
+            "distance": 6403
+          },
+          {
+            "place": "Q449905",
+            "distance": 5476
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:34:25.219Z"
     },
     "atms": {
-      "count": 228,
+      "count": 229,
       "pois": [
         {
           "id": "node/270131171",
@@ -2072,7 +2728,84 @@
         "stepFree": 122,
         "partlyStepFree": 9
       },
-      "updatedAt": "2026-11-01T10:45:33.443Z"
+      "districts": {
+        "districts": 12,
+        "counted": 95,
+        "covered": 9,
+        "top": [
+          {
+            "place": "Q449266",
+            "count": 31
+          },
+          {
+            "place": "Q1376033",
+            "count": 15
+          },
+          {
+            "place": "Q151535",
+            "count": 13
+          },
+          {
+            "place": "Q451033",
+            "count": 11
+          },
+          {
+            "place": "Q449905",
+            "count": 8
+          },
+          {
+            "place": "Q1236497",
+            "count": 6
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1444858",
+            "distance": 1450
+          },
+          {
+            "place": "Q1343216",
+            "distance": 1016
+          },
+          {
+            "place": "Q1662047",
+            "distance": 700
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 101,
+        "parsed": 83,
+        "allDay": 20,
+        "sundayOpen": 41,
+        "medianClose": 1110
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Euronet",
+            "count": 30
+          },
+          {
+            "name": "Frankfurter Sparkasse",
+            "count": 18
+          },
+          {
+            "name": "Sparda-Bank Hessen",
+            "count": 11
+          }
+        ],
+        "operated": 195,
+        "disused": 1
+      },
+      "freshness": {
+        "dated": 229,
+        "recent": 169,
+        "checked": 99,
+        "medianYear": 2025,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:34:25.826Z"
     },
     "post-boxes": {
       "count": 471,
@@ -2268,10 +3001,63 @@
         "stepFree": 23,
         "partlyStepFree": 3
       },
-      "updatedAt": "2026-11-01T10:45:34.696Z"
+      "districts": {
+        "districts": 12,
+        "counted": 128,
+        "covered": 11,
+        "top": [
+          {
+            "place": "Q449905",
+            "count": 23
+          },
+          {
+            "place": "Q449266",
+            "count": 19
+          },
+          {
+            "place": "Q151535",
+            "count": 16
+          },
+          {
+            "place": "Q1376033",
+            "count": 16
+          },
+          {
+            "place": "Q451033",
+            "count": 12
+          },
+          {
+            "place": "Q1662047",
+            "count": 10
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1343216",
+            "distance": 554
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Deutsche Post",
+            "count": 460
+          }
+        ],
+        "operated": 462
+      },
+      "freshness": {
+        "dated": 471,
+        "recent": 309,
+        "checked": 53,
+        "medianYear": 2025,
+        "oldestYear": 2021
+      },
+      "updatedAt": "2026-11-02T05:34:26.955Z"
     },
     "recycling": {
-      "count": 1071,
+      "count": 1072,
       "pois": [
         {
           "id": "way/47503257",
@@ -2479,7 +3265,70 @@
         "stepFree": 26,
         "partlyStepFree": 4
       },
-      "updatedAt": "2026-11-01T10:45:36.675Z"
+      "districts": {
+        "districts": 12,
+        "counted": 207,
+        "covered": 12,
+        "top": [
+          {
+            "place": "Q449905",
+            "count": 43
+          },
+          {
+            "place": "Q1094030",
+            "count": 29
+          },
+          {
+            "place": "Q1662047",
+            "count": 27
+          },
+          {
+            "place": "Q449266",
+            "count": 19
+          },
+          {
+            "place": "Q151535",
+            "count": 19
+          },
+          {
+            "place": "Q1206173",
+            "count": 16
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 92,
+        "parsed": 84,
+        "allDay": 17,
+        "sundayOpen": 22,
+        "medianClose": 1140
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Deutsches Rotes Kreuz",
+            "count": 111
+          },
+          {
+            "name": "Frankfurter Entsorgungs- und Service GmbH",
+            "count": 82
+          },
+          {
+            "name": "DRK",
+            "count": 22
+          }
+        ],
+        "operated": 333,
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 1072,
+        "recent": 783,
+        "checked": 15,
+        "medianYear": 2025,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:34:28.558Z"
     },
     "luggage-storage": {
       "count": 11,
@@ -2490,7 +3339,45 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:37.229Z"
+      "districts": {
+        "districts": 12,
+        "counted": 9,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q451033",
+            "count": 5
+          },
+          {
+            "place": "Q449266",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 6760
+          },
+          {
+            "place": "Q1343216",
+            "distance": 6093
+          },
+          {
+            "place": "Q1444858",
+            "distance": 3428
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 11,
+        "recent": 5,
+        "medianYear": 2023,
+        "oldestYear": 2016
+      },
+      "updatedAt": "2026-11-02T05:34:28.911Z"
     },
     "libraries": {
       "count": 113,
@@ -2735,10 +3622,86 @@
         "stepFree": 29,
         "partlyStepFree": 3
       },
-      "updatedAt": "2026-11-01T10:45:37.821Z"
+      "districts": {
+        "districts": 12,
+        "counted": 26,
+        "covered": 6,
+        "top": [
+          {
+            "place": "Q449905",
+            "count": 6
+          },
+          {
+            "place": "Q151535",
+            "count": 5
+          },
+          {
+            "place": "Q451033",
+            "count": 3
+          },
+          {
+            "place": "Q1094030",
+            "count": 3
+          },
+          {
+            "place": "Q1236497",
+            "count": 2
+          },
+          {
+            "place": "Q1662047",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1343216",
+            "distance": 1120
+          },
+          {
+            "place": "Q1376033",
+            "distance": 863
+          },
+          {
+            "place": "Q1662047",
+            "distance": 791
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 51,
+        "parsed": 45,
+        "allDay": 14,
+        "sundayOpen": 16,
+        "medianClose": 1140
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Frankfurt",
+            "count": 12
+          },
+          {
+            "name": "Stadt Frankfurt am Main",
+            "count": 4
+          },
+          {
+            "name": "Stadtbibliothek Offenbach am Main",
+            "count": 3
+          }
+        ],
+        "operated": 32
+      },
+      "freshness": {
+        "dated": 113,
+        "recent": 88,
+        "checked": 51,
+        "medianYear": 2025,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:34:29.382Z"
     },
     "outdoor-gyms": {
-      "count": 50,
+      "count": 51,
       "pois": [
         {
           "id": "node/6543248010",
@@ -2779,7 +3742,66 @@
         "stepFree": 6,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:38.999Z"
+      "districts": {
+        "districts": 12,
+        "counted": 6,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q1206173",
+            "count": 3
+          },
+          {
+            "place": "Q449266",
+            "count": 1
+          },
+          {
+            "place": "Q1343216",
+            "count": 1
+          },
+          {
+            "place": "Q1094030",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q451033",
+            "distance": 1561
+          },
+          {
+            "place": "Q1376033",
+            "distance": 1510
+          },
+          {
+            "place": "Q1662047",
+            "distance": 1196
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 3,
+        "parsed": 3,
+        "allDay": 3,
+        "sundayOpen": 3
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "4FCIRCLE",
+            "count": 9
+          }
+        ],
+        "operated": 9
+      },
+      "freshness": {
+        "dated": 51,
+        "recent": 34,
+        "checked": 6,
+        "medianYear": 2025,
+        "oldestYear": 2022
+      },
+      "updatedAt": "2026-11-02T05:34:30.307Z"
     },
     "camp-sites": {
       "count": 3,
@@ -2810,7 +3832,27 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:39.640Z"
+      "districts": {
+        "districts": 12,
+        "counted": 0,
+        "covered": 0,
+        "top": [],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 10531
+          },
+          {
+            "place": "Q1662047",
+            "distance": 10364
+          },
+          {
+            "place": "Q1444858",
+            "distance": 10015
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:34:30.760Z"
     },
     "shelters": {
       "count": 30,
@@ -2908,7 +3950,42 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:41.936Z"
+      "districts": {
+        "districts": 12,
+        "counted": 1,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q1343216",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 3865
+          },
+          {
+            "place": "Q451033",
+            "distance": 2722
+          },
+          {
+            "place": "Q151535",
+            "distance": 2263
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 30,
+        "recent": 15,
+        "checked": 3,
+        "medianYear": 2025,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:34:32.445Z"
     },
     "rest-areas": {
       "count": 8,
@@ -2946,7 +4023,39 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:42.600Z"
+      "districts": {
+        "districts": 12,
+        "counted": 2,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q1444858",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1343216",
+            "distance": 8127
+          },
+          {
+            "place": "Q449905",
+            "distance": 5484
+          },
+          {
+            "place": "Q1236497",
+            "distance": 4899
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 8,
+        "recent": 5,
+        "checked": 2,
+        "medianYear": 2024,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:34:32.926Z"
     },
     "dump-stations": {
       "count": 0,
@@ -2957,7 +4066,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:43.021Z"
+      "updatedAt": "2026-11-02T05:34:33.153Z"
     },
     "post-offices": {
       "count": 67,
@@ -3197,7 +4306,83 @@
         "stepFree": 15,
         "partlyStepFree": 3
       },
-      "updatedAt": "2026-11-01T10:45:43.603Z"
+      "districts": {
+        "districts": 12,
+        "counted": 17,
+        "covered": 6,
+        "top": [
+          {
+            "place": "Q449266",
+            "count": 4
+          },
+          {
+            "place": "Q1094030",
+            "count": 4
+          },
+          {
+            "place": "Q1662047",
+            "count": 3
+          },
+          {
+            "place": "Q449905",
+            "count": 2
+          },
+          {
+            "place": "Q1376033",
+            "count": 2
+          },
+          {
+            "place": "Q151535",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 1478
+          },
+          {
+            "place": "Q1444858",
+            "distance": 1248
+          },
+          {
+            "place": "Q451033",
+            "distance": 976
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 54,
+        "parsed": 48,
+        "allDay": 0,
+        "sundayOpen": 7,
+        "medianClose": 1080
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Deutsche Post",
+            "count": 18
+          },
+          {
+            "name": "Hermes",
+            "count": 9
+          },
+          {
+            "name": "DHL",
+            "count": 6
+          }
+        ],
+        "operated": 48
+      },
+      "freshness": {
+        "dated": 67,
+        "recent": 45,
+        "checked": 8,
+        "medianYear": 2025,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:34:33.587Z"
     },
     "showers": {
       "count": 28,
@@ -3208,7 +4393,46 @@
         "stepFree": 0,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:45:44.122Z"
+      "districts": {
+        "districts": 12,
+        "counted": 2,
+        "covered": 2,
+        "top": [
+          {
+            "place": "Q449905",
+            "count": 1
+          },
+          {
+            "place": "Q1662047",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1343216",
+            "distance": 6043
+          },
+          {
+            "place": "Q1922140",
+            "distance": 3220
+          },
+          {
+            "place": "Q1444858",
+            "distance": 1998
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 2
+      },
+      "freshness": {
+        "dated": 28,
+        "recent": 8,
+        "checked": 4,
+        "medianYear": 2024,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:34:33.911Z"
     },
     "fireplaces": {
       "count": 11,
@@ -3250,7 +4474,34 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:45.548Z"
+      "districts": {
+        "districts": 12,
+        "counted": 0,
+        "covered": 0,
+        "top": [],
+        "farthest": [
+          {
+            "place": "Q451033",
+            "distance": 3070
+          },
+          {
+            "place": "Q151535",
+            "distance": 3062
+          },
+          {
+            "place": "Q1236497",
+            "distance": 3035
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 11,
+        "recent": 5,
+        "checked": 2,
+        "medianYear": 2024,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:34:35.171Z"
     },
     "air-pumps": {
       "count": 0,
@@ -3258,7 +4509,7 @@
       "updatedAt": "2026-08-17T04:03:29.203Z"
     },
     "benches": {
-      "count": 5649,
+      "count": 5670,
       "pois": [
         {
           "id": "node/14031784718",
@@ -3429,7 +4680,48 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:48.926Z"
+      "districts": {
+        "districts": 12,
+        "counted": 1481,
+        "covered": 12,
+        "top": [
+          {
+            "place": "Q451033",
+            "count": 310
+          },
+          {
+            "place": "Q1376033",
+            "count": 246
+          },
+          {
+            "place": "Q449905",
+            "count": 197
+          },
+          {
+            "place": "Q1094030",
+            "count": 139
+          },
+          {
+            "place": "Q449266",
+            "count": 134
+          },
+          {
+            "place": "Q151535",
+            "count": 108
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 6
+      },
+      "freshness": {
+        "dated": 5670,
+        "recent": 3361,
+        "checked": 286,
+        "medianYear": 2025,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:34:39.680Z"
     },
     "compressed-air": {
       "count": 10,
@@ -3664,10 +4956,77 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:47.563Z"
+      "districts": {
+        "districts": 12,
+        "counted": 19,
+        "covered": 7,
+        "top": [
+          {
+            "place": "Q449266",
+            "count": 3
+          },
+          {
+            "place": "Q449905",
+            "count": 3
+          },
+          {
+            "place": "Q1376033",
+            "count": 3
+          },
+          {
+            "place": "Q1094030",
+            "count": 3
+          },
+          {
+            "place": "Q451033",
+            "count": 2
+          },
+          {
+            "place": "Q1662047",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1922140",
+            "distance": 1420
+          },
+          {
+            "place": "Q1343216",
+            "distance": 1182
+          },
+          {
+            "place": "Q1662047",
+            "distance": 666
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 23,
+        "parsed": 23,
+        "allDay": 23,
+        "sundayOpen": 23
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Frankfurt",
+            "count": 10
+          }
+        ],
+        "operated": 17
+      },
+      "freshness": {
+        "dated": 45,
+        "recent": 33,
+        "checked": 11,
+        "medianYear": 2025,
+        "oldestYear": 2015
+      },
+      "updatedAt": "2026-11-02T05:34:36.997Z"
     },
     "trash-bins": {
-      "count": 4364,
+      "count": 4379,
       "pois": [
         {
           "id": "node/11194406059",
@@ -3857,7 +5216,63 @@
         "stepFree": 97,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:45:50.706Z"
+      "districts": {
+        "districts": 12,
+        "counted": 1587,
+        "covered": 12,
+        "top": [
+          {
+            "place": "Q451033",
+            "count": 296
+          },
+          {
+            "place": "Q1376033",
+            "count": 278
+          },
+          {
+            "place": "Q449905",
+            "count": 264
+          },
+          {
+            "place": "Q1094030",
+            "count": 225
+          },
+          {
+            "place": "Q151535",
+            "count": 108
+          },
+          {
+            "place": "Q449266",
+            "count": 98
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Frankfurter Entsorgungs- und Service GmbH",
+            "count": 322
+          },
+          {
+            "name": "FES",
+            "count": 28
+          },
+          {
+            "name": "Stadt Frankfurt am Main",
+            "count": 3
+          }
+        ],
+        "operated": 362,
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 4379,
+        "recent": 3117,
+        "checked": 208,
+        "medianYear": 2025,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:34:42.708Z"
     }
   }
 }

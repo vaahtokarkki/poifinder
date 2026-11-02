@@ -1,6 +1,6 @@
 {
   "city": "rovaniemi",
-  "generatedAt": "2026-11-01T10:30:56.594Z",
+  "generatedAt": "2026-11-02T05:30:35.970Z",
   "categories": {
     "toilets": {
       "count": 24,
@@ -75,7 +75,24 @@
         "stepFree": 3,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:30:35.901Z"
+      "hours": {
+        "tagged": 4,
+        "parsed": 4,
+        "allDay": 1,
+        "sundayOpen": 4,
+        "medianClose": 1260
+      },
+      "details": {
+        "customersOnly": 6
+      },
+      "freshness": {
+        "dated": 24,
+        "recent": 15,
+        "checked": 3,
+        "medianYear": 2026,
+        "oldestYear": 2021
+      },
+      "updatedAt": "2026-11-02T05:30:20.997Z"
     },
     "drinking-water": {
       "count": 0,
@@ -86,10 +103,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:36.622Z"
+      "updatedAt": "2026-11-02T05:30:21.598Z"
     },
     "playgrounds": {
-      "count": 42,
+      "count": 49,
       "pois": [
         {
           "id": "way/233395228",
@@ -102,6 +119,12 @@
           "name": "Lainaanpuiston leikkipaikka",
           "lat": 66.507301,
           "lon": 25.733989
+        },
+        {
+          "id": "way/31498453",
+          "name": "Ruokasenpuiston leikkipaikka",
+          "lat": 66.5001,
+          "lon": 25.727608
         },
         {
           "id": "way/1570888520",
@@ -117,10 +140,34 @@
           "openingHours": "24/7"
         },
         {
+          "id": "way/1573373690",
+          "name": "Käpypuisto leikkipaikka",
+          "lat": 66.501019,
+          "lon": 25.708628
+        },
+        {
           "id": "way/549962277",
           "name": "Tievapuiston leikkipaikka",
           "lat": 66.500212,
           "lon": 25.698962
+        },
+        {
+          "id": "way/318992969",
+          "name": "Aronrinteen leikkipaikka",
+          "lat": 66.517133,
+          "lon": 25.704828
+        },
+        {
+          "id": "way/1573373689",
+          "name": "Tapiolan laikkipaikka",
+          "lat": 66.505259,
+          "lon": 25.687263
+        },
+        {
+          "id": "way/1573373688",
+          "name": "Louhikkotien leikkipaikka",
+          "lat": 66.509901,
+          "lon": 25.684268
         },
         {
           "id": "way/219242611",
@@ -155,10 +202,20 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:37.636Z"
+      "details": {
+        "customersOnly": 3
+      },
+      "freshness": {
+        "dated": 49,
+        "recent": 28,
+        "checked": 1,
+        "medianYear": 2025,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:30:22.376Z"
     },
     "parking": {
-      "count": 324,
+      "count": 342,
       "pois": [
         {
           "id": "node/677281686",
@@ -277,7 +334,35 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:38.584Z"
+      "hours": {
+        "tagged": 7,
+        "parsed": 6,
+        "allDay": 5,
+        "sundayOpen": 6
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Rovaniemen kaupunki",
+            "count": 4
+          },
+          {
+            "name": "Lapin Ammattikorkeakoulu",
+            "count": 4
+          }
+        ],
+        "operated": 14,
+        "customersOnly": 31,
+        "seasonal": 1
+      },
+      "freshness": {
+        "dated": 342,
+        "recent": 184,
+        "checked": 4,
+        "medianYear": 2025,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:30:23.649Z"
     },
     "charging-stations": {
       "count": 19,
@@ -342,7 +427,22 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:39.061Z"
+      "details": {
+        "operators": [
+          {
+            "name": "K-Lataus",
+            "count": 3
+          }
+        ],
+        "operated": 10
+      },
+      "freshness": {
+        "dated": 19,
+        "recent": 18,
+        "medianYear": 2026,
+        "oldestYear": 2023
+      },
+      "updatedAt": "2026-11-02T05:30:24.143Z"
     },
     "gas-stations": {
       "count": 16,
@@ -468,7 +568,33 @@
         "stepFree": 4,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:30:39.582Z"
+      "hours": {
+        "tagged": 9,
+        "parsed": 9,
+        "allDay": 8,
+        "sundayOpen": 9
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "St1",
+            "count": 7
+          },
+          {
+            "name": "Neste",
+            "count": 3
+          }
+        ],
+        "operated": 14
+      },
+      "freshness": {
+        "dated": 16,
+        "recent": 16,
+        "checked": 4,
+        "medianYear": 2026,
+        "oldestYear": 2025
+      },
+      "updatedAt": "2026-11-02T05:30:24.898Z"
     },
     "ice-cream": {
       "count": 1,
@@ -486,7 +612,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:40.093Z"
+      "updatedAt": "2026-11-02T05:30:25.582Z"
     },
     "dog-parks": {
       "count": 2,
@@ -505,7 +631,7 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:40.450Z"
+      "updatedAt": "2026-11-02T05:30:26.095Z"
     },
     "picnic-spots": {
       "count": 4,
@@ -516,7 +642,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:41.478Z"
+      "updatedAt": "2026-11-02T05:30:26.822Z"
     },
     "viewpoints": {
       "count": 19,
@@ -559,10 +685,17 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:42.141Z"
+      "freshness": {
+        "dated": 19,
+        "recent": 9,
+        "checked": 1,
+        "medianYear": 2024,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:30:27.339Z"
     },
     "beaches": {
-      "count": 16,
+      "count": 15,
       "pois": [
         {
           "id": "way/381661454",
@@ -628,7 +761,13 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:42.653Z"
+      "freshness": {
+        "dated": 15,
+        "recent": 8,
+        "medianYear": 2025,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:30:27.717Z"
     },
     "atms": {
       "count": 18,
@@ -660,7 +799,29 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:43.233Z"
+      "hours": {
+        "tagged": 5,
+        "parsed": 5,
+        "allDay": 4,
+        "sundayOpen": 4
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Otto",
+            "count": 7
+          }
+        ],
+        "operated": 15
+      },
+      "freshness": {
+        "dated": 18,
+        "recent": 15,
+        "checked": 6,
+        "medianYear": 2026,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:30:28.072Z"
     },
     "post-boxes": {
       "count": 11,
@@ -720,7 +881,13 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:44.184Z"
+      "freshness": {
+        "dated": 11,
+        "recent": 3,
+        "medianYear": 2021,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:30:28.826Z"
     },
     "recycling": {
       "count": 14,
@@ -741,8 +908,8 @@
         {
           "id": "node/6467723632",
           "name": "Kairatien kierrätyspiste",
-          "lat": 66.51912,
-          "lon": 25.700541
+          "lat": 66.519063,
+          "lon": 25.70075
         },
         {
           "id": "node/6467723631",
@@ -814,7 +981,29 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:45.662Z"
+      "hours": {
+        "tagged": 4,
+        "parsed": 4,
+        "allDay": 4,
+        "sundayOpen": 4
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Rinkiin",
+            "count": 3
+          }
+        ],
+        "operated": 3
+      },
+      "freshness": {
+        "dated": 14,
+        "recent": 6,
+        "checked": 1,
+        "medianYear": 2024,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:30:29.948Z"
     },
     "luggage-storage": {
       "count": 0,
@@ -825,7 +1014,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:46.077Z"
+      "updatedAt": "2026-11-02T05:30:30.136Z"
     },
     "libraries": {
       "count": 4,
@@ -865,7 +1054,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:46.603Z"
+      "updatedAt": "2026-11-02T05:30:30.420Z"
     },
     "outdoor-gyms": {
       "count": 9,
@@ -876,7 +1065,14 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:47.580Z"
+      "freshness": {
+        "dated": 9,
+        "recent": 3,
+        "checked": 2,
+        "medianYear": 2024,
+        "oldestYear": 2023
+      },
+      "updatedAt": "2026-11-02T05:30:30.873Z"
     },
     "camp-sites": {
       "count": 6,
@@ -917,7 +1113,13 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:48.093Z"
+      "freshness": {
+        "dated": 6,
+        "recent": 3,
+        "medianYear": 2025,
+        "oldestYear": 2022
+      },
+      "updatedAt": "2026-11-02T05:30:31.237Z"
     },
     "shelters": {
       "count": 27,
@@ -1026,7 +1228,14 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:49.858Z"
+      "freshness": {
+        "dated": 27,
+        "recent": 12,
+        "checked": 1,
+        "medianYear": 2023,
+        "oldestYear": 2015
+      },
+      "updatedAt": "2026-11-02T05:30:32.147Z"
     },
     "rest-areas": {
       "count": 1,
@@ -1037,7 +1246,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:50.370Z"
+      "updatedAt": "2026-11-02T05:30:32.380Z"
     },
     "dump-stations": {
       "count": 3,
@@ -1048,7 +1257,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:50.801Z"
+      "details": {
+        "customersOnly": 3
+      },
+      "updatedAt": "2026-11-02T05:30:32.562Z"
     },
     "post-offices": {
       "count": 2,
@@ -1068,7 +1280,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:51.281Z"
+      "updatedAt": "2026-11-02T05:30:32.817Z"
     },
     "showers": {
       "count": 4,
@@ -1079,7 +1291,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:51.668Z"
+      "details": {
+        "customersOnly": 1
+      },
+      "updatedAt": "2026-11-02T05:30:32.989Z"
     },
     "fireplaces": {
       "count": 17,
@@ -1103,7 +1318,17 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:52.813Z"
+      "details": {
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 17,
+        "recent": 11,
+        "checked": 1,
+        "medianYear": 2025,
+        "oldestYear": 2017
+      },
+      "updatedAt": "2026-11-02T05:30:33.818Z"
     },
     "bicycle-repair": {
       "count": 2,
@@ -1114,10 +1339,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:54.033Z"
+      "updatedAt": "2026-11-02T05:30:34.371Z"
     },
     "benches": {
-      "count": 89,
+      "count": 92,
       "pois": [
         {
           "id": "node/12149153021",
@@ -1157,8 +1382,8 @@
         },
         {
           "id": "node/14018507362",
-          "lat": 66.495059,
-          "lon": 25.734283,
+          "lat": 66.495093,
+          "lon": 25.734277,
           "street": "Jyrhämänranta"
         },
         {
@@ -1186,7 +1411,14 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:55.106Z"
+      "freshness": {
+        "dated": 92,
+        "recent": 57,
+        "checked": 8,
+        "medianYear": 2026,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:30:34.917Z"
     },
     "trash-bins": {
       "count": 78,
@@ -1318,7 +1550,14 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:30:56.493Z"
+      "freshness": {
+        "dated": 78,
+        "recent": 35,
+        "checked": 11,
+        "medianYear": 2024,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:30:35.869Z"
     }
   }
 }

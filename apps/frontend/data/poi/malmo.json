@@ -1,6 +1,6 @@
 {
   "city": "malmo",
-  "generatedAt": "2026-11-01T10:34:12.816Z",
+  "generatedAt": "2026-11-02T05:31:33.632Z",
   "categories": {
     "toilets": {
       "count": 83,
@@ -121,7 +121,83 @@
           "lon": 12.989541
         }
       ],
-      "updatedAt": "2026-11-01T10:33:48.653Z"
+      "districts": {
+        "districts": 40,
+        "counted": 52,
+        "covered": 25,
+        "top": [
+          {
+            "place": "Q265648",
+            "count": 6
+          },
+          {
+            "place": "Q5520239",
+            "count": 5
+          },
+          {
+            "place": "Q5511489",
+            "count": 5
+          },
+          {
+            "place": "Q1798980",
+            "count": 4
+          },
+          {
+            "place": "Q5242576",
+            "count": 4
+          },
+          {
+            "place": "Q7386063",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 3598
+          },
+          {
+            "place": "Q7577278",
+            "distance": 2267
+          },
+          {
+            "place": "Q2962119",
+            "distance": 2206
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 34,
+        "parsed": 12,
+        "allDay": 3,
+        "sundayOpen": 10,
+        "medianClose": 1200
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö stad",
+            "count": 9
+          }
+        ],
+        "operated": 15,
+        "price": {
+          "currency": "SEK",
+          "count": 2,
+          "min": 10,
+          "max": 10
+        },
+        "changingTable": 55,
+        "customersOnly": 5
+      },
+      "freshness": {
+        "dated": 83,
+        "recent": 66,
+        "checked": 9,
+        "medianYear": 2026,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:31:17.724Z"
     },
     "drinking-water": {
       "count": 35,
@@ -273,7 +349,75 @@
           "lon": 12.988851
         }
       ],
-      "updatedAt": "2026-11-01T10:33:50.619Z"
+      "districts": {
+        "districts": 40,
+        "counted": 24,
+        "covered": 15,
+        "top": [
+          {
+            "place": "Q265648",
+            "count": 4
+          },
+          {
+            "place": "Q4994149",
+            "count": 3
+          },
+          {
+            "place": "Q5242576",
+            "count": 3
+          },
+          {
+            "place": "Q5511489",
+            "count": 3
+          },
+          {
+            "place": "Q4385688",
+            "count": 2
+          },
+          {
+            "place": "Q1798980",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 4890
+          },
+          {
+            "place": "Q4994210",
+            "distance": 4151
+          },
+          {
+            "place": "Q4733801",
+            "distance": 3914
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 3,
+        "parsed": 3,
+        "allDay": 2,
+        "sundayOpen": 3
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö Stad",
+            "count": 6
+          }
+        ],
+        "operated": 8,
+        "bottle": 13
+      },
+      "freshness": {
+        "dated": 35,
+        "recent": 15,
+        "checked": 3,
+        "medianYear": 2024,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:31:19.366Z"
     },
     "playgrounds": {
       "count": 686,
@@ -469,10 +613,72 @@
         "stepFree": 3,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-11-01T10:33:51.754Z"
+      "districts": {
+        "districts": 40,
+        "counted": 369,
+        "covered": 34,
+        "top": [
+          {
+            "place": "Q10510688",
+            "count": 62
+          },
+          {
+            "place": "Q7862353",
+            "count": 32
+          },
+          {
+            "place": "Q283832",
+            "count": 31
+          },
+          {
+            "place": "Q2962119",
+            "count": 26
+          },
+          {
+            "place": "Q10529125",
+            "count": 19
+          },
+          {
+            "place": "Q15256331",
+            "count": 19
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 1843
+          },
+          {
+            "place": "Q10602630",
+            "distance": 1323
+          },
+          {
+            "place": "Q7577278",
+            "distance": 889
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö stad",
+            "count": 22
+          }
+        ],
+        "operated": 22,
+        "customersOnly": 7
+      },
+      "freshness": {
+        "dated": 686,
+        "recent": 103,
+        "checked": 1,
+        "medianYear": 2020,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:31:20.153Z"
     },
     "parking": {
-      "count": 1397,
+      "count": 1398,
       "pois": [
         {
           "id": "node/1670830929",
@@ -692,11 +898,86 @@
       ],
       "stats": {
         "free": 88,
-        "paid": 211,
+        "paid": 212,
         "stepFree": 12,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:33:52.781Z"
+      "districts": {
+        "districts": 40,
+        "counted": 859,
+        "covered": 39,
+        "top": [
+          {
+            "place": "Q7944445",
+            "count": 63
+          },
+          {
+            "place": "Q10673024",
+            "count": 56
+          },
+          {
+            "place": "Q6438884",
+            "count": 50
+          },
+          {
+            "place": "Q10581199",
+            "count": 44
+          },
+          {
+            "place": "Q15551435",
+            "count": 44
+          },
+          {
+            "place": "Q5242576",
+            "count": 43
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7577278",
+            "distance": 627
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 17,
+        "parsed": 15,
+        "allDay": 7,
+        "sundayOpen": 14,
+        "medianClose": 1260
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö stad",
+            "count": 33
+          },
+          {
+            "name": "Parkering Malmö",
+            "count": 20
+          },
+          {
+            "name": "Q-Park AB",
+            "count": 12
+          }
+        ],
+        "operated": 88,
+        "price": {
+          "currency": "SEK",
+          "count": 9,
+          "min": 11,
+          "max": 35
+        },
+        "customersOnly": 41
+      },
+      "freshness": {
+        "dated": 1398,
+        "recent": 490,
+        "checked": 3,
+        "medianYear": 2022,
+        "oldestYear": 2008
+      },
+      "updatedAt": "2026-11-02T05:31:20.924Z"
     },
     "charging-stations": {
       "count": 87,
@@ -897,7 +1178,76 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:33:53.383Z"
+      "districts": {
+        "districts": 40,
+        "counted": 59,
+        "covered": 15,
+        "top": [
+          {
+            "place": "Q5242576",
+            "count": 13
+          },
+          {
+            "place": "Q4994149",
+            "count": 7
+          },
+          {
+            "place": "Q5520239",
+            "count": 6
+          },
+          {
+            "place": "Q10673024",
+            "count": 4
+          },
+          {
+            "place": "Q15551435",
+            "count": 4
+          },
+          {
+            "place": "Q10529125",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256331",
+            "distance": 1488
+          },
+          {
+            "place": "Q7577278",
+            "distance": 1430
+          },
+          {
+            "place": "Q7862353",
+            "distance": 1378
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "E.ON",
+            "count": 32
+          },
+          {
+            "name": "Mer",
+            "count": 6
+          },
+          {
+            "name": "Parkering Malmö",
+            "count": 5
+          }
+        ],
+        "operated": 85,
+        "customersOnly": 4
+      },
+      "freshness": {
+        "dated": 87,
+        "recent": 37,
+        "medianYear": 2023,
+        "oldestYear": 2022
+      },
+      "updatedAt": "2026-11-02T05:31:21.228Z"
     },
     "gas-stations": {
       "count": 60,
@@ -1088,7 +1438,83 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:33:54.051Z"
+      "districts": {
+        "districts": 40,
+        "counted": 32,
+        "covered": 11,
+        "top": [
+          {
+            "place": "Q10510688",
+            "count": 5
+          },
+          {
+            "place": "Q283832",
+            "count": 3
+          },
+          {
+            "place": "Q7577278",
+            "count": 3
+          },
+          {
+            "place": "Q1798980",
+            "count": 2
+          },
+          {
+            "place": "Q4385688",
+            "count": 2
+          },
+          {
+            "place": "Q4733801",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q5242576",
+            "distance": 2135
+          },
+          {
+            "place": "Q15256332",
+            "distance": 1493
+          },
+          {
+            "place": "Q15256331",
+            "distance": 1474
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 22,
+        "parsed": 21,
+        "allDay": 19,
+        "sundayOpen": 21
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "ST1",
+            "count": 13
+          },
+          {
+            "name": "Preem",
+            "count": 10
+          },
+          {
+            "name": "Ingo",
+            "count": 8
+          }
+        ],
+        "operated": 54,
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 60,
+        "recent": 34,
+        "checked": 1,
+        "medianYear": 2025,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:31:21.557Z"
     },
     "ice-cream": {
       "count": 23,
@@ -1248,10 +1674,72 @@
         "stepFree": 0,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:33:54.642Z"
+      "districts": {
+        "districts": 40,
+        "counted": 19,
+        "covered": 10,
+        "top": [
+          {
+            "place": "Q5242576",
+            "count": 3
+          },
+          {
+            "place": "Q1798980",
+            "count": 2
+          },
+          {
+            "place": "Q5520239",
+            "count": 2
+          },
+          {
+            "place": "Q265648",
+            "count": 2
+          },
+          {
+            "place": "Q5511489",
+            "count": 2
+          },
+          {
+            "place": "Q15256332",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q4994210",
+            "distance": 4830
+          },
+          {
+            "place": "Q15256331",
+            "distance": 4814
+          },
+          {
+            "place": "Q15256329",
+            "distance": 4463
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 12,
+        "parsed": 9,
+        "allDay": 0,
+        "sundayOpen": 9,
+        "medianClose": 1080
+      },
+      "details": {
+        "changingTable": 1
+      },
+      "freshness": {
+        "dated": 23,
+        "recent": 14,
+        "checked": 6,
+        "medianYear": 2025,
+        "oldestYear": 2020
+      },
+      "updatedAt": "2026-11-02T05:31:21.962Z"
     },
     "dog-parks": {
-      "count": 43,
+      "count": 44,
       "pois": [
         {
           "id": "way/1183767728",
@@ -1309,13 +1797,65 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 8,
+        "stepFree": 9,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-11-01T10:33:55.168Z"
+      "districts": {
+        "districts": 40,
+        "counted": 25,
+        "covered": 15,
+        "top": [
+          {
+            "place": "Q10510688",
+            "count": 4
+          },
+          {
+            "place": "Q10581199",
+            "count": 3
+          },
+          {
+            "place": "Q283832",
+            "count": 2
+          },
+          {
+            "place": "Q10718360",
+            "count": 2
+          },
+          {
+            "place": "Q265648",
+            "count": 2
+          },
+          {
+            "place": "Q1798980",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 2780
+          },
+          {
+            "place": "Q10602630",
+            "distance": 1919
+          },
+          {
+            "place": "Q7577278",
+            "distance": 1795
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 44,
+        "recent": 12,
+        "checked": 2,
+        "medianYear": 2022,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:31:22.216Z"
     },
     "picnic-spots": {
-      "count": 364,
+      "count": 374,
       "pois": [],
       "stats": {
         "free": 0,
@@ -1323,7 +1863,59 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:33:56.502Z"
+      "districts": {
+        "districts": 40,
+        "counted": 231,
+        "covered": 28,
+        "top": [
+          {
+            "place": "Q10529125",
+            "count": 43
+          },
+          {
+            "place": "Q15256330",
+            "count": 17
+          },
+          {
+            "place": "Q4385688",
+            "count": 15
+          },
+          {
+            "place": "Q5366136",
+            "count": 14
+          },
+          {
+            "place": "Q7563460",
+            "count": 13
+          },
+          {
+            "place": "Q265648",
+            "count": 12
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7577278",
+            "distance": 2072
+          },
+          {
+            "place": "Q4733801",
+            "distance": 1403
+          },
+          {
+            "place": "Q10541640",
+            "distance": 1072
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 374,
+        "recent": 173,
+        "checked": 1,
+        "medianYear": 2024,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:31:22.865Z"
     },
     "viewpoints": {
       "count": 7,
@@ -1341,7 +1933,42 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:33:57.136Z"
+      "districts": {
+        "districts": 40,
+        "counted": 2,
+        "covered": 2,
+        "top": [
+          {
+            "place": "Q4994149",
+            "count": 1
+          },
+          {
+            "place": "Q15256330",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 5265
+          },
+          {
+            "place": "Q4733801",
+            "distance": 4014
+          },
+          {
+            "place": "Q7577278",
+            "distance": 3886
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 7,
+        "recent": 3,
+        "medianYear": 2021,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:31:23.278Z"
     },
     "beaches": {
       "count": 7,
@@ -1365,7 +1992,42 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:33:57.661Z"
+      "districts": {
+        "districts": 40,
+        "counted": 2,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q1798980",
+            "count": 1
+          },
+          {
+            "place": "Q5511489",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 8115
+          },
+          {
+            "place": "Q4994210",
+            "distance": 7787
+          },
+          {
+            "place": "Q4733801",
+            "distance": 7449
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 7,
+        "recent": 3,
+        "medianYear": 2023,
+        "oldestYear": 2014
+      },
+      "updatedAt": "2026-11-02T05:31:23.590Z"
     },
     "atms": {
       "count": 70,
@@ -1404,10 +2066,82 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:33:58.239Z"
+      "districts": {
+        "districts": 40,
+        "counted": 59,
+        "covered": 23,
+        "top": [
+          {
+            "place": "Q5520239",
+            "count": 9
+          },
+          {
+            "place": "Q10673024",
+            "count": 8
+          },
+          {
+            "place": "Q265648",
+            "count": 7
+          },
+          {
+            "place": "Q7386063",
+            "count": 7
+          },
+          {
+            "place": "Q283832",
+            "count": 3
+          },
+          {
+            "place": "Q4994149",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256331",
+            "distance": 2039
+          },
+          {
+            "place": "Q4994210",
+            "distance": 1835
+          },
+          {
+            "place": "Q15256329",
+            "distance": 1729
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 55,
+        "parsed": 44,
+        "allDay": 32,
+        "sundayOpen": 42,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Bankomat AB",
+            "count": 32
+          },
+          {
+            "name": "Nokas CMS AB",
+            "count": 25
+          }
+        ],
+        "operated": 65
+      },
+      "freshness": {
+        "dated": 70,
+        "recent": 25,
+        "checked": 15,
+        "medianYear": 2023,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:31:23.957Z"
     },
     "post-boxes": {
-      "count": 61,
+      "count": 60,
       "pois": [
         {
           "id": "node/1812905532",
@@ -1506,12 +2240,6 @@
           "street": "E"
         },
         {
-          "id": "node/3794911357",
-          "lat": 55.613639,
-          "lon": 12.976653,
-          "street": "Västra Varvsgatan"
-        },
-        {
           "id": "node/13076317904",
           "lat": 55.591292,
           "lon": 12.978091,
@@ -1590,6 +2318,13 @@
           "lat": 55.578435,
           "lon": 13.035147,
           "street": "Jägersrovägen"
+        },
+        {
+          "id": "node/8477247593",
+          "lat": 55.585409,
+          "lon": 12.95603,
+          "wheelchair": "yes",
+          "street": "Geijersgatan"
         }
       ],
       "stats": {
@@ -1598,7 +2333,72 @@
         "stepFree": 5,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:33:59.316Z"
+      "districts": {
+        "districts": 40,
+        "counted": 43,
+        "covered": 20,
+        "top": [
+          {
+            "place": "Q5520239",
+            "count": 5
+          },
+          {
+            "place": "Q6438884",
+            "count": 5
+          },
+          {
+            "place": "Q265648",
+            "count": 4
+          },
+          {
+            "place": "Q10581199",
+            "count": 4
+          },
+          {
+            "place": "Q15256332",
+            "count": 4
+          },
+          {
+            "place": "Q1798980",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 3205
+          },
+          {
+            "place": "Q4994210",
+            "distance": 2196
+          },
+          {
+            "place": "Q4733801",
+            "distance": 2058
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "PostNord",
+            "count": 27
+          },
+          {
+            "name": "Posten",
+            "count": 3
+          }
+        ],
+        "operated": 32
+      },
+      "freshness": {
+        "dated": 60,
+        "recent": 19,
+        "checked": 1,
+        "medianYear": 2022,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:31:24.671Z"
     },
     "recycling": {
       "count": 102,
@@ -1797,7 +2597,77 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:01.064Z"
+      "districts": {
+        "districts": 40,
+        "counted": 72,
+        "covered": 16,
+        "top": [
+          {
+            "place": "Q10581199",
+            "count": 14
+          },
+          {
+            "place": "Q265648",
+            "count": 7
+          },
+          {
+            "place": "Q1798980",
+            "count": 5
+          },
+          {
+            "place": "Q5511489",
+            "count": 5
+          },
+          {
+            "place": "Q6438884",
+            "count": 5
+          },
+          {
+            "place": "Q4385688",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 1686
+          },
+          {
+            "place": "Q4994210",
+            "distance": 1570
+          },
+          {
+            "place": "Q15256331",
+            "distance": 1547
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 10,
+        "parsed": 10,
+        "allDay": 8,
+        "sundayOpen": 10
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "FTI",
+            "count": 10
+          },
+          {
+            "name": "Sysav",
+            "count": 4
+          }
+        ],
+        "operated": 16
+      },
+      "freshness": {
+        "dated": 102,
+        "recent": 31,
+        "medianYear": 2022,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:31:25.812Z"
     },
     "luggage-storage": {
       "count": 3,
@@ -1815,7 +2685,36 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:01.475Z"
+      "districts": {
+        "districts": 40,
+        "counted": 3,
+        "covered": 2,
+        "top": [
+          {
+            "place": "Q5242576",
+            "count": 2
+          },
+          {
+            "place": "Q5520239",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 7237
+          },
+          {
+            "place": "Q15551435",
+            "distance": 6628
+          },
+          {
+            "place": "Q4994210",
+            "distance": 6246
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:31:26.003Z"
     },
     "libraries": {
       "count": 17,
@@ -1954,10 +2853,78 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:02.062Z"
+      "districts": {
+        "districts": 40,
+        "counted": 11,
+        "covered": 10,
+        "top": [
+          {
+            "place": "Q265648",
+            "count": 2
+          },
+          {
+            "place": "Q283832",
+            "count": 1
+          },
+          {
+            "place": "Q1798980",
+            "count": 1
+          },
+          {
+            "place": "Q4385688",
+            "count": 1
+          },
+          {
+            "place": "Q4994149",
+            "count": 1
+          },
+          {
+            "place": "Q5241621",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 2539
+          },
+          {
+            "place": "Q4733801",
+            "distance": 2050
+          },
+          {
+            "place": "Q15551435",
+            "distance": 1776
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 11,
+        "parsed": 9,
+        "allDay": 1,
+        "sundayOpen": 3,
+        "medianClose": 1140
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö stad",
+            "count": 4
+          }
+        ],
+        "operated": 9
+      },
+      "freshness": {
+        "dated": 17,
+        "recent": 12,
+        "checked": 2,
+        "medianYear": 2025,
+        "oldestYear": 2015
+      },
+      "updatedAt": "2026-11-02T05:31:26.378Z"
     },
     "outdoor-gyms": {
-      "count": 26,
+      "count": 33,
       "pois": [
         {
           "id": "way/705830361",
@@ -1978,6 +2945,12 @@
           "lon": 12.987495
         },
         {
+          "id": "way/1571776601",
+          "name": "Söderkulla utegym",
+          "lat": 55.567484,
+          "lon": 13.00704
+        },
+        {
           "id": "way/791056954",
           "name": "Djupadalsparkens utegym",
           "lat": 55.576714,
@@ -1996,7 +2969,58 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:03.036Z"
+      "districts": {
+        "districts": 40,
+        "counted": 17,
+        "covered": 9,
+        "top": [
+          {
+            "place": "Q5242576",
+            "count": 3
+          },
+          {
+            "place": "Q6438884",
+            "count": 2
+          },
+          {
+            "place": "Q7862353",
+            "count": 2
+          },
+          {
+            "place": "Q283832",
+            "count": 1
+          },
+          {
+            "place": "Q1798980",
+            "count": 1
+          },
+          {
+            "place": "Q10529123",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 3380
+          },
+          {
+            "place": "Q7577278",
+            "distance": 3025
+          },
+          {
+            "place": "Q4733801",
+            "distance": 2063
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 33,
+        "recent": 18,
+        "medianYear": 2024,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:31:27.012Z"
     },
     "camp-sites": {
       "count": 4,
@@ -2039,7 +3063,32 @@
         "stepFree": 1,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:34:03.542Z"
+      "districts": {
+        "districts": 40,
+        "counted": 1,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q1798980",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7577278",
+            "distance": 8400
+          },
+          {
+            "place": "Q15133860",
+            "distance": 8042
+          },
+          {
+            "place": "Q4385688",
+            "distance": 7495
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:31:27.324Z"
     },
     "shelters": {
       "count": 2,
@@ -2050,7 +3099,32 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:05.142Z"
+      "districts": {
+        "districts": 40,
+        "counted": 1,
+        "covered": 3,
+        "top": [
+          {
+            "place": "Q6378009",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1798980",
+            "distance": 7545
+          },
+          {
+            "place": "Q15256330",
+            "distance": 6557
+          },
+          {
+            "place": "Q15551435",
+            "distance": 6274
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:31:28.425Z"
     },
     "rest-areas": {
       "count": 1,
@@ -2068,7 +3142,27 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:05.658Z"
+      "districts": {
+        "districts": 40,
+        "counted": 0,
+        "covered": 0,
+        "top": [],
+        "farthest": [
+          {
+            "place": "Q7577278",
+            "distance": 10896
+          },
+          {
+            "place": "Q15256331",
+            "distance": 9740
+          },
+          {
+            "place": "Q4994210",
+            "distance": 9507
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:31:28.720Z"
     },
     "dump-stations": {
       "count": 2,
@@ -2079,7 +3173,35 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:06.081Z"
+      "districts": {
+        "districts": 40,
+        "counted": 1,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q1798980",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256331",
+            "distance": 9689
+          },
+          {
+            "place": "Q4994210",
+            "distance": 9686
+          },
+          {
+            "place": "Q15256329",
+            "distance": 9027
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 1
+      },
+      "updatedAt": "2026-11-02T05:31:28.911Z"
     },
     "post-offices": {
       "count": 9,
@@ -2143,7 +3265,66 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:06.621Z"
+      "districts": {
+        "districts": 40,
+        "counted": 7,
+        "covered": 4,
+        "top": [
+          {
+            "place": "Q265648",
+            "count": 2
+          },
+          {
+            "place": "Q5366136",
+            "count": 1
+          },
+          {
+            "place": "Q10541640",
+            "count": 1
+          },
+          {
+            "place": "Q15256331",
+            "count": 1
+          },
+          {
+            "place": "Q5511489",
+            "count": 1
+          },
+          {
+            "place": "Q7386063",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15551435",
+            "distance": 4565
+          },
+          {
+            "place": "Q10529125",
+            "distance": 3621
+          },
+          {
+            "place": "Q4994149",
+            "distance": 3593
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 6,
+        "parsed": 4,
+        "allDay": 0,
+        "sundayOpen": 3,
+        "medianClose": 1200
+      },
+      "freshness": {
+        "dated": 9,
+        "recent": 6,
+        "checked": 1,
+        "medianYear": 2025,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:31:29.206Z"
     },
     "showers": {
       "count": 14,
@@ -2163,10 +3344,71 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:07.002Z"
+      "districts": {
+        "districts": 40,
+        "counted": 9,
+        "covered": 9,
+        "top": [
+          {
+            "place": "Q5511489",
+            "count": 3
+          },
+          {
+            "place": "Q5242576",
+            "count": 2
+          },
+          {
+            "place": "Q1798980",
+            "count": 1
+          },
+          {
+            "place": "Q7542368",
+            "count": 1
+          },
+          {
+            "place": "Q7577278",
+            "count": 1
+          },
+          {
+            "place": "Q15256332",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 6370
+          },
+          {
+            "place": "Q15551435",
+            "distance": 5875
+          },
+          {
+            "place": "Q4994210",
+            "distance": 5103
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 5,
+        "parsed": 5,
+        "allDay": 2,
+        "sundayOpen": 4,
+        "medianClose": 1260
+      },
+      "details": {
+        "customersOnly": 3
+      },
+      "freshness": {
+        "dated": 14,
+        "recent": 9,
+        "medianYear": 2025,
+        "oldestYear": 2017
+      },
+      "updatedAt": "2026-11-02T05:31:29.475Z"
     },
     "fireplaces": {
-      "count": 39,
+      "count": 41,
       "pois": [],
       "stats": {
         "free": 0,
@@ -2174,7 +3416,58 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:08.408Z"
+      "districts": {
+        "districts": 40,
+        "counted": 30,
+        "covered": 10,
+        "top": [
+          {
+            "place": "Q15133860",
+            "count": 6
+          },
+          {
+            "place": "Q5366136",
+            "count": 4
+          },
+          {
+            "place": "Q10529125",
+            "count": 4
+          },
+          {
+            "place": "Q1798980",
+            "count": 3
+          },
+          {
+            "place": "Q4385688",
+            "count": 3
+          },
+          {
+            "place": "Q15256330",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 3316
+          },
+          {
+            "place": "Q7577278",
+            "distance": 2604
+          },
+          {
+            "place": "Q5511489",
+            "distance": 2496
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 41,
+        "recent": 30,
+        "medianYear": 2026,
+        "oldestYear": 2015
+      },
+      "updatedAt": "2026-11-02T05:31:30.585Z"
     },
     "air-pumps": {
       "count": 0,
@@ -2182,7 +3475,7 @@
       "updatedAt": "2026-08-17T04:02:34.937Z"
     },
     "benches": {
-      "count": 1590,
+      "count": 1606,
       "pois": [
         {
           "id": "node/5940305304",
@@ -2323,7 +3616,68 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:11.112Z"
+      "districts": {
+        "districts": 40,
+        "counted": 1197,
+        "covered": 36,
+        "top": [
+          {
+            "place": "Q5242576",
+            "count": 135
+          },
+          {
+            "place": "Q5520239",
+            "count": 99
+          },
+          {
+            "place": "Q265648",
+            "count": 94
+          },
+          {
+            "place": "Q6438884",
+            "count": 92
+          },
+          {
+            "place": "Q5241621",
+            "count": 77
+          },
+          {
+            "place": "Q15256332",
+            "count": 69
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q10602630",
+            "distance": 1322
+          },
+          {
+            "place": "Q10541640",
+            "distance": 954
+          },
+          {
+            "place": "Q7577278",
+            "distance": 949
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö stad",
+            "count": 8
+          }
+        ],
+        "operated": 10
+      },
+      "freshness": {
+        "dated": 1606,
+        "recent": 747,
+        "checked": 16,
+        "medianYear": 2024,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:31:32.465Z"
     },
     "compressed-air": {
       "count": 0,
@@ -2590,10 +3944,77 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:09.804Z"
+      "districts": {
+        "districts": 40,
+        "counted": 48,
+        "covered": 21,
+        "top": [
+          {
+            "place": "Q5242576",
+            "count": 8
+          },
+          {
+            "place": "Q5511489",
+            "count": 5
+          },
+          {
+            "place": "Q5520239",
+            "count": 4
+          },
+          {
+            "place": "Q6438884",
+            "count": 3
+          },
+          {
+            "place": "Q7386063",
+            "count": 3
+          },
+          {
+            "place": "Q7862353",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15256329",
+            "distance": 2658
+          },
+          {
+            "place": "Q7577278",
+            "distance": 2263
+          },
+          {
+            "place": "Q4733801",
+            "distance": 2111
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 47,
+        "parsed": 47,
+        "allDay": 47,
+        "sundayOpen": 47
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö stad",
+            "count": 48
+          }
+        ],
+        "operated": 50
+      },
+      "freshness": {
+        "dated": 65,
+        "recent": 26,
+        "checked": 4,
+        "medianYear": 2024,
+        "oldestYear": 2016
+      },
+      "updatedAt": "2026-11-02T05:31:31.569Z"
     },
     "trash-bins": {
-      "count": 1428,
+      "count": 1436,
       "pois": [
         {
           "id": "node/12877064448",
@@ -2783,7 +4204,60 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:34:12.704Z"
+      "districts": {
+        "districts": 40,
+        "counted": 985,
+        "covered": 39,
+        "top": [
+          {
+            "place": "Q265648",
+            "count": 74
+          },
+          {
+            "place": "Q5242576",
+            "count": 69
+          },
+          {
+            "place": "Q10581199",
+            "count": 60
+          },
+          {
+            "place": "Q10529123",
+            "count": 56
+          },
+          {
+            "place": "Q6438884",
+            "count": 56
+          },
+          {
+            "place": "Q5241621",
+            "count": 52
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q7577278",
+            "distance": 935
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Malmö stad",
+            "count": 5
+          }
+        ],
+        "operated": 5
+      },
+      "freshness": {
+        "dated": 1436,
+        "recent": 447,
+        "checked": 40,
+        "medianYear": 2022,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:31:33.529Z"
     }
   }
 }

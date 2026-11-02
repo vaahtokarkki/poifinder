@@ -1,6 +1,6 @@
 {
   "city": "oulu",
-  "generatedAt": "2026-11-01T10:27:46.430Z",
+  "generatedAt": "2026-11-02T05:30:20.564Z",
   "categories": {
     "toilets": {
       "count": 39,
@@ -84,7 +84,26 @@
         "stepFree": 12,
         "partlyStepFree": 5
       },
-      "updatedAt": "2026-11-01T10:27:22.233Z"
+      "hours": {
+        "tagged": 6,
+        "parsed": 5,
+        "allDay": 1,
+        "sundayOpen": 4,
+        "medianClose": 1380
+      },
+      "details": {
+        "changingTable": 2,
+        "customersOnly": 4,
+        "seasonal": 1
+      },
+      "freshness": {
+        "dated": 39,
+        "recent": 18,
+        "checked": 2,
+        "medianYear": 2024,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:30:06.711Z"
     },
     "drinking-water": {
       "count": 7,
@@ -143,7 +162,24 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:23.941Z"
+      "details": {
+        "operators": [
+          {
+            "name": "Oulun Vesi",
+            "count": 3
+          }
+        ],
+        "operated": 3,
+        "customersOnly": 2,
+        "bottle": 2
+      },
+      "freshness": {
+        "dated": 7,
+        "recent": 1,
+        "medianYear": 2023,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:30:07.763Z"
     },
     "playgrounds": {
       "count": 231,
@@ -340,7 +376,23 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:24.966Z"
+      "details": {
+        "operators": [
+          {
+            "name": "Oulun kaupunki",
+            "count": 14
+          }
+        ],
+        "operated": 14,
+        "customersOnly": 1
+      },
+      "freshness": {
+        "dated": 231,
+        "recent": 55,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:30:08.523Z"
     },
     "parking": {
       "count": 1179,
@@ -567,7 +619,44 @@
         "stepFree": 9,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:26.939Z"
+      "hours": {
+        "tagged": 10,
+        "parsed": 9,
+        "allDay": 1,
+        "sundayOpen": 8,
+        "medianClose": 1440
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Pohjois-Pohjanmaan hyvinvointialue",
+            "count": 14
+          },
+          {
+            "name": "Oulun kaupunki",
+            "count": 6
+          },
+          {
+            "name": "EuroPark",
+            "count": 4
+          }
+        ],
+        "operated": 50,
+        "price": {
+          "currency": "EUR",
+          "count": 2,
+          "min": 0.5,
+          "max": 3.2
+        },
+        "customersOnly": 146
+      },
+      "freshness": {
+        "dated": 1179,
+        "recent": 357,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:30:09.409Z"
     },
     "charging-stations": {
       "count": 31,
@@ -672,7 +761,36 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:27.689Z"
+      "hours": {
+        "tagged": 9,
+        "parsed": 9,
+        "allDay": 9,
+        "sundayOpen": 9
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "K-Lataus",
+            "count": 7
+          },
+          {
+            "name": "Virta",
+            "count": 4
+          },
+          {
+            "name": "K Auto Oy",
+            "count": 3
+          }
+        ],
+        "operated": 27
+      },
+      "freshness": {
+        "dated": 31,
+        "recent": 25,
+        "medianYear": 2026,
+        "oldestYear": 2021
+      },
+      "updatedAt": "2026-11-02T05:30:09.708Z"
     },
     "gas-stations": {
       "count": 36,
@@ -916,10 +1034,39 @@
         "stepFree": 10,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:28.644Z"
+      "hours": {
+        "tagged": 22,
+        "parsed": 22,
+        "allDay": 21,
+        "sundayOpen": 22
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Neste",
+            "count": 10
+          },
+          {
+            "name": "ABC",
+            "count": 6
+          },
+          {
+            "name": "Teboil",
+            "count": 6
+          }
+        ],
+        "operated": 35
+      },
+      "freshness": {
+        "dated": 36,
+        "recent": 26,
+        "medianYear": 2026,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:30:10.115Z"
     },
     "ice-cream": {
-      "count": 11,
+      "count": 10,
       "pois": [
         {
           "id": "way/1174510310",
@@ -951,11 +1098,12 @@
           "wheelchair": "yes"
         },
         {
-          "id": "way/1173511506",
+          "id": "way/934347435",
           "name": "Jäätelökioski",
-          "lat": 65.018901,
-          "lon": 25.477041,
-          "address": "Hupisaaret",
+          "lat": 65.027714,
+          "lon": 25.421674,
+          "address": "Toppilansaarentie 20",
+          "openingHours": "Mo-Su 10:00-22:00",
           "wheelchair": "yes"
         },
         {
@@ -969,10 +1117,26 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 5,
+        "stepFree": 4,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:29.681Z"
+      "hours": {
+        "tagged": 4,
+        "parsed": 4,
+        "allDay": 0,
+        "sundayOpen": 4,
+        "medianClose": 1320
+      },
+      "details": {
+        "seasonal": 7
+      },
+      "freshness": {
+        "dated": 10,
+        "recent": 4,
+        "medianYear": 2024,
+        "oldestYear": 2012
+      },
+      "updatedAt": "2026-11-02T05:30:10.508Z"
     },
     "dog-parks": {
       "count": 15,
@@ -1049,7 +1213,13 @@
         "stepFree": 1,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:27:30.181Z"
+      "freshness": {
+        "dated": 15,
+        "recent": 4,
+        "medianYear": 2021,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:30:10.737Z"
     },
     "picnic-spots": {
       "count": 81,
@@ -1079,7 +1249,17 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:31.381Z"
+      "details": {
+        "customersOnly": 3,
+        "seasonal": 7
+      },
+      "freshness": {
+        "dated": 81,
+        "recent": 6,
+        "medianYear": 2021,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:30:11.455Z"
     },
     "viewpoints": {
       "count": 13,
@@ -1131,7 +1311,13 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:32.108Z"
+      "freshness": {
+        "dated": 13,
+        "recent": 4,
+        "medianYear": 2020,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:30:11.903Z"
     },
     "beaches": {
       "count": 34,
@@ -1210,7 +1396,13 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:32.688Z"
+      "freshness": {
+        "dated": 34,
+        "recent": 14,
+        "medianYear": 2023,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:30:12.236Z"
     },
     "atms": {
       "count": 26,
@@ -1240,7 +1432,23 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:33.272Z"
+      "details": {
+        "operators": [
+          {
+            "name": "Otto",
+            "count": 9
+          }
+        ],
+        "operated": 13
+      },
+      "freshness": {
+        "dated": 26,
+        "recent": 15,
+        "checked": 8,
+        "medianYear": 2025,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:30:12.572Z"
     },
     "post-boxes": {
       "count": 37,
@@ -1408,7 +1616,23 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:34.426Z"
+      "details": {
+        "operators": [
+          {
+            "name": "Posti",
+            "count": 9
+          }
+        ],
+        "operated": 11
+      },
+      "freshness": {
+        "dated": 37,
+        "recent": 14,
+        "checked": 1,
+        "medianYear": 2022,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:30:13.224Z"
     },
     "recycling": {
       "count": 106,
@@ -1602,7 +1826,30 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:36.183Z"
+      "details": {
+        "operators": [
+          {
+            "name": "Suomen Pakkauskierrätys Rinki",
+            "count": 4
+          },
+          {
+            "name": "UFF",
+            "count": 3
+          },
+          {
+            "name": "Rinki",
+            "count": 3
+          }
+        ],
+        "operated": 14
+      },
+      "freshness": {
+        "dated": 106,
+        "recent": 20,
+        "medianYear": 2022,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:30:14.388Z"
     },
     "luggage-storage": {
       "count": 0,
@@ -1613,10 +1860,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:36.641Z"
+      "updatedAt": "2026-11-02T05:30:14.588Z"
     },
     "libraries": {
-      "count": 19,
+      "count": 18,
       "pois": [
         {
           "id": "way/5122973",
@@ -1690,15 +1937,6 @@
           "openingHours": "Mo,Tu 12:00-19:00; We-Fr 09:00-15:00"
         },
         {
-          "id": "node/943645104",
-          "name": "Koskelan kirjaston väistötila",
-          "lat": 65.044727,
-          "lon": 25.446205,
-          "address": "Tullimiehentie 2",
-          "openingHours": "Mo-Tu 12:00-19:00; We-Fr 12:00-15:00",
-          "wheelchair": "limited"
-        },
-        {
           "id": "node/3274995945",
           "name": "Myllyojan kirjasto",
           "lat": 65.019048,
@@ -1763,9 +2001,31 @@
         "free": 0,
         "paid": 0,
         "stepFree": 5,
-        "partlyStepFree": 1
+        "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:37.163Z"
+      "hours": {
+        "tagged": 11,
+        "parsed": 10,
+        "allDay": 0,
+        "sundayOpen": 3,
+        "medianClose": 1140
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Outi kirjastot",
+            "count": 6
+          }
+        ],
+        "operated": 10
+      },
+      "freshness": {
+        "dated": 18,
+        "recent": 5,
+        "medianYear": 2024,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:30:14.923Z"
     },
     "outdoor-gyms": {
       "count": 21,
@@ -1826,7 +2086,13 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:38.151Z"
+      "freshness": {
+        "dated": 21,
+        "recent": 9,
+        "medianYear": 2024,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:30:15.467Z"
     },
     "camp-sites": {
       "count": 2,
@@ -1853,7 +2119,7 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:38.681Z"
+      "updatedAt": "2026-11-02T05:30:15.821Z"
     },
     "shelters": {
       "count": 6,
@@ -1877,7 +2143,13 @@
         "stepFree": 0,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:27:39.496Z"
+      "freshness": {
+        "dated": 6,
+        "recent": 1,
+        "medianYear": 2021,
+        "oldestYear": 2017
+      },
+      "updatedAt": "2026-11-02T05:30:16.345Z"
     },
     "rest-areas": {
       "count": 0,
@@ -1888,7 +2160,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:40.022Z"
+      "updatedAt": "2026-11-02T05:30:16.649Z"
     },
     "dump-stations": {
       "count": 0,
@@ -1899,7 +2171,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:40.448Z"
+      "updatedAt": "2026-11-02T05:30:16.831Z"
     },
     "post-offices": {
       "count": 9,
@@ -1972,7 +2244,29 @@
         "stepFree": 3,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:40.982Z"
+      "hours": {
+        "tagged": 4,
+        "parsed": 4,
+        "allDay": 0,
+        "sundayOpen": 3,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Posti",
+            "count": 5
+          }
+        ],
+        "operated": 7
+      },
+      "freshness": {
+        "dated": 9,
+        "recent": 5,
+        "medianYear": 2026,
+        "oldestYear": 2022
+      },
+      "updatedAt": "2026-11-02T05:30:17.111Z"
     },
     "showers": {
       "count": 0,
@@ -1983,7 +2277,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:41.400Z"
+      "updatedAt": "2026-11-02T05:30:17.338Z"
     },
     "fireplaces": {
       "count": 51,
@@ -2037,7 +2331,14 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:42.542Z"
+      "freshness": {
+        "dated": 51,
+        "recent": 11,
+        "checked": 1,
+        "medianYear": 2023,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:30:18.334Z"
     },
     "bicycle-repair": {
       "count": 3,
@@ -2062,7 +2363,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:43.821Z"
+      "updatedAt": "2026-11-02T05:30:18.960Z"
     },
     "benches": {
       "count": 385,
@@ -2134,7 +2435,14 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:44.880Z"
+      "freshness": {
+        "dated": 385,
+        "recent": 122,
+        "checked": 9,
+        "medianYear": 2024,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:30:19.611Z"
     },
     "trash-bins": {
       "count": 220,
@@ -2302,7 +2610,23 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:27:46.330Z"
+      "details": {
+        "operators": [
+          {
+            "name": "Oulun kaupunki",
+            "count": 4
+          }
+        ],
+        "operated": 6
+      },
+      "freshness": {
+        "dated": 220,
+        "recent": 68,
+        "checked": 7,
+        "medianYear": 2021,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:30:20.462Z"
     }
   }
 }

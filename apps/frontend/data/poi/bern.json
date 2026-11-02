@@ -1,6 +1,6 @@
 {
   "city": "bern",
-  "generatedAt": "2026-11-01T10:49:55.425Z",
+  "generatedAt": "2026-11-02T05:36:06.538Z",
   "categories": {
     "toilets": {
       "count": 176,
@@ -200,7 +200,88 @@
           "lon": 7.44101
         }
       ],
-      "updatedAt": "2026-11-01T10:49:28.727Z"
+      "districts": {
+        "districts": 40,
+        "counted": 120,
+        "covered": 17,
+        "top": [
+          {
+            "place": "Q136327588",
+            "count": 21
+          },
+          {
+            "place": "Q1664007",
+            "count": 20
+          },
+          {
+            "place": "Q678427",
+            "count": 14
+          },
+          {
+            "place": "Q125400280",
+            "count": 7
+          },
+          {
+            "place": "Q128642313",
+            "count": 7
+          },
+          {
+            "place": "Q141709182",
+            "count": 7
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1629251",
+            "distance": 2796
+          },
+          {
+            "place": "Q130318069",
+            "distance": 2760
+          },
+          {
+            "place": "Q203877",
+            "distance": 2658
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 36,
+        "parsed": 21,
+        "allDay": 9,
+        "sundayOpen": 13,
+        "medianClose": 1410
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Bern",
+            "count": 8
+          },
+          {
+            "name": "Bernmobil",
+            "count": 3
+          }
+        ],
+        "operated": 31,
+        "price": {
+          "currency": "CHF",
+          "count": 2,
+          "min": 1,
+          "max": 1
+        },
+        "changingTable": 27,
+        "customersOnly": 17,
+        "seasonal": 1
+      },
+      "freshness": {
+        "dated": 176,
+        "recent": 59,
+        "checked": 13,
+        "medianYear": 2023,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:35:46.069Z"
     },
     "drinking-water": {
       "count": 315,
@@ -415,7 +496,79 @@
           "lon": 7.443441
         }
       ],
-      "updatedAt": "2026-11-01T10:49:31.355Z"
+      "districts": {
+        "districts": 40,
+        "counted": 204,
+        "covered": 29,
+        "top": [
+          {
+            "place": "Q136327588",
+            "count": 35
+          },
+          {
+            "place": "Q1664007",
+            "count": 34
+          },
+          {
+            "place": "Q125400280",
+            "count": 14
+          },
+          {
+            "place": "Q514089",
+            "count": 13
+          },
+          {
+            "place": "Q128642313",
+            "count": 12
+          },
+          {
+            "place": "Q1743108",
+            "count": 11
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q130318069",
+            "distance": 1862
+          },
+          {
+            "place": "Q99437721",
+            "distance": 1322
+          },
+          {
+            "place": "Q1879211",
+            "distance": 1031
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Energie Wasser Bern",
+            "count": 87
+          },
+          {
+            "name": "Stadt Bern",
+            "count": 38
+          },
+          {
+            "name": "Stadtgrün Bern",
+            "count": 32
+          }
+        ],
+        "operated": 199,
+        "customersOnly": 1,
+        "bottle": 16,
+        "seasonal": 1
+      },
+      "freshness": {
+        "dated": 315,
+        "recent": 43,
+        "checked": 1,
+        "medianYear": 2020,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:35:48.409Z"
     },
     "playgrounds": {
       "count": 397,
@@ -617,7 +770,75 @@
         "stepFree": 11,
         "partlyStepFree": 3
       },
-      "updatedAt": "2026-11-01T10:49:32.367Z"
+      "districts": {
+        "districts": 40,
+        "counted": 231,
+        "covered": 26,
+        "top": [
+          {
+            "place": "Q2239736",
+            "count": 38
+          },
+          {
+            "place": "Q125400280",
+            "count": 20
+          },
+          {
+            "place": "Q514089",
+            "count": 19
+          },
+          {
+            "place": "Q906411",
+            "count": 19
+          },
+          {
+            "place": "Q678427",
+            "count": 11
+          },
+          {
+            "place": "Q2309813",
+            "count": 10
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q130318069",
+            "distance": 2975
+          },
+          {
+            "place": "Q122203054",
+            "distance": 1961
+          },
+          {
+            "place": "Q105616000",
+            "distance": 1751
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 10,
+        "parsed": 9,
+        "allDay": 1,
+        "sundayOpen": 6,
+        "medianClose": 1170
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Bern",
+            "count": 13
+          }
+        ],
+        "operated": 23,
+        "customersOnly": 9
+      },
+      "freshness": {
+        "dated": 397,
+        "recent": 73,
+        "medianYear": 2022,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:35:49.535Z"
     },
     "parking": {
       "count": 1160,
@@ -848,7 +1069,89 @@
         "stepFree": 37,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:49:33.585Z"
+      "districts": {
+        "districts": 40,
+        "counted": 523,
+        "covered": 34,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 53
+          },
+          {
+            "place": "Q125400280",
+            "count": 40
+          },
+          {
+            "place": "Q128646642",
+            "count": 32
+          },
+          {
+            "place": "Q136327588",
+            "count": 30
+          },
+          {
+            "place": "Q60838210",
+            "count": 29
+          },
+          {
+            "place": "Q2239736",
+            "count": 23
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q56256706",
+            "distance": 1588
+          },
+          {
+            "place": "Q122203054",
+            "distance": 1250
+          },
+          {
+            "place": "Q1629251",
+            "distance": 1030
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 17,
+        "parsed": 17,
+        "allDay": 15,
+        "sundayOpen": 17
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Bern",
+            "count": 9
+          },
+          {
+            "name": "Coop",
+            "count": 7
+          },
+          {
+            "name": "BSM",
+            "count": 6
+          }
+        ],
+        "operated": 118,
+        "price": {
+          "currency": "CHF",
+          "count": 17,
+          "min": 1.5,
+          "max": 6
+        },
+        "customersOnly": 223
+      },
+      "freshness": {
+        "dated": 1160,
+        "recent": 389,
+        "checked": 5,
+        "medianYear": 2024,
+        "oldestYear": 2008
+      },
+      "updatedAt": "2026-11-02T05:35:50.857Z"
     },
     "charging-stations": {
       "count": 81,
@@ -971,7 +1274,88 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:34.155Z"
+      "districts": {
+        "districts": 40,
+        "counted": 53,
+        "covered": 14,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 4
+          },
+          {
+            "place": "Q1823757",
+            "count": 4
+          },
+          {
+            "place": "Q2309813",
+            "count": 4
+          },
+          {
+            "place": "Q1562517",
+            "count": 4
+          },
+          {
+            "place": "Q97600544",
+            "count": 4
+          },
+          {
+            "place": "Q125400280",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1249527",
+            "distance": 4257
+          },
+          {
+            "place": "Q105616000",
+            "distance": 3275
+          },
+          {
+            "place": "Q1629251",
+            "distance": 3200
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 42,
+        "parsed": 42,
+        "allDay": 41,
+        "sundayOpen": 41
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "MOVE",
+            "count": 5
+          },
+          {
+            "name": "ewb",
+            "count": 5
+          },
+          {
+            "name": "Migrol",
+            "count": 4
+          }
+        ],
+        "operated": 54,
+        "price": {
+          "currency": "CHF",
+          "count": 2,
+          "min": 0.45,
+          "max": 0.49
+        },
+        "customersOnly": 6
+      },
+      "freshness": {
+        "dated": 81,
+        "recent": 34,
+        "medianYear": 2023,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:35:51.214Z"
     },
     "gas-stations": {
       "count": 75,
@@ -1194,7 +1578,83 @@
         "stepFree": 9,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:34.743Z"
+      "districts": {
+        "districts": 40,
+        "counted": 45,
+        "covered": 13,
+        "top": [
+          {
+            "place": "Q125400280",
+            "count": 6
+          },
+          {
+            "place": "Q1743108",
+            "count": 5
+          },
+          {
+            "place": "Q1823757",
+            "count": 4
+          },
+          {
+            "place": "Q60838210",
+            "count": 3
+          },
+          {
+            "place": "Q67207096",
+            "count": 3
+          },
+          {
+            "place": "Q141709172",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q105616000",
+            "distance": 3235
+          },
+          {
+            "place": "Q122203054",
+            "distance": 2871
+          },
+          {
+            "place": "Q203877",
+            "distance": 2533
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 27,
+        "parsed": 27,
+        "allDay": 20,
+        "sundayOpen": 26,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "AVIA",
+            "count": 11
+          },
+          {
+            "name": "Migrol",
+            "count": 9
+          },
+          {
+            "name": "Agrola",
+            "count": 7
+          }
+        ],
+        "operated": 62
+      },
+      "freshness": {
+        "dated": 75,
+        "recent": 24,
+        "checked": 7,
+        "medianYear": 2023,
+        "oldestYear": 2010
+      },
+      "updatedAt": "2026-11-02T05:35:51.637Z"
     },
     "ice-cream": {
       "count": 23,
@@ -1327,7 +1787,76 @@
         "stepFree": 2,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:49:35.404Z"
+      "districts": {
+        "districts": 40,
+        "counted": 17,
+        "covered": 7,
+        "top": [
+          {
+            "place": "Q136327588",
+            "count": 5
+          },
+          {
+            "place": "Q1664007",
+            "count": 3
+          },
+          {
+            "place": "Q678427",
+            "count": 1
+          },
+          {
+            "place": "Q514089",
+            "count": 1
+          },
+          {
+            "place": "Q906411",
+            "count": 1
+          },
+          {
+            "place": "Q2309813",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q130318069",
+            "distance": 5669
+          },
+          {
+            "place": "Q1249527",
+            "distance": 5281
+          },
+          {
+            "place": "Q1629251",
+            "distance": 4610
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 16,
+        "parsed": 11,
+        "allDay": 0,
+        "sundayOpen": 9,
+        "medianClose": 1320
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Gelateria di Berna",
+            "count": 5
+          }
+        ],
+        "operated": 8,
+        "changingTable": 1
+      },
+      "freshness": {
+        "dated": 23,
+        "recent": 13,
+        "checked": 6,
+        "medianYear": 2025,
+        "oldestYear": 2020
+      },
+      "updatedAt": "2026-11-02T05:35:52.169Z"
     },
     "dog-parks": {
       "count": 2,
@@ -1338,7 +1867,32 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:35.861Z"
+      "districts": {
+        "districts": 40,
+        "counted": 1,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q911227",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15123345",
+            "distance": 12573
+          },
+          {
+            "place": "Q56256706",
+            "distance": 12434
+          },
+          {
+            "place": "Q1629251",
+            "distance": 11657
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:35:52.511Z"
     },
     "picnic-spots": {
       "count": 247,
@@ -1380,7 +1934,59 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:37.082Z"
+      "districts": {
+        "districts": 40,
+        "counted": 112,
+        "covered": 16,
+        "top": [
+          {
+            "place": "Q125399897",
+            "count": 17
+          },
+          {
+            "place": "Q906411",
+            "count": 11
+          },
+          {
+            "place": "Q2309813",
+            "count": 11
+          },
+          {
+            "place": "Q514089",
+            "count": 9
+          },
+          {
+            "place": "Q678427",
+            "count": 7
+          },
+          {
+            "place": "Q1664007",
+            "count": 6
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q15123345",
+            "distance": 2814
+          },
+          {
+            "place": "Q56256706",
+            "distance": 2617
+          },
+          {
+            "place": "Q1629251",
+            "distance": 1690
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 247,
+        "recent": 93,
+        "checked": 2,
+        "medianYear": 2024,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:35:53.498Z"
     },
     "viewpoints": {
       "count": 43,
@@ -1438,7 +2044,58 @@
         "stepFree": 1,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-11-01T10:49:37.884Z"
+      "districts": {
+        "districts": 40,
+        "counted": 24,
+        "covered": 6,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 4
+          },
+          {
+            "place": "Q678427",
+            "count": 4
+          },
+          {
+            "place": "Q122203054",
+            "count": 3
+          },
+          {
+            "place": "Q128642313",
+            "count": 3
+          },
+          {
+            "place": "Q514089",
+            "count": 2
+          },
+          {
+            "place": "Q2309813",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q105616000",
+            "distance": 5566
+          },
+          {
+            "place": "Q105614766",
+            "distance": 4095
+          },
+          {
+            "place": "Q105615538",
+            "distance": 4060
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 43,
+        "recent": 10,
+        "medianYear": 2020,
+        "oldestYear": 2008
+      },
+      "updatedAt": "2026-11-02T05:35:54.099Z"
     },
     "beaches": {
       "count": 3,
@@ -1449,7 +2106,36 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:38.527Z"
+      "districts": {
+        "districts": 40,
+        "counted": 3,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q67207096",
+            "count": 2
+          },
+          {
+            "place": "Q678427",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q130318069",
+            "distance": 9787
+          },
+          {
+            "place": "Q105616000",
+            "distance": 9509
+          },
+          {
+            "place": "Q105615739",
+            "distance": 7822
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:35:54.638Z"
     },
     "atms": {
       "count": 131,
@@ -1588,7 +2274,83 @@
         "stepFree": 34,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-11-01T10:49:39.213Z"
+      "districts": {
+        "districts": 40,
+        "counted": 79,
+        "covered": 15,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 33
+          },
+          {
+            "place": "Q125400280",
+            "count": 6
+          },
+          {
+            "place": "Q136327588",
+            "count": 6
+          },
+          {
+            "place": "Q124220197",
+            "count": 5
+          },
+          {
+            "place": "Q128646642",
+            "count": 5
+          },
+          {
+            "place": "Q678427",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1249527",
+            "distance": 4092
+          },
+          {
+            "place": "Q130318069",
+            "distance": 3223
+          },
+          {
+            "place": "Q1629251",
+            "distance": 2984
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 42,
+        "parsed": 41,
+        "allDay": 19,
+        "sundayOpen": 22,
+        "medianClose": 1020
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "PostFinance",
+            "count": 39
+          },
+          {
+            "name": "Raiffeisen",
+            "count": 15
+          },
+          {
+            "name": "Valiant",
+            "count": 13
+          }
+        ],
+        "operated": 119
+      },
+      "freshness": {
+        "dated": 131,
+        "recent": 66,
+        "checked": 42,
+        "medianYear": 2024,
+        "oldestYear": 2013
+      },
+      "updatedAt": "2026-11-02T05:35:55.108Z"
     },
     "post-boxes": {
       "count": 429,
@@ -1795,7 +2557,79 @@
         "stepFree": 8,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:40.400Z"
+      "districts": {
+        "districts": 40,
+        "counted": 241,
+        "covered": 29,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 28
+          },
+          {
+            "place": "Q906411",
+            "count": 17
+          },
+          {
+            "place": "Q678427",
+            "count": 16
+          },
+          {
+            "place": "Q136327588",
+            "count": 16
+          },
+          {
+            "place": "Q125400280",
+            "count": 14
+          },
+          {
+            "place": "Q141709182",
+            "count": 14
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q105616000",
+            "distance": 1786
+          },
+          {
+            "place": "Q122203054",
+            "distance": 1632
+          },
+          {
+            "place": "Q105615538",
+            "distance": 1254
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 7,
+        "parsed": 6,
+        "allDay": 3,
+        "sundayOpen": 3,
+        "medianClose": 1350
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Die Post",
+            "count": 410
+          },
+          {
+            "name": "POST CH AG",
+            "count": 11
+          }
+        ],
+        "operated": 424
+      },
+      "freshness": {
+        "dated": 429,
+        "recent": 190,
+        "checked": 7,
+        "medianYear": 2023,
+        "oldestYear": 2017
+      },
+      "updatedAt": "2026-11-02T05:35:56.215Z"
     },
     "recycling": {
       "count": 252,
@@ -2015,7 +2849,83 @@
         "stepFree": 13,
         "partlyStepFree": 4
       },
-      "updatedAt": "2026-11-01T10:49:42.540Z"
+      "districts": {
+        "districts": 40,
+        "counted": 127,
+        "covered": 28,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 10
+          },
+          {
+            "place": "Q678427",
+            "count": 10
+          },
+          {
+            "place": "Q125400280",
+            "count": 10
+          },
+          {
+            "place": "Q125399897",
+            "count": 9
+          },
+          {
+            "place": "Q514089",
+            "count": 8
+          },
+          {
+            "place": "Q141709172",
+            "count": 8
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q105616000",
+            "distance": 2803
+          },
+          {
+            "place": "Q122203054",
+            "distance": 2216
+          },
+          {
+            "place": "Q56256706",
+            "distance": 1633
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 105,
+        "parsed": 102,
+        "allDay": 16,
+        "sundayOpen": 16,
+        "medianClose": 1200
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Texaid",
+            "count": 25
+          },
+          {
+            "name": "Stadt Bern",
+            "count": 24
+          },
+          {
+            "name": "Coop",
+            "count": 9
+          }
+        ],
+        "operated": 136
+      },
+      "freshness": {
+        "dated": 252,
+        "recent": 75,
+        "checked": 4,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:35:57.856Z"
     },
     "luggage-storage": {
       "count": 4,
@@ -2026,7 +2936,40 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:43.137Z"
+      "districts": {
+        "districts": 40,
+        "counted": 4,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 2
+          },
+          {
+            "place": "Q678427",
+            "count": 1
+          },
+          {
+            "place": "Q136327588",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q105616000",
+            "distance": 8015
+          },
+          {
+            "place": "Q130318069",
+            "distance": 7985
+          },
+          {
+            "place": "Q105615739",
+            "distance": 7270
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:35:58.154Z"
     },
     "libraries": {
       "count": 100,
@@ -2281,7 +3224,83 @@
         "stepFree": 19,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:43.806Z"
+      "districts": {
+        "districts": 40,
+        "counted": 55,
+        "covered": 15,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 13
+          },
+          {
+            "place": "Q136327588",
+            "count": 6
+          },
+          {
+            "place": "Q125400280",
+            "count": 5
+          },
+          {
+            "place": "Q184483",
+            "count": 4
+          },
+          {
+            "place": "Q128642313",
+            "count": 4
+          },
+          {
+            "place": "Q1823757",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q130318069",
+            "distance": 3034
+          },
+          {
+            "place": "Q105615739",
+            "distance": 2881
+          },
+          {
+            "place": "Q105616000",
+            "distance": 2869
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 62,
+        "parsed": 41,
+        "allDay": 4,
+        "sundayOpen": 5,
+        "medianClose": 1080
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Kornhausbibliotheken",
+            "count": 16
+          },
+          {
+            "name": "Kornhausbibliotheken Bern",
+            "count": 13
+          },
+          {
+            "name": "Universitätsbibliothek Bern UB",
+            "count": 11
+          }
+        ],
+        "operated": 79
+      },
+      "freshness": {
+        "dated": 100,
+        "recent": 35,
+        "checked": 12,
+        "medianYear": 2023,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:35:58.585Z"
     },
     "outdoor-gyms": {
       "count": 113,
@@ -2353,7 +3372,82 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:44.872Z"
+      "districts": {
+        "districts": 40,
+        "counted": 52,
+        "covered": 8,
+        "top": [
+          {
+            "place": "Q1879211",
+            "count": 12
+          },
+          {
+            "place": "Q1664007",
+            "count": 10
+          },
+          {
+            "place": "Q1823757",
+            "count": 10
+          },
+          {
+            "place": "Q141709182",
+            "count": 5
+          },
+          {
+            "place": "Q60838210",
+            "count": 4
+          },
+          {
+            "place": "Q514089",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q203877",
+            "distance": 5582
+          },
+          {
+            "place": "Q1249527",
+            "distance": 4098
+          },
+          {
+            "place": "Q15123345",
+            "distance": 3832
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 3,
+        "parsed": 3,
+        "allDay": 3,
+        "sundayOpen": 3
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Sportamt der Stadt Bern",
+            "count": 27
+          },
+          {
+            "name": "ParkourONE",
+            "count": 9
+          },
+          {
+            "name": "Zurich",
+            "count": 4
+          }
+        ],
+        "operated": 42
+      },
+      "freshness": {
+        "dated": 113,
+        "recent": 56,
+        "checked": 1,
+        "medianYear": 2024,
+        "oldestYear": 2019
+      },
+      "updatedAt": "2026-11-02T05:35:59.258Z"
     },
     "camp-sites": {
       "count": 4,
@@ -2388,7 +3482,36 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:45.524Z"
+      "districts": {
+        "districts": 40,
+        "counted": 2,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q678427",
+            "count": 1
+          },
+          {
+            "place": "Q1743108",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q56256706",
+            "distance": 6818
+          },
+          {
+            "place": "Q1629251",
+            "distance": 6307
+          },
+          {
+            "place": "Q1249527",
+            "distance": 6185
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:35:59.682Z"
     },
     "shelters": {
       "count": 6,
@@ -2412,7 +3535,46 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:47.440Z"
+      "districts": {
+        "districts": 40,
+        "counted": 3,
+        "covered": 0,
+        "top": [
+          {
+            "place": "Q2309813",
+            "count": 1
+          },
+          {
+            "place": "Q184483",
+            "count": 1
+          },
+          {
+            "place": "Q99437721",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q676163",
+            "distance": 6296
+          },
+          {
+            "place": "Q15123345",
+            "distance": 5859
+          },
+          {
+            "place": "Q56256706",
+            "distance": 5030
+          }
+        ]
+      },
+      "freshness": {
+        "dated": 6,
+        "recent": 2,
+        "medianYear": 2023,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:36:00.947Z"
     },
     "rest-areas": {
       "count": 1,
@@ -2430,7 +3592,27 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:48.002Z"
+      "districts": {
+        "districts": 40,
+        "counted": 0,
+        "covered": 0,
+        "top": [],
+        "farthest": [
+          {
+            "place": "Q1249527",
+            "distance": 12708
+          },
+          {
+            "place": "Q56256706",
+            "distance": 12343
+          },
+          {
+            "place": "Q1629251",
+            "distance": 12182
+          }
+        ]
+      },
+      "updatedAt": "2026-11-02T05:36:01.293Z"
     },
     "dump-stations": {
       "count": 3,
@@ -2441,7 +3623,30 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:48.483Z"
+      "districts": {
+        "districts": 40,
+        "counted": 0,
+        "covered": 0,
+        "top": [],
+        "farthest": [
+          {
+            "place": "Q203877",
+            "distance": 11015
+          },
+          {
+            "place": "Q1249527",
+            "distance": 9401
+          },
+          {
+            "place": "Q122203054",
+            "distance": 8689
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 2
+      },
+      "updatedAt": "2026-11-02T05:36:01.535Z"
     },
     "post-offices": {
       "count": 30,
@@ -2694,7 +3899,79 @@
         "stepFree": 13,
         "partlyStepFree": 2
       },
-      "updatedAt": "2026-11-01T10:49:49.003Z"
+      "districts": {
+        "districts": 40,
+        "counted": 17,
+        "covered": 11,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 2
+          },
+          {
+            "place": "Q125400280",
+            "count": 2
+          },
+          {
+            "place": "Q136327588",
+            "count": 2
+          },
+          {
+            "place": "Q203877",
+            "count": 1
+          },
+          {
+            "place": "Q678427",
+            "count": 1
+          },
+          {
+            "place": "Q1823757",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q105616000",
+            "distance": 2928
+          },
+          {
+            "place": "Q122203054",
+            "distance": 2632
+          },
+          {
+            "place": "Q130318069",
+            "distance": 2421
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 29,
+        "parsed": 28,
+        "allDay": 0,
+        "sundayOpen": 1,
+        "medianClose": 1080
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Die Post",
+            "count": 16
+          },
+          {
+            "name": "POST CH AG",
+            "count": 6
+          }
+        ],
+        "operated": 29
+      },
+      "freshness": {
+        "dated": 30,
+        "recent": 15,
+        "checked": 4,
+        "medianYear": 2024,
+        "oldestYear": 2021
+      },
+      "updatedAt": "2026-11-02T05:36:01.855Z"
     },
     "showers": {
       "count": 49,
@@ -2705,7 +3982,61 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:49.457Z"
+      "districts": {
+        "districts": 40,
+        "counted": 29,
+        "covered": 3,
+        "top": [
+          {
+            "place": "Q136327588",
+            "count": 13
+          },
+          {
+            "place": "Q906411",
+            "count": 6
+          },
+          {
+            "place": "Q678427",
+            "count": 3
+          },
+          {
+            "place": "Q67207096",
+            "count": 3
+          },
+          {
+            "place": "Q125399897",
+            "count": 3
+          },
+          {
+            "place": "Q203877",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q105616000",
+            "distance": 5692
+          },
+          {
+            "place": "Q99437651",
+            "distance": 4057
+          },
+          {
+            "place": "Q130318069",
+            "distance": 4013
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 8
+      },
+      "freshness": {
+        "dated": 49,
+        "recent": 13,
+        "medianYear": 2021,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:36:02.154Z"
     },
     "fireplaces": {
       "count": 170,
@@ -2759,7 +4090,62 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:50.802Z"
+      "districts": {
+        "districts": 40,
+        "counted": 73,
+        "covered": 11,
+        "top": [
+          {
+            "place": "Q141709182",
+            "count": 12
+          },
+          {
+            "place": "Q1743108",
+            "count": 6
+          },
+          {
+            "place": "Q99437721",
+            "count": 6
+          },
+          {
+            "place": "Q184483",
+            "count": 5
+          },
+          {
+            "place": "Q125399897",
+            "count": 5
+          },
+          {
+            "place": "Q678427",
+            "count": 4
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q1629251",
+            "distance": 1901
+          },
+          {
+            "place": "Q99437651",
+            "distance": 1713
+          },
+          {
+            "place": "Q56256706",
+            "distance": 1656
+          }
+        ]
+      },
+      "details": {
+        "customersOnly": 2
+      },
+      "freshness": {
+        "dated": 170,
+        "recent": 54,
+        "checked": 10,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:36:03.245Z"
     },
     "air-pumps": {
       "count": 0,
@@ -2890,7 +4276,68 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:53.706Z"
+      "districts": {
+        "districts": 40,
+        "counted": 1944,
+        "covered": 36,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 295
+          },
+          {
+            "place": "Q128642313",
+            "count": 167
+          },
+          {
+            "place": "Q136327588",
+            "count": 152
+          },
+          {
+            "place": "Q125399897",
+            "count": 140
+          },
+          {
+            "place": "Q514089",
+            "count": 138
+          },
+          {
+            "place": "Q678427",
+            "count": 129
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q676163",
+            "distance": 959
+          },
+          {
+            "place": "Q1249527",
+            "distance": 589
+          },
+          {
+            "place": "Q1495090",
+            "distance": 566
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Bern",
+            "count": 5
+          }
+        ],
+        "operated": 8
+      },
+      "freshness": {
+        "dated": 3111,
+        "recent": 1048,
+        "checked": 191,
+        "medianYear": 2023,
+        "oldestYear": 2009
+      },
+      "updatedAt": "2026-11-02T05:36:05.313Z"
     },
     "compressed-air": {
       "count": 0,
@@ -3127,7 +4574,74 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:52.397Z"
+      "districts": {
+        "districts": 40,
+        "counted": 26,
+        "covered": 16,
+        "top": [
+          {
+            "place": "Q1823757",
+            "count": 3
+          },
+          {
+            "place": "Q125400280",
+            "count": 3
+          },
+          {
+            "place": "Q514089",
+            "count": 2
+          },
+          {
+            "place": "Q906411",
+            "count": 2
+          },
+          {
+            "place": "Q97600544",
+            "count": 2
+          },
+          {
+            "place": "Q125399897",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q130318069",
+            "distance": 5288
+          },
+          {
+            "place": "Q203877",
+            "distance": 5049
+          },
+          {
+            "place": "Q105616000",
+            "distance": 3570
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 28,
+        "parsed": 28,
+        "allDay": 27,
+        "sundayOpen": 28
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Stadt Bern",
+            "count": 10
+          }
+        ],
+        "operated": 22
+      },
+      "freshness": {
+        "dated": 35,
+        "recent": 23,
+        "checked": 8,
+        "medianYear": 2025,
+        "oldestYear": 2018
+      },
+      "updatedAt": "2026-11-02T05:36:04.231Z"
     },
     "trash-bins": {
       "count": 1436,
@@ -3319,7 +4833,72 @@
         "stepFree": 4,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:49:55.324Z"
+      "districts": {
+        "districts": 40,
+        "counted": 887,
+        "covered": 32,
+        "top": [
+          {
+            "place": "Q1664007",
+            "count": 153
+          },
+          {
+            "place": "Q514089",
+            "count": 73
+          },
+          {
+            "place": "Q678427",
+            "count": 71
+          },
+          {
+            "place": "Q136327588",
+            "count": 70
+          },
+          {
+            "place": "Q128642313",
+            "count": 57
+          },
+          {
+            "place": "Q1823757",
+            "count": 51
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q56256706",
+            "distance": 1628
+          },
+          {
+            "place": "Q1629251",
+            "distance": 1587
+          },
+          {
+            "place": "Q1495090",
+            "distance": 720
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Robidog",
+            "count": 46
+          },
+          {
+            "name": "Bravo",
+            "count": 3
+          }
+        ],
+        "operated": 55
+      },
+      "freshness": {
+        "dated": 1436,
+        "recent": 494,
+        "checked": 145,
+        "medianYear": 2023,
+        "oldestYear": 2011
+      },
+      "updatedAt": "2026-11-02T05:36:06.436Z"
     }
   }
 }

@@ -1,9 +1,9 @@
 {
   "city": "turku",
-  "generatedAt": "2026-11-01T10:26:47.308Z",
+  "generatedAt": "2026-11-02T05:29:47.204Z",
   "categories": {
     "toilets": {
-      "count": 56,
+      "count": 57,
       "pois": [
         {
           "id": "node/9552185501",
@@ -178,7 +178,64 @@
           "lon": 22.230285
         }
       ],
-      "updatedAt": "2026-11-01T10:26:22.347Z"
+      "districts": {
+        "districts": 6,
+        "counted": 19,
+        "covered": 4,
+        "top": [
+          {
+            "place": "Q73516192",
+            "count": 8
+          },
+          {
+            "place": "Q56400192",
+            "count": 4
+          },
+          {
+            "place": "Q20736902",
+            "count": 4
+          },
+          {
+            "place": "Q11873640",
+            "count": 3
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q65241933",
+            "distance": 1803
+          },
+          {
+            "place": "Q11861205",
+            "distance": 972
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 9,
+        "parsed": 8,
+        "allDay": 2,
+        "sundayOpen": 6,
+        "medianClose": 1200
+      },
+      "details": {
+        "price": {
+          "currency": "EUR",
+          "count": 4,
+          "min": 1,
+          "max": 1.27
+        },
+        "changingTable": 5,
+        "customersOnly": 3
+      },
+      "freshness": {
+        "dated": 57,
+        "recent": 37,
+        "checked": 4,
+        "medianYear": 2025,
+        "oldestYear": 2017
+      },
+      "updatedAt": "2026-11-02T05:29:43.689Z"
     },
     "drinking-water": {
       "count": 12,
@@ -228,7 +285,45 @@
           "lon": 22.22908
         }
       ],
-      "updatedAt": "2026-11-01T10:26:24.391Z"
+      "districts": {
+        "districts": 6,
+        "counted": 10,
+        "covered": 1,
+        "top": [
+          {
+            "place": "Q20736902",
+            "count": 8
+          },
+          {
+            "place": "Q73516192",
+            "count": 2
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q65241933",
+            "distance": 3583
+          },
+          {
+            "place": "Q11873640",
+            "distance": 2397
+          },
+          {
+            "place": "Q11861205",
+            "distance": 1025
+          }
+        ]
+      },
+      "details": {
+        "bottle": 1
+      },
+      "freshness": {
+        "dated": 12,
+        "recent": 9,
+        "medianYear": 2025,
+        "oldestYear": 2023
+      },
+      "updatedAt": "2026-11-02T05:29:44.805Z"
     },
     "playgrounds": {
       "count": 632,
@@ -421,10 +516,66 @@
         "stepFree": 2,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:26:25.414Z"
+      "districts": {
+        "districts": 6,
+        "counted": 72,
+        "covered": 6,
+        "top": [
+          {
+            "place": "Q20736902",
+            "count": 17
+          },
+          {
+            "place": "Q11873640",
+            "count": 15
+          },
+          {
+            "place": "Q11861205",
+            "count": 13
+          },
+          {
+            "place": "Q73516192",
+            "count": 11
+          },
+          {
+            "place": "Q65241933",
+            "count": 9
+          },
+          {
+            "place": "Q56400192",
+            "count": 7
+          }
+        ]
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "City of Turku",
+            "count": 9
+          },
+          {
+            "name": "Turun kaupunki",
+            "count": 9
+          },
+          {
+            "name": "Kaarinan kaupunki",
+            "count": 6
+          }
+        ],
+        "operated": 28,
+        "customersOnly": 21
+      },
+      "freshness": {
+        "dated": 632,
+        "recent": 231,
+        "checked": 1,
+        "medianYear": 2024,
+        "oldestYear": 2008
+      },
+      "updatedAt": "2026-11-02T05:29:45.586Z"
     },
     "parking": {
-      "count": 3412,
+      "count": 3407,
       "pois": [
         {
           "id": "way/1207799675",
@@ -644,12 +795,77 @@
         }
       ],
       "stats": {
-        "free": 1170,
-        "paid": 310,
+        "free": 1167,
+        "paid": 314,
         "stepFree": 23,
         "partlyStepFree": 1
       },
-      "updatedAt": "2026-11-01T10:26:26.874Z"
+      "districts": {
+        "districts": 6,
+        "counted": 707,
+        "covered": 6,
+        "top": [
+          {
+            "place": "Q73516192",
+            "count": 249
+          },
+          {
+            "place": "Q56400192",
+            "count": 187
+          },
+          {
+            "place": "Q20736902",
+            "count": 155
+          },
+          {
+            "place": "Q11873640",
+            "count": 56
+          },
+          {
+            "place": "Q11861205",
+            "count": 44
+          },
+          {
+            "place": "Q65241933",
+            "count": 16
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 4,
+        "parsed": 4,
+        "allDay": 1,
+        "sundayOpen": 3,
+        "medianClose": 1140
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "City of Turku",
+            "count": 250
+          },
+          {
+            "name": "Aimo Park",
+            "count": 3
+          }
+        ],
+        "operated": 272,
+        "price": {
+          "currency": "EUR",
+          "count": 177,
+          "min": 0.6,
+          "max": 3.6
+        },
+        "customersOnly": 298
+      },
+      "freshness": {
+        "dated": 3407,
+        "recent": 1839,
+        "checked": 1,
+        "medianYear": 2024,
+        "oldestYear": 2008
+      },
+      "updatedAt": "2026-11-02T05:29:46.437Z"
     },
     "charging-stations": {
       "count": 57,
@@ -791,7 +1007,75 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:26:27.444Z"
+      "districts": {
+        "districts": 6,
+        "counted": 21,
+        "covered": 2,
+        "top": [
+          {
+            "place": "Q20736902",
+            "count": 14
+          },
+          {
+            "place": "Q56400192",
+            "count": 3
+          },
+          {
+            "place": "Q73516192",
+            "count": 3
+          },
+          {
+            "place": "Q11861205",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q11873640",
+            "distance": 1499
+          },
+          {
+            "place": "Q65241933",
+            "distance": 1236
+          },
+          {
+            "place": "Q11861205",
+            "distance": 868
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 11,
+        "parsed": 11,
+        "allDay": 11,
+        "sundayOpen": 11
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Virta",
+            "count": 9
+          },
+          {
+            "name": "K-Lataus",
+            "count": 9
+          },
+          {
+            "name": "Helen",
+            "count": 4
+          }
+        ],
+        "operated": 44,
+        "customersOnly": 8
+      },
+      "freshness": {
+        "dated": 57,
+        "recent": 48,
+        "checked": 4,
+        "medianYear": 2026,
+        "oldestYear": 2020
+      },
+      "updatedAt": "2026-11-02T05:29:46.763Z"
     },
     "gas-stations": {
       "count": 62,
@@ -1030,7 +1314,79 @@
         "stepFree": 1,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-01T10:26:28.093Z"
+      "districts": {
+        "districts": 6,
+        "counted": 6,
+        "covered": 2,
+        "top": [
+          {
+            "place": "Q20736902",
+            "count": 2
+          },
+          {
+            "place": "Q11873640",
+            "count": 1
+          },
+          {
+            "place": "Q56400192",
+            "count": 1
+          },
+          {
+            "place": "Q11861205",
+            "count": 1
+          },
+          {
+            "place": "Q73516192",
+            "count": 1
+          }
+        ],
+        "farthest": [
+          {
+            "place": "Q65241933",
+            "distance": 1614
+          },
+          {
+            "place": "Q11873640",
+            "distance": 773
+          },
+          {
+            "place": "Q20736902",
+            "distance": 730
+          }
+        ]
+      },
+      "hours": {
+        "tagged": 38,
+        "parsed": 37,
+        "allDay": 34,
+        "sundayOpen": 37,
+        "medianClose": 1230
+      },
+      "details": {
+        "operators": [
+          {
+            "name": "Neste",
+            "count": 17
+          },
+          {
+            "name": "St1",
+            "count": 15
+          },
+          {
+            "name": "ABC",
+            "count": 9
+          }
+        ],
+        "operated": 55
+      },
+      "freshness": {
+        "dated": 62,
+        "recent": 37,
+        "checked": 3,
+        "medianYear": 2026,
+        "oldestYear": 2016
+      },
+      "updatedAt": "2026-11-02T05:29:47.204Z"
     },
     "ice-cream": {
       "count": 8,

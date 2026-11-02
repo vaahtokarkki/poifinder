@@ -7,6 +7,7 @@
  * in the prerendered markup is also what a visitor sees in the sheet.
  */
 import type { LandmarkEntry } from "./landmarks";
+import type { DistrictEntry, Freshness, HoursSummary, TagDetails } from "./insights";
 
 export const PAGE_DATA_ELEMENT_ID = "__wayside_page__";
 
@@ -77,6 +78,15 @@ export type CategoryPageData = {
    * something true about — see src/seo/landmarks.ts
    */
   landmarks?: LandmarkEntry[];
+  /**
+   * What the points say once counted: districts, hours, operators and prices,
+   * how recently they were edited. Each is absent where the data has nothing
+   * to say, and the page then has no such section. See src/seo/insights.ts
+   */
+  districts?: DistrictEntry;
+  hours?: HoursSummary;
+  details?: TagDetails;
+  freshness?: Freshness;
   /**
    * Which neighbouring pages exist. Internal links are only worth anything if
    * they resolve, and only the build knows which routes cleared the threshold,

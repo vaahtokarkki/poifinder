@@ -22,6 +22,7 @@ import type { LandmarkEntry } from "../seo/landmarks";
 import { categoryHeading, categorySearchHeading, vocabFor } from "../seo/categories";
 import { formatCount } from "../seo/format";
 import LocaleLinks from "./LocaleLinks";
+import { InsightsAfterList, InsightsBeforeList } from "./InsightSections";
 import { interpolate, resolve, getLocale, ui } from "../copy";
 import type { Route } from "../seo/pageMeta";
 
@@ -139,6 +140,10 @@ const PoiPageSection: React.FC<PoiPageSectionProps> = ({ route, data, variant = 
         </section>
       )}
 
+      {/* What the points say once counted. Each section is there only when
+          this city's data supports it — see src/seo/insights.ts */}
+      <InsightsBeforeList route={route} data={data} />
+
       {listed.length > 0 && (
         <section className="info-sheet-section">
           <h2 className="info-sheet-heading">
@@ -173,6 +178,8 @@ const PoiPageSection: React.FC<PoiPageSectionProps> = ({ route, data, variant = 
           </p>
         </section>
       )}
+
+      <InsightsAfterList route={route} data={data} />
 
       {linkGroups.map((group) => (
         <section className="info-sheet-section" key={group.heading}>

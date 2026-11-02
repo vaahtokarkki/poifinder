@@ -235,6 +235,47 @@ export type UiCopy = {
     /** The meta description of a page that has the section */
     categoryDescriptionNear: string;
     /**
+     * The sections computed from every mapped point — see src/seo/insights.ts.
+     *
+     * Labels, not sentences. Each row is a short label and the city's own
+     * value, so the words a page shares with the next city's are three at a
+     * time between numbers and names. The first version wrote these as prose
+     * and pushed the drinking water median overlap from 18% to over 25%:
+     * "were added, edited or checked in the last two years" was on 145 pages.
+     * A row is shown only when its value is there, so which rows a page has is
+     * itself decided by the data.
+     *
+     * `{noun}` is the category's heading noun, `{city}` and `{cityIn}` as
+     * everywhere, `{since}` a month and year
+     */
+    insights: {
+      /** "204 of 1,157" */
+      ofTotal: string;
+      districtsHeading: string;
+      districtCount: Message;
+      districtsCovered: string;
+      districtsFarthest: string;
+      districtsNote: string;
+      hoursHeading: string;
+      hoursTagged: string;
+      hoursAllDay: string;
+      hoursMedianClose: string;
+      hoursSunday: string;
+      detailsHeading: string;
+      detailsOperators: string;
+      detailsPrice: string;
+      detailsChangingTable: string;
+      detailsCustomersOnly: string;
+      detailsBottle: string;
+      detailsSeasonal: string;
+      detailsDisused: string;
+      freshnessHeading: string;
+      freshnessRecent: string;
+      freshnessChecked: string;
+      freshnessMedian: string;
+      freshnessOldest: string;
+    };
+    /**
      * The country hub: one category across a whole country.
      *
      * `{countryIn}` means "in this country" and each deck decides how much of

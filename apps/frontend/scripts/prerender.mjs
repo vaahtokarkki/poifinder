@@ -104,6 +104,28 @@ async function main() {
       });
     };
 
+    // The districts the insight rows point at, so each can be named in the
+    // page's language. Optional like the sights: see src/seo/insights.ts
+    const neighbourhoodsFile = path.join(DATA_DIR, "..", "neighbourhoods.json");
+    const districtsByCity = existsSync(neighbourhoodsFile)
+      ? JSON.parse(await readFile(neighbourhoodsFile, "utf8")).cities ?? {}
+      : {};
+    const { districtName } = await server.ssrLoadModule("/src/seo/insights.ts");
+    /** A route's district breakdown with every district named in one locale */
+    const districtsFor = (route, locale) => {
+      if (!route.districts) return undefined;
+      const places = new Map((districtsByCity[route.city.slug] ?? []).map((d) => [d.id, d]));
+      const named = (rows = []) =>
+        rows.flatMap(({ place, ...rest }) => {
+          const district = places.get(place);
+          return district ? [{ name: districtName(district, locale), ...rest }] : [];
+        });
+      const { top, farthest, ...rest } = route.districts;
+      const entry = { ...rest, top: named(top) };
+      const far = named(farthest);
+      return entry.top.length > 0 ? { ...entry, ...(far.length > 0 ? { farthest: far } : {}) } : undefined;
+    };
+
     if (poiData.size === 0) {
       console.warn(
         "! data/poi is empty, only the map root will be prerendered.\n" +
@@ -145,6 +167,10 @@ async function main() {
           pois,
           stats: entry.stats,
           near: categorySeo.nearLandmarks ? entry.near : undefined,
+          districts: entry.districts,
+          hours: entry.hours,
+          details: entry.details,
+          freshness: entry.freshness,
           indexable,
           // The narrower question: of the pages fit to index at all, the ones
           // Google is asked for. See GOOGLE_CATEGORIES in pageMeta.ts
@@ -320,6 +346,7 @@ async function main() {
       for (const locale of meta.localesForRoute(route.city, route.categorySeo.slug)) {
         setLocale(locale);
         const landmarks = landmarksFor(route, locale);
+        const districts = districtsFor(route, locale);
         const pageData = {
           kind: "category",
           citySlug: route.city.slug,
@@ -332,6 +359,10 @@ async function main() {
             : {}),
           ...(route.stats ? { stats: route.stats } : {}),
           ...(landmarks.length > 0 ? { landmarks } : {}),
+          ...(districts ? { districts } : {}),
+          ...(route.hours ? { hours: route.hours } : {}),
+          ...(route.details ? { details: route.details } : {}),
+          ...(route.freshness ? { freshness: route.freshness } : {}),
           updatedAt: route.updatedAt,
           ...(locale === "en" ? {} : { locale }),
         };

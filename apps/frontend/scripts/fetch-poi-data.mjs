@@ -41,6 +41,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { createServer } from "vite";
+import { districtBreakdown, freshness, hoursSummary, tagDetails } from "./poi-insights.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const DATA_DIR = path.join(ROOT, "data", "poi");
@@ -161,7 +162,10 @@ function buildQuery(filters, lat, lon, radius) {
   const blocks = filters
     .map((filter) => `  nwr${filter}(around:${radius},${lat},${lon});`)
     .join("\n");
-  return `[out:json][timeout:${QUERY_TIMEOUT}];\n(\n${blocks}\n);\nout tags center;`;
+  // `meta` for the edit timestamps freshness() reads. It adds a version and a
+  // date to each element, a few per cent on the response, and the guard in
+  // apps/overpass/njs lets it through like any other output mode
+  return `[out:json][timeout:${QUERY_TIMEOUT}];\n(\n${blocks}\n);\nout meta center;`;
 }
 
 /**
@@ -683,6 +687,13 @@ async function main() {
       ? JSON.parse(await readFile(landmarksFile, "utf8")).cities ?? {}
       : {};
 
+    // Written by scripts/fetch-neighbourhoods.mjs, and optional in the same way:
+    // a city it lacks simply has no district section
+    const neighbourhoodsFile = path.join(ROOT, "data", "neighbourhoods.json");
+    const placesByCity = existsSync(neighbourhoodsFile)
+      ? JSON.parse(await readFile(neighbourhoodsFile, "utf8")).cities ?? {}
+      : {};
+
     const endpoints = SELF_HOSTED_URL ? [SELF_HOSTED_URL] : [...OVERPASS_API_CONFIG.URLS];
     if (SELF_HOSTED_URL) console.log(`Using self hosted Overpass at ${SELF_HOSTED_URL}`);
     const force = args.get("force") === "true";
@@ -860,11 +871,20 @@ async function main() {
               : [];
 
           const pois = selectPois(candidates);
+          // See scripts/poi-insights.mjs: each is undefined where the data has
+          // nothing to say, and is then left out of the file altogether
+          const insights = {
+            districts: districtBreakdown(elements, placesByCity[city.slug]),
+            hours: hoursSummary(elements),
+            details: tagDetails(elements),
+            freshness: freshness(elements),
+          };
           result[categorySeo.slug] = {
             count: elements.length,
             pois,
             stats: tagStats(elements),
             ...(near.length > 0 ? { near } : {}),
+            ...Object.fromEntries(Object.entries(insights).filter(([, value]) => value)),
             // Per category, not per city: when one query fails and the rest
             // succeed, only the ones that succeeded may claim to be current
             updatedAt: new Date().toISOString(),

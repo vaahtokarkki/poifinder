@@ -173,8 +173,9 @@ async function main() {
           freshness: entry.freshness,
           indexable,
           // The narrower question: of the pages fit to index at all, the ones
-          // Google is asked for. See GOOGLE_CATEGORIES in pageMeta.ts
-          googleIndexable: indexable && meta.isIndexableForGoogle(categorySeo.slug, pois.length),
+          // Google is asked for. See GOOGLE_PAGES in pageMeta.ts
+          googleIndexable:
+            indexable && meta.isIndexableForGoogle(city.slug, categorySeo.slug, pois.length),
           // This category's own refresh date, so a page whose query failed
           // last time does not inherit a freshness it does not have
           updatedAt: (entry.updatedAt ?? cityData.generatedAt ?? new Date().toISOString()).slice(
@@ -242,6 +243,14 @@ async function main() {
       countryHubs.has(`${locale}|${countryCode}|${categorySlug}`);
 
     /** Assemble a page from the shell: head tags in, content after #root */
+    /** The part of an hreflang cluster Google may index, or nothing when that is one page */
+    const googleCluster = (alternates) => {
+      const kept = alternates.filter(
+        ({ hreflang }) => hreflang === "x-default" || meta.GOOGLE_LOCALES.has(hreflang)
+      );
+      return kept.filter(({ hreflang }) => hreflang !== "x-default").length >= 2 ? kept : [];
+    };
+
     async function writePage({
       urlPath,
       title,
@@ -264,7 +273,14 @@ async function main() {
         // language, so it is reciprocal and it names itself. Clusters stay at
         // two or three because a city is paired only with its own language:
         // /madrid/ and /mexico-city/ are both Spanish and are not alternates
-        ...alternates.map(
+        //
+        // And only between pages Google may index. Every tree but English is
+        // `googlebot` noindex, and an alternate that says noindex contradicts
+        // the page pointing at it, so a cluster is cut to the locales in
+        // GOOGLE_LOCALES and dropped when that leaves nothing to pair. The
+        // visible links in LocaleLinks still join the trees for readers and
+        // for the engines that index them
+        ...googleCluster(alternates).map(
           ({ hreflang, href }) =>
             `<link rel="alternate" hreflang="${escapeAttr(hreflang)}" href="${escapeAttr(href)}">`
         ),
@@ -377,7 +393,7 @@ async function main() {
           jsonLd: meta.buildJsonLd(routeArg, pageData),
           pageData,
           noindex: !route.indexable,
-          googleNoindex: locale !== "en" || !route.googleIndexable,
+          googleNoindex: !meta.GOOGLE_LOCALES.has(locale) || !route.googleIndexable,
           locale,
           alternates,
         });
@@ -431,7 +447,7 @@ async function main() {
           },
           noindex: entries.length === 0,
           // A hub stays in Google only as the parent of a page Google keeps
-          googleNoindex: locale !== "en" || !googleCities.has(city.slug),
+          googleNoindex: !meta.GOOGLE_LOCALES.has(locale) || !googleCities.has(city.slug),
         });
       }
       setLocale("en");
@@ -510,7 +526,7 @@ async function main() {
           jsonLd: meta.buildCitiesJsonLd(indexedCities, citiesUpdatedAt),
           locale: code,
           alternates: meta.alternatesForCities(),
-          googleNoindex: code !== "en",
+          googleNoindex: !meta.GOOGLE_LOCALES.has(code),
           pageData: {
             kind: "cities",
             citySlugs: indexedCities.map((city) => city.slug),
@@ -535,7 +551,7 @@ async function main() {
         jsonLd: meta.buildHomeJsonLd(),
         locale: code,
         alternates: meta.alternatesForHome(),
-        googleNoindex: code !== "en",
+        googleNoindex: !meta.GOOGLE_LOCALES.has(code),
         pageData: {
           kind: "home",
           cityCount: indexedCities.length,

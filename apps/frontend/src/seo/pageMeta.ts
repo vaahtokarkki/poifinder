@@ -222,7 +222,8 @@ export const MAX_LISTED_POIS = 25;
  * template.
  *
  * So Google gets the categories that earned the clicks — five of them made 60
- * of the 85 before the drop — and only where the list is full. Everything else
+ * of the 85 before the drop — and, since November, only the pages picked in
+ * GOOGLE_PAGES below. Everything else
  * stays a real page for the people and the other engines that use it, behind
  * `googlebot` noindex rather than `robots` noindex: Applebot reads the site
  * hundreds of times a day and the iPhone visitors it sends land on exactly
@@ -236,19 +237,134 @@ export const GOOGLE_CATEGORIES: ReadonlySet<string> = new Set([
   "atms",
 ]);
 
-/** A full list: every kept page shows as many rows as a page can */
-export const MIN_LISTED_FOR_GOOGLE = MAX_LISTED_POIS;
+/**
+ * The pages Google is asked to index: a short list, picked rather than
+ * computed.
+ *
+ * GOOGLE_CATEGORIES with a full list left 401 category pages and 140 hubs in
+ * the sitemap, and by November 2026 500 URLs sat in "Crawled — currently not
+ * indexed" while Search Console showed 85 impressions in 28 days. A domain
+ * with a handful of links has not earned five hundred pages of Google's
+ * index, and asking for all of them is asking it to judge the site by the
+ * weakest. So it gets the pages people actually arrive at, and the rest stay
+ * real pages for visitors, Bing and Applebot behind `googlebot` noindex.
+ *
+ * Picked on 2026-11-02 from, in order of weight:
+ *
+ *   - Matomo landings since August, the last four weeks counted three times
+ *     over: Barcelona toilets 127 (115 recent), Paris toilets 91, Prague
+ *     drinking water 54, Valencia and Seville toilets 39 and 34
+ *   - visits of a minute or more on the page
+ *   - links from outside: Secrets of Paris to Paris toilets, romewise.com to
+ *     Rome toilets, and every page pitched in the outreach (the Credibility
+ *     Plan), so a link won later lands on a page Google may keep
+ *   - the few Google and Bing referrals left after 1 September: Warsaw
+ *     recycling, Bern toilets, Singapore toilets, Kraków
+ *   - how much the city's data has to say: points, and whether the
+ *     neighbourhood section exists (see src/seo/insights.ts)
+ *
+ * The top eighty of those plus the pitched pages, among the GOOGLE_CATEGORIES
+ * pages with at least MIN_LISTED_FOR_FLAGSHIP rows. That floor is lower than
+ * the old full list on purpose: Valencia, Seville, Venice and Milan toilets
+ * were four of the ten most visited pages on the site and none had 25 named
+ * rows, and since the insight sections a page is a lot more than its list.
+ *
+ * Grow it from Search Console, not from guesses: once most of these show as
+ * indexed, add the next fifty by the same measure.
+ */
+export const GOOGLE_PAGES: ReadonlySet<string> = new Set([
+  "amsterdam/drinking-water", "amsterdam/toilets",
+  "auckland/toilets",
+  "bangkok/toilets",
+  "barcelona/drinking-water", "barcelona/toilets",
+  "basel/drinking-water",
+  "berlin/outdoor-gyms", "berlin/recycling", "berlin/toilets",
+  "bern/drinking-water", "bern/toilets",
+  "bilbao/drinking-water", "bilbao/toilets",
+  "budapest/drinking-water", "budapest/toilets",
+  "chicago/toilets",
+  "christchurch/drinking-water",
+  "copenhagen/drinking-water", "copenhagen/toilets",
+  "dublin/drinking-water", "dublin/toilets",
+  "dusseldorf/recycling",
+  "edinburgh/toilets",
+  "florence/drinking-water", "florence/toilets",
+  "frankfurt/toilets",
+  "geneva/toilets",
+  "glasgow/recycling",
+  "hamburg/toilets",
+  "istanbul/drinking-water", "istanbul/toilets",
+  "krakow/drinking-water", "krakow/toilets",
+  "lisbon/drinking-water", "lisbon/toilets",
+  "london/toilets",
+  "los-angeles/toilets",
+  "luxembourg/recycling",
+  "lyon/toilets",
+  "madrid/drinking-water", "madrid/toilets",
+  "malaga/toilets",
+  "milan/drinking-water", "milan/toilets",
+  "montreal/drinking-water",
+  "nantes/toilets",
+  "naples/drinking-water", "naples/toilets",
+  "new-york/drinking-water", "new-york/toilets",
+  "nice/drinking-water",
+  "oslo/toilets",
+  "paris/drinking-water", "paris/toilets",
+  "perth/drinking-water",
+  "porto/drinking-water", "porto/toilets",
+  "prague/drinking-water", "prague/toilets",
+  "riga/toilets",
+  "rome/drinking-water", "rome/toilets",
+  "san-francisco/toilets",
+  "seoul/outdoor-gyms",
+  "seville/drinking-water", "seville/toilets",
+  "singapore/outdoor-gyms", "singapore/toilets",
+  "sofia/toilets",
+  "stockholm/drinking-water", "stockholm/toilets",
+  "stuttgart/recycling",
+  "tokyo/toilets",
+  "turin/drinking-water", "turin/toilets",
+  "valencia/drinking-water", "valencia/toilets",
+  "vancouver/toilets",
+  "venice/drinking-water", "venice/toilets",
+  "vienna/drinking-water", "vienna/toilets",
+  "warsaw/drinking-water", "warsaw/recycling",
+  "zagreb/atms",
+  "zurich/drinking-water",
+]);
 
-export function isIndexableForGoogle(categorySlug: string, listable: number): boolean {
-  return GOOGLE_CATEGORIES.has(categorySlug) && listable >= MIN_LISTED_FOR_GOOGLE;
+/** Named rows a flagship page needs, against MAX_LISTED_POIS for the old full list */
+export const MIN_LISTED_FOR_FLAGSHIP = 12;
+
+/**
+ * The locale trees Google is asked to index. Only English for now: the others
+ * stay out while Google decides what it thinks of the English one. Read by
+ * the prerender for every `googlebot` noindex and for hreflang, which may only
+ * name pages that are themselves indexable — an English page pointing
+ * hreflang at a German twin that says noindex is two signals contradicting
+ * each other, and Google trusts neither.
+ */
+export const GOOGLE_LOCALES: ReadonlySet<string> = new Set(["en"]);
+
+export function isIndexableForGoogle(
+  citySlug: string,
+  categorySlug: string,
+  listable: number
+): boolean {
+  return (
+    GOOGLE_CATEGORIES.has(categorySlug) &&
+    GOOGLE_PAGES.has(`${citySlug}/${categorySlug}`) &&
+    listable >= MIN_LISTED_FOR_FLAGSHIP
+  );
 }
 
 /**
- * The day the kept pages lost the template. Their content changed on that
- * date whatever the extract says, and a <lastmod> that says so is the one
+ * The day the kept pages last changed shape: 2026-09-11 when they lost the
+ * template, 2026-11-02 when they gained the insight sections. Their content
+ * changed on that date whatever the extract says, and a <lastmod> that says so is the one
  * honest reason for Google to read them again rather than trusting its copy
  */
-export const GOOGLE_CONTENT_REVISION = "2026-09-11";
+export const GOOGLE_CONTENT_REVISION = "2026-11-02";
 
 /** How many points must carry a tag before the summary says anything about it */
 const SUMMARY_TAG_FLOOR = 5;

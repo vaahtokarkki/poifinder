@@ -1,6 +1,6 @@
 {
   "city": "copenhagen",
-  "generatedAt": "2026-11-08T10:29:11.894Z",
+  "generatedAt": "2026-11-15T11:03:52.357Z",
   "categories": {
     "toilets": {
       "count": 332,
@@ -16,6 +16,7 @@
           "id": "node/9989046673",
           "lat": 55.674481,
           "lon": 12.572645,
+          "fee": "no",
           "context": "Københavns Museum"
         },
         {
@@ -119,6 +120,14 @@
           "openingHours": "10:00-17:00",
           "wheelchair": "no",
           "context": "Statens Naturhistoriske Museum"
+        },
+        {
+          "id": "node/14334400320",
+          "lat": 55.664428,
+          "lon": 12.56075,
+          "openingHours": "Mo-Su, PH 05:00-24:00",
+          "fee": "no",
+          "context": "Københavns Busterminal"
         },
         {
           "id": "way/104557260",
@@ -228,18 +237,10 @@
           "lon": 12.475724,
           "openingHours": "Mo-Su 06:00-22:00; PH off",
           "wheelchair": "yes"
-        },
-        {
-          "id": "node/281497332",
-          "name": "Naturhytten",
-          "lat": 55.633761,
-          "lon": 12.501177,
-          "wheelchair": "limited",
-          "fee": "no"
         }
       ],
       "stats": {
-        "free": 228,
+        "free": 230,
         "paid": 11,
         "stepFree": 148,
         "partlyStepFree": 15
@@ -274,7 +275,7 @@
         },
         {
           "landmark": "Q206101",
-          "within": 13,
+          "within": 12,
           "distance": 68,
           "bearing": 2,
           "poi": "node/6853759585",
@@ -307,7 +308,7 @@
         "top": [
           {
             "place": "Q12323994",
-            "count": 30
+            "count": 29
           },
           {
             "place": "Q3432228",
@@ -318,11 +319,11 @@
             "count": 13
           },
           {
-            "place": "Q30096",
-            "count": 11
+            "place": "Q6454070",
+            "count": 12
           },
           {
-            "place": "Q6454070",
+            "place": "Q30096",
             "count": 11
           },
           {
@@ -346,10 +347,10 @@
         ]
       },
       "hours": {
-        "tagged": 59,
-        "parsed": 47,
-        "allDay": 20,
-        "sundayOpen": 42,
+        "tagged": 62,
+        "parsed": 49,
+        "allDay": 21,
+        "sundayOpen": 44,
         "medianClose": 1200
       },
       "details": {
@@ -365,19 +366,19 @@
         ],
         "operated": 22,
         "changingTable": 49,
-        "customersOnly": 10
+        "customersOnly": 11
       },
       "freshness": {
         "dated": 332,
-        "recent": 141,
-        "checked": 25,
+        "recent": 148,
+        "checked": 29,
         "medianYear": 2024,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:28:35.535Z"
+      "updatedAt": "2026-11-15T11:03:06.428Z"
     },
     "drinking-water": {
-      "count": 126,
+      "count": 127,
       "pois": [
         {
           "id": "node/1778048303",
@@ -700,16 +701,16 @@
         "disused": 1
       },
       "freshness": {
-        "dated": 126,
-        "recent": 45,
+        "dated": 127,
+        "recent": 47,
         "checked": 7,
         "medianYear": 2023,
         "oldestYear": 2014
       },
-      "updatedAt": "2026-11-08T10:28:38.102Z"
+      "updatedAt": "2026-11-15T11:03:10.853Z"
     },
     "playgrounds": {
-      "count": 803,
+      "count": 813,
       "pois": [
         {
           "id": "way/133758067",
@@ -836,10 +837,10 @@
           "wheelchair": "limited"
         },
         {
-          "id": "way/27379733",
+          "id": "relation/21812563",
           "name": "Soppesøen",
-          "lat": 55.700603,
-          "lon": 12.563565
+          "lat": 55.700604,
+          "lon": 12.563571
         },
         {
           "id": "way/118566132",
@@ -901,12 +902,12 @@
       "stats": {
         "free": 3,
         "paid": 1,
-        "stepFree": 8,
+        "stepFree": 7,
         "partlyStepFree": 6
       },
       "districts": {
         "districts": 40,
-        "counted": 422,
+        "counted": 431,
         "covered": 39,
         "top": [
           {
@@ -952,16 +953,16 @@
         "customersOnly": 21
       },
       "freshness": {
-        "dated": 803,
-        "recent": 173,
+        "dated": 813,
+        "recent": 193,
         "checked": 3,
         "medianYear": 2022,
         "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:28:39.243Z"
+      "updatedAt": "2026-11-15T11:03:12.990Z"
     },
     "parking": {
-      "count": 4204,
+      "count": 4298,
       "pois": [
         {
           "id": "way/187179841",
@@ -1189,23 +1190,31 @@
         }
       ],
       "stats": {
-        "free": 419,
-        "paid": 527,
-        "stepFree": 51,
+        "free": 425,
+        "paid": 529,
+        "stepFree": 52,
         "partlyStepFree": 4
       },
       "districts": {
         "districts": 40,
-        "counted": 2538,
+        "counted": 2601,
         "covered": 40,
         "top": [
           {
             "place": "Q521187",
-            "count": 221
+            "count": 220
           },
           {
             "place": "Q1420866",
             "count": 145
+          },
+          {
+            "place": "Q12072844",
+            "count": 135
+          },
+          {
+            "place": "Q11980351",
+            "count": 116
           },
           {
             "place": "Q30096",
@@ -1214,22 +1223,14 @@
           {
             "place": "Q23753257",
             "count": 106
-          },
-          {
-            "place": "Q12072844",
-            "count": 106
-          },
-          {
-            "place": "Q6454070",
-            "count": 100
           }
         ]
       },
       "hours": {
-        "tagged": 28,
-        "parsed": 26,
-        "allDay": 18,
-        "sundayOpen": 24,
+        "tagged": 29,
+        "parsed": 27,
+        "allDay": 19,
+        "sundayOpen": 25,
         "medianClose": 1260
       },
       "details": {
@@ -1254,19 +1255,19 @@
           "min": 15,
           "max": 24
         },
-        "customersOnly": 163
+        "customersOnly": 169
       },
       "freshness": {
-        "dated": 4204,
-        "recent": 1232,
+        "dated": 4298,
+        "recent": 1409,
         "checked": 14,
         "medianYear": 2023,
-        "oldestYear": 2007
+        "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:28:40.608Z"
+      "updatedAt": "2026-11-15T11:03:15.771Z"
     },
     "charging-stations": {
-      "count": 367,
+      "count": 377,
       "pois": [
         {
           "id": "way/1492283158",
@@ -1366,7 +1367,8 @@
           "id": "node/12096002780",
           "name": "Lidl Sjælør",
           "lat": 55.657739,
-          "lon": 12.525244
+          "lon": 12.525244,
+          "fee": "yes"
         },
         {
           "id": "way/1193634659",
@@ -1481,14 +1483,14 @@
       ],
       "stats": {
         "free": 1,
-        "paid": 114,
+        "paid": 117,
         "stepFree": 1,
         "partlyStepFree": 0
       },
       "districts": {
         "districts": 40,
-        "counted": 273,
-        "covered": 34,
+        "counted": 277,
+        "covered": 35,
         "top": [
           {
             "place": "Q11998454",
@@ -1496,7 +1498,7 @@
           },
           {
             "place": "Q23753257",
-            "count": 22
+            "count": 23
           },
           {
             "place": "Q12337452",
@@ -1525,33 +1527,33 @@
             "distance": 851
           },
           {
-            "place": "Q12072844",
-            "distance": 738
+            "place": "Q12008132",
+            "distance": 597
           }
         ]
       },
       "hours": {
-        "tagged": 72,
-        "parsed": 72,
-        "allDay": 71,
-        "sundayOpen": 72
+        "tagged": 73,
+        "parsed": 73,
+        "allDay": 72,
+        "sundayOpen": 73
       },
       "details": {
         "operators": [
           {
             "name": "Clever",
-            "count": 134
+            "count": 136
           },
           {
             "name": "E.ON",
-            "count": 110
+            "count": 109
           },
           {
-            "name": "Spirii",
-            "count": 15
+            "name": "OK",
+            "count": 16
           }
         ],
-        "operated": 342,
+        "operated": 348,
         "price": {
           "currency": "DKK",
           "count": 3,
@@ -1561,22 +1563,22 @@
         "customersOnly": 3
       },
       "freshness": {
-        "dated": 367,
-        "recent": 340,
+        "dated": 377,
+        "recent": 342,
         "checked": 6,
         "medianYear": 2026,
         "oldestYear": 2016
       },
-      "updatedAt": "2026-11-08T10:28:41.313Z"
+      "updatedAt": "2026-11-15T11:03:16.792Z"
     },
     "gas-stations": {
-      "count": 101,
+      "count": 98,
       "pois": [
         {
           "id": "node/4015033679",
           "name": "Circle K",
-          "lat": 55.677773,
-          "lon": 12.561757,
+          "lat": 55.677792,
+          "lon": 12.561955,
           "openingHours": "24/7",
           "wheelchair": "no"
         },
@@ -1596,18 +1598,6 @@
           "wheelchair": "yes"
         },
         {
-          "id": "node/611353717",
-          "name": "1-2-3 Palægaragerne",
-          "lat": 55.68326,
-          "lon": 12.58901
-        },
-        {
-          "id": "node/2456887147",
-          "name": "1 2 3",
-          "lat": 55.683691,
-          "lon": 12.588693
-        },
-        {
           "id": "node/1460941005",
           "name": "Ingo",
           "lat": 55.660821,
@@ -1623,7 +1613,7 @@
         },
         {
           "id": "node/247135600",
-          "name": "Shell",
+          "name": "Shell Express",
           "lat": 55.658377,
           "lon": 12.557321
         },
@@ -1638,6 +1628,14 @@
           "name": "Uno-X",
           "lat": 55.65703,
           "lon": 12.604934,
+          "openingHours": "24/7",
+          "wheelchair": "yes"
+        },
+        {
+          "id": "node/266579237",
+          "name": "Shell",
+          "lat": 55.667873,
+          "lon": 12.51696,
           "openingHours": "24/7",
           "wheelchair": "yes"
         },
@@ -1664,12 +1662,6 @@
           "wheelchair": "yes"
         },
         {
-          "id": "node/282680178",
-          "name": "DK Benzin",
-          "lat": 55.648265,
-          "lon": 12.525994
-        },
-        {
           "id": "node/13144717384",
           "name": "Jet",
           "lat": 55.64991,
@@ -1681,14 +1673,6 @@
           "lat": 55.650595,
           "lon": 12.516377,
           "openingHours": "24/7"
-        },
-        {
-          "id": "node/7014721851",
-          "name": "Shell Express",
-          "lat": 55.716057,
-          "lon": 12.576299,
-          "openingHours": "24/7",
-          "wheelchair": "yes"
         },
         {
           "id": "node/9624012803",
@@ -1740,8 +1724,8 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 43,
-        "covered": 15,
+        "counted": 40,
+        "covered": 14,
         "top": [
           {
             "place": "Q23753257",
@@ -1756,15 +1740,15 @@
             "count": 4
           },
           {
-            "place": "Q12004503",
-            "count": 3
-          },
-          {
             "place": "Q202206",
             "count": 2
           },
           {
-            "place": "Q3045356",
+            "place": "Q12004503",
+            "count": 2
+          },
+          {
+            "place": "Q12323994",
             "count": 2
           }
         ],
@@ -1784,10 +1768,10 @@
         ]
       },
       "hours": {
-        "tagged": 57,
-        "parsed": 57,
-        "allDay": 50,
-        "sundayOpen": 57,
+        "tagged": 60,
+        "parsed": 60,
+        "allDay": 53,
+        "sundayOpen": 60,
         "medianClose": 1380
       },
       "details": {
@@ -1805,19 +1789,19 @@
             "count": 14
           }
         ],
-        "operated": 98
+        "operated": 96
       },
       "freshness": {
-        "dated": 101,
-        "recent": 65,
-        "checked": 14,
+        "dated": 98,
+        "recent": 64,
+        "checked": 15,
         "medianYear": 2025,
-        "oldestYear": 2012
+        "oldestYear": 2017
       },
-      "updatedAt": "2026-11-08T10:28:41.949Z"
+      "updatedAt": "2026-11-15T11:03:17.934Z"
     },
     "ice-cream": {
-      "count": 107,
+      "count": 106,
       "pois": [
         {
           "id": "node/8658464203",
@@ -1904,12 +1888,6 @@
           "lat": 55.683667,
           "lon": 12.569722,
           "wheelchair": "yes"
-        },
-        {
-          "id": "node/8184307405",
-          "name": "MENY Illum slagter",
-          "lat": 55.679344,
-          "lon": 12.580777
         },
         {
           "id": "node/9156274243",
@@ -2004,6 +1982,14 @@
           "name": "The Elis",
           "lat": 55.678369,
           "lon": 12.590184
+        },
+        {
+          "id": "node/8895018259",
+          "name": "Isoteket",
+          "lat": 55.688494,
+          "lon": 12.563833,
+          "openingHours": "Mo-Fr 13:00-21:00; Sa,Su 12:00-21:00",
+          "wheelchair": "no"
         }
       ],
       "stats": {
@@ -2014,7 +2000,7 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 73,
+        "counted": 72,
         "covered": 24,
         "top": [
           {
@@ -2065,16 +2051,16 @@
         "medianClose": 1320
       },
       "details": {
-        "seasonal": 15
+        "seasonal": 14
       },
       "freshness": {
-        "dated": 107,
+        "dated": 106,
         "recent": 69,
         "checked": 15,
         "medianYear": 2025,
         "oldestYear": 2016
       },
-      "updatedAt": "2026-11-08T10:28:42.686Z"
+      "updatedAt": "2026-11-15T11:03:19.094Z"
     },
     "dog-parks": {
       "count": 60,
@@ -2344,14 +2330,14 @@
       },
       "freshness": {
         "dated": 60,
-        "recent": 42,
+        "recent": 43,
         "medianYear": 2025,
         "oldestYear": 2022
       },
-      "updatedAt": "2026-11-08T10:28:43.433Z"
+      "updatedAt": "2026-11-15T11:03:19.869Z"
     },
     "picnic-spots": {
-      "count": 1170,
+      "count": 1177,
       "pois": [
         {
           "id": "way/1189309226",
@@ -2392,7 +2378,7 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 757,
+        "counted": 762,
         "covered": 36,
         "top": [
           {
@@ -2436,13 +2422,13 @@
         ]
       },
       "freshness": {
-        "dated": 1170,
-        "recent": 497,
-        "checked": 46,
+        "dated": 1177,
+        "recent": 543,
+        "checked": 51,
         "medianYear": 2024,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:28:45.075Z"
+      "updatedAt": "2026-11-15T11:03:22.136Z"
     },
     "viewpoints": {
       "count": 45,
@@ -2607,7 +2593,7 @@
         "medianYear": 2023,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:28:45.841Z"
+      "updatedAt": "2026-11-15T11:03:23.473Z"
     },
     "beaches": {
       "count": 34,
@@ -2795,10 +2781,10 @@
         "medianYear": 2024,
         "oldestYear": 2015
       },
-      "updatedAt": "2026-11-08T10:28:46.607Z"
+      "updatedAt": "2026-11-15T11:03:24.448Z"
     },
     "atms": {
-      "count": 125,
+      "count": 124,
       "pois": [
         {
           "id": "node/893967376",
@@ -2876,14 +2862,6 @@
           "openingHours": "Mo-Fr 10:00-13:00"
         },
         {
-          "id": "node/845290903",
-          "name": "Netto",
-          "lat": 55.683783,
-          "lon": 12.587007,
-          "openingHours": "Mo-Su 07:00-22:00",
-          "wheelchair": "yes"
-        },
-        {
           "id": "node/6597605786",
           "name": "Euronet",
           "lat": 55.67483,
@@ -2933,13 +2911,13 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 17,
+        "stepFree": 16,
         "partlyStepFree": 4
       },
       "districts": {
         "districts": 40,
-        "counted": 96,
-        "covered": 28,
+        "counted": 95,
+        "covered": 26,
         "top": [
           {
             "place": "Q12323994",
@@ -2982,10 +2960,10 @@
         ]
       },
       "hours": {
-        "tagged": 24,
-        "parsed": 23,
+        "tagged": 23,
+        "parsed": 22,
         "allDay": 8,
-        "sundayOpen": 11,
+        "sundayOpen": 10,
         "medianClose": 960
       },
       "details": {
@@ -2996,23 +2974,23 @@
           },
           {
             "name": "Danske Bank",
-            "count": 23
+            "count": 22
           },
           {
             "name": "Euronet",
             "count": 22
           }
         ],
-        "operated": 97
+        "operated": 96
       },
       "freshness": {
-        "dated": 125,
-        "recent": 86,
-        "checked": 42,
+        "dated": 124,
+        "recent": 81,
+        "checked": 43,
         "medianYear": 2025,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:28:47.366Z"
+      "updatedAt": "2026-11-15T11:03:25.516Z"
     },
     "post-boxes": {
       "count": 0,
@@ -3023,10 +3001,10 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-08T10:28:47.936Z"
+      "updatedAt": "2026-11-15T11:03:26.273Z"
     },
     "recycling": {
-      "count": 794,
+      "count": 816,
       "pois": [
         {
           "id": "node/11163644798",
@@ -3242,7 +3220,7 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 606,
+        "counted": 613,
         "covered": 38,
         "top": [
           {
@@ -3259,7 +3237,7 @@
           },
           {
             "place": "Q12312776",
-            "count": 44
+            "count": 45
           },
           {
             "place": "Q3432228",
@@ -3303,15 +3281,15 @@
             "count": 12
           }
         ],
-        "operated": 88
+        "operated": 89
       },
       "freshness": {
-        "dated": 794,
-        "recent": 387,
+        "dated": 816,
+        "recent": 411,
         "medianYear": 2024,
         "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:28:49.947Z"
+      "updatedAt": "2026-11-15T11:03:30.103Z"
     },
     "luggage-storage": {
       "count": 7,
@@ -3397,7 +3375,7 @@
         "medianYear": 2024,
         "oldestYear": 2023
       },
-      "updatedAt": "2026-11-08T10:28:50.446Z"
+      "updatedAt": "2026-11-15T11:03:30.807Z"
     },
     "libraries": {
       "count": 72,
@@ -3503,7 +3481,7 @@
           "name": "Københavns Universitetsbibliotek Frederiksberg",
           "lat": 55.678937,
           "lon": 12.541516,
-          "openingHours": "Sep-Jun Mo-Th 08:00-20:00; Sep-Jun Fr 08:00-18:00; Sep-Jun Sa 10:00-17:00; Jul-Aug Mo-Fr 10:00-16:00"
+          "openingHours": "Mo-Fr 10:00-16:00"
         },
         {
           "id": "node/291329053",
@@ -3666,7 +3644,7 @@
       },
       "hours": {
         "tagged": 41,
-        "parsed": 39,
+        "parsed": 40,
         "allDay": 1,
         "sundayOpen": 13,
         "medianClose": 1140
@@ -3683,15 +3661,15 @@
       },
       "freshness": {
         "dated": 72,
-        "recent": 46,
-        "checked": 6,
+        "recent": 49,
+        "checked": 7,
         "medianYear": 2025,
         "oldestYear": 2017
       },
-      "updatedAt": "2026-11-08T10:28:51.523Z"
+      "updatedAt": "2026-11-15T11:03:31.882Z"
     },
     "outdoor-gyms": {
-      "count": 101,
+      "count": 106,
       "pois": [
         {
           "id": "way/919268509",
@@ -3796,22 +3774,29 @@
         "sundayOpen": 8
       },
       "freshness": {
-        "dated": 101,
-        "recent": 58,
+        "dated": 106,
+        "recent": 65,
         "checked": 4,
         "medianYear": 2025,
         "oldestYear": 2015
       },
-      "updatedAt": "2026-11-08T10:28:53.428Z"
+      "updatedAt": "2026-11-15T11:03:33.918Z"
     },
     "camp-sites": {
-      "count": 7,
+      "count": 8,
       "pois": [
         {
           "id": "node/13090504243",
           "name": "Urban Camp Copenhagen",
           "lat": 55.65814,
           "lon": 12.550683,
+          "fee": "yes"
+        },
+        {
+          "id": "node/14288034438",
+          "name": "Camperparking.dk",
+          "lat": 55.654869,
+          "lon": 12.539716,
           "fee": "yes"
         },
         {
@@ -3847,7 +3832,7 @@
       ],
       "stats": {
         "free": 2,
-        "paid": 5,
+        "paid": 6,
         "stepFree": 1,
         "partlyStepFree": 0
       },
@@ -3880,12 +3865,12 @@
         "seasonal": 2
       },
       "freshness": {
-        "dated": 7,
-        "recent": 4,
-        "medianYear": 2024,
+        "dated": 8,
+        "recent": 5,
+        "medianYear": 2025,
         "oldestYear": 2024
       },
-      "updatedAt": "2026-11-08T10:28:54.366Z"
+      "updatedAt": "2026-11-15T11:03:34.773Z"
     },
     "shelters": {
       "count": 33,
@@ -4039,7 +4024,7 @@
         "medianYear": 2025,
         "oldestYear": 2014
       },
-      "updatedAt": "2026-11-08T10:28:57.346Z"
+      "updatedAt": "2026-11-15T11:03:37.650Z"
     },
     "rest-areas": {
       "count": 4,
@@ -4075,7 +4060,7 @@
           }
         ]
       },
-      "updatedAt": "2026-11-08T10:28:58.287Z"
+      "updatedAt": "2026-11-15T11:03:38.475Z"
     },
     "dump-stations": {
       "count": 0,
@@ -4086,18 +4071,11 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-08T10:28:58.904Z"
+      "updatedAt": "2026-11-15T11:03:38.996Z"
     },
     "post-offices": {
-      "count": 11,
+      "count": 10,
       "pois": [
-        {
-          "id": "node/11972239083",
-          "name": "GLS Pakkeshop Islands Brygge",
-          "lat": 55.669047,
-          "lon": 12.579963,
-          "openingHours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00"
-        },
         {
           "id": "node/12809567904",
           "name": "PostNord",
@@ -4157,15 +4135,11 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 10,
-        "covered": 6,
+        "counted": 9,
+        "covered": 5,
         "top": [
           {
             "place": "Q30096",
-            "count": 1
-          },
-          {
-            "place": "Q3351817",
             "count": 1
           },
           {
@@ -4182,6 +4156,10 @@
           },
           {
             "place": "Q23753257",
+            "count": 1
+          },
+          {
+            "place": "Q12072844",
             "count": 1
           }
         ],
@@ -4201,8 +4179,8 @@
         ]
       },
       "hours": {
-        "tagged": 8,
-        "parsed": 8,
+        "tagged": 7,
+        "parsed": 7,
         "allDay": 0,
         "sundayOpen": 0,
         "medianClose": 1140
@@ -4211,19 +4189,19 @@
         "operators": [
           {
             "name": "GLS",
-            "count": 5
+            "count": 4
           }
         ],
-        "operated": 9
+        "operated": 8
       },
       "freshness": {
-        "dated": 11,
+        "dated": 10,
         "recent": 9,
         "checked": 3,
         "medianYear": 2025,
         "oldestYear": 2023
       },
-      "updatedAt": "2026-11-08T10:28:59.664Z"
+      "updatedAt": "2026-11-15T11:03:39.675Z"
     },
     "showers": {
       "count": 11,
@@ -4277,10 +4255,10 @@
         "medianYear": 2024,
         "oldestYear": 2016
       },
-      "updatedAt": "2026-11-08T10:29:00.264Z"
+      "updatedAt": "2026-11-15T11:03:40.200Z"
     },
     "fireplaces": {
-      "count": 94,
+      "count": 92,
       "pois": [
         {
           "id": "way/236829737",
@@ -4359,13 +4337,13 @@
         ]
       },
       "freshness": {
-        "dated": 94,
-        "recent": 41,
+        "dated": 92,
+        "recent": 45,
         "checked": 2,
         "medianYear": 2024,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:29:02.925Z"
+      "updatedAt": "2026-11-15T11:03:43.174Z"
     },
     "air-pumps": {
       "count": 0,
@@ -4373,7 +4351,7 @@
       "updatedAt": "2026-08-17T04:02:41.599Z"
     },
     "benches": {
-      "count": 6105,
+      "count": 6152,
       "pois": [
         {
           "id": "node/6512925905",
@@ -4456,7 +4434,7 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 4622,
+        "counted": 4648,
         "covered": 39,
         "top": [
           {
@@ -4465,7 +4443,7 @@
           },
           {
             "place": "Q11980351",
-            "count": 330
+            "count": 329
           },
           {
             "place": "Q3429949",
@@ -4477,11 +4455,11 @@
           },
           {
             "place": "Q30096",
-            "count": 221
+            "count": 227
           },
           {
             "place": "Q4572827",
-            "count": 186
+            "count": 187
           }
         ],
         "farthest": [
@@ -4505,13 +4483,13 @@
         "operated": 21
       },
       "freshness": {
-        "dated": 6105,
-        "recent": 3174,
-        "checked": 108,
+        "dated": 6152,
+        "recent": 3248,
+        "checked": 116,
         "medianYear": 2025,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:29:08.842Z"
+      "updatedAt": "2026-11-15T11:03:49.140Z"
     },
     "compressed-air": {
       "count": 0,
@@ -4519,7 +4497,7 @@
       "updatedAt": "2026-08-18T03:58:03.917Z"
     },
     "bicycle-repair": {
-      "count": 57,
+      "count": 58,
       "pois": [
         {
           "id": "node/3706275796",
@@ -4631,6 +4609,12 @@
           "street": "Gothersgade"
         },
         {
+          "id": "node/14293241670",
+          "lat": 55.682017,
+          "lon": 12.551856,
+          "street": "Steenstrups Allé"
+        },
+        {
           "id": "node/13821495143",
           "lat": 55.663982,
           "lon": 12.560748,
@@ -4723,12 +4707,6 @@
           "lat": 55.714825,
           "lon": 12.559568,
           "street": "Lyngbyvej"
-        },
-        {
-          "id": "node/14141797932",
-          "lat": 55.705889,
-          "lon": 12.522974,
-          "street": "Frederikssundsvej"
         }
       ],
       "stats": {
@@ -4799,16 +4777,16 @@
         "operated": 13
       },
       "freshness": {
-        "dated": 57,
-        "recent": 24,
-        "checked": 8,
+        "dated": 58,
+        "recent": 26,
+        "checked": 9,
         "medianYear": 2023,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:29:06.486Z"
+      "updatedAt": "2026-11-15T11:03:46.380Z"
     },
     "trash-bins": {
-      "count": 2480,
+      "count": 2507,
       "pois": [
         {
           "id": "node/7726312682",
@@ -4957,7 +4935,7 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 1913,
+        "counted": 1929,
         "covered": 38,
         "top": [
           {
@@ -4966,7 +4944,7 @@
           },
           {
             "place": "Q30096",
-            "count": 96
+            "count": 102
           },
           {
             "place": "Q3432228",
@@ -4982,7 +4960,7 @@
           },
           {
             "place": "Q4572827",
-            "count": 89
+            "count": 91
           }
         ],
         "farthest": [
@@ -5014,13 +4992,13 @@
         "operated": 29
       },
       "freshness": {
-        "dated": 2480,
-        "recent": 1208,
-        "checked": 21,
+        "dated": 2507,
+        "recent": 1243,
+        "checked": 26,
         "medianYear": 2024,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:29:11.792Z"
+      "updatedAt": "2026-11-15T11:03:52.256Z"
     }
   }
 }

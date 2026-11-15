@@ -1,9 +1,9 @@
 {
   "city": "prague",
-  "generatedAt": "2026-11-08T10:33:35.965Z",
+  "generatedAt": "2026-11-15T11:09:31.955Z",
   "categories": {
     "toilets": {
-      "count": 365,
+      "count": 370,
       "pois": [
         {
           "id": "node/619170355",
@@ -78,11 +78,12 @@
         },
         {
           "id": "node/11036648978",
+          "name": "Veřejné toalety galerie Myslbek",
           "lat": 50.085852,
           "lon": 14.424936,
+          "openingHours": "Mo-Sa 09:00-20:00; Su 10:00-19:00",
           "wheelchair": "yes",
-          "fee": "yes",
-          "context": "palác Myslbek"
+          "fee": "yes"
         },
         {
           "id": "node/10582772576",
@@ -224,23 +225,22 @@
           "wheelchair": "yes"
         },
         {
+          "id": "way/321273937",
+          "name": "DBK",
+          "lat": 50.043778,
+          "lon": 14.449095
+        },
+        {
           "id": "node/5528816683",
           "name": "Cernohouska Toilets",
           "lat": 50.117483,
           "lon": 14.406488
-        },
-        {
-          "id": "way/32084197",
-          "name": "VIVO!",
-          "lat": 50.053152,
-          "lon": 14.517476,
-          "openingHours": "Mo-Fr 06:30-22:00; Sa,Su 07:00-22:00"
         }
       ],
       "stats": {
-        "free": 126,
-        "paid": 124,
-        "stepFree": 129,
+        "free": 129,
+        "paid": 125,
+        "stepFree": 131,
         "partlyStepFree": 14
       },
       "near": [
@@ -302,11 +302,11 @@
       "districts": {
         "districts": 40,
         "counted": 191,
-        "covered": 22,
+        "covered": 23,
         "top": [
           {
             "place": "Q92427867",
-            "count": 26
+            "count": 25
           },
           {
             "place": "Q128625554",
@@ -347,7 +347,7 @@
       "hours": {
         "tagged": 106,
         "parsed": 100,
-        "allDay": 24,
+        "allDay": 23,
         "sundayOpen": 98,
         "medianClose": 1260
       },
@@ -371,23 +371,23 @@
           "currency": "CZK",
           "count": 26,
           "min": 5,
-          "max": 20
+          "max": 25
         },
         "changingTable": 22,
-        "customersOnly": 55,
+        "customersOnly": 58,
         "seasonal": 1
       },
       "freshness": {
-        "dated": 365,
-        "recent": 187,
-        "checked": 28,
+        "dated": 370,
+        "recent": 197,
+        "checked": 33,
         "medianYear": 2025,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:33:01.399Z"
+      "updatedAt": "2026-11-15T11:08:38.102Z"
     },
     "drinking-water": {
-      "count": 279,
+      "count": 281,
       "pois": [
         {
           "id": "node/14139614501",
@@ -652,7 +652,7 @@
         }
       ],
       "stats": {
-        "free": 251,
+        "free": 253,
         "paid": 0,
         "stepFree": 181,
         "partlyStepFree": 35
@@ -759,10 +759,10 @@
         ]
       },
       "hours": {
-        "tagged": 227,
-        "parsed": 221,
-        "allDay": 182,
-        "sundayOpen": 220,
+        "tagged": 228,
+        "parsed": 222,
+        "allDay": 183,
+        "sundayOpen": 221,
         "medianClose": 1141
       },
       "details": {
@@ -782,20 +782,20 @@
         ],
         "operated": 29,
         "customersOnly": 18,
-        "bottle": 216,
-        "seasonal": 249
+        "bottle": 217,
+        "seasonal": 250
       },
       "freshness": {
-        "dated": 279,
-        "recent": 268,
-        "checked": 240,
+        "dated": 281,
+        "recent": 270,
+        "checked": 241,
         "medianYear": 2026,
         "oldestYear": 2019
       },
-      "updatedAt": "2026-11-08T10:33:04.253Z"
+      "updatedAt": "2026-11-15T11:08:42.399Z"
     },
     "playgrounds": {
-      "count": 1035,
+      "count": 1042,
       "pois": [
         {
           "id": "node/14092801301",
@@ -991,12 +991,12 @@
       "stats": {
         "free": 1,
         "paid": 4,
-        "stepFree": 30,
-        "partlyStepFree": 28
+        "stepFree": 32,
+        "partlyStepFree": 30
       },
       "districts": {
         "districts": 40,
-        "counted": 342,
+        "counted": 346,
         "covered": 39,
         "top": [
           {
@@ -1032,7 +1032,7 @@
         ]
       },
       "hours": {
-        "tagged": 16,
+        "tagged": 17,
         "parsed": 10,
         "allDay": 3,
         "sundayOpen": 10,
@@ -1042,7 +1042,7 @@
         "operators": [
           {
             "name": "Obec Praha",
-            "count": 16
+            "count": 18
           },
           {
             "name": "MČ Praha 10",
@@ -1053,20 +1053,20 @@
             "count": 3
           }
         ],
-        "operated": 45,
-        "customersOnly": 26
+        "operated": 46,
+        "customersOnly": 28
       },
       "freshness": {
-        "dated": 1035,
-        "recent": 443,
+        "dated": 1042,
+        "recent": 466,
         "checked": 3,
         "medianYear": 2024,
         "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:33:05.456Z"
+      "updatedAt": "2026-11-15T11:08:44.963Z"
     },
     "parking": {
-      "count": 8295,
+      "count": 8401,
       "pois": [
         {
           "id": "way/826232798",
@@ -1291,14 +1291,14 @@
         }
       ],
       "stats": {
-        "free": 2279,
-        "paid": 1728,
+        "free": 2293,
+        "paid": 1762,
         "stepFree": 54,
         "partlyStepFree": 15
       },
       "districts": {
         "districts": 40,
-        "counted": 2910,
+        "counted": 2954,
         "covered": 40,
         "top": [
           {
@@ -1307,7 +1307,7 @@
           },
           {
             "place": "Q12019028",
-            "count": 310
+            "count": 313
           },
           {
             "place": "Q1734030",
@@ -1315,7 +1315,7 @@
           },
           {
             "place": "Q128625554",
-            "count": 200
+            "count": 201
           },
           {
             "place": "Q2442419",
@@ -1323,15 +1323,15 @@
           },
           {
             "place": "Q132730876",
-            "count": 136
+            "count": 139
           }
         ]
       },
       "hours": {
-        "tagged": 394,
-        "parsed": 393,
+        "tagged": 392,
+        "parsed": 391,
         "allDay": 326,
-        "sundayOpen": 379,
+        "sundayOpen": 377,
         "medianClose": 1320
       },
       "details": {
@@ -1349,27 +1349,27 @@
             "count": 11
           }
         ],
-        "operated": 341,
+        "operated": 342,
         "price": {
           "currency": "CZK",
-          "count": 121,
+          "count": 319,
           "min": 10,
           "max": 47
         },
-        "customersOnly": 505,
+        "customersOnly": 507,
         "disused": 1
       },
       "freshness": {
-        "dated": 8295,
-        "recent": 4207,
+        "dated": 8401,
+        "recent": 4447,
         "checked": 2,
         "medianYear": 2024,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:33:07.649Z"
+      "updatedAt": "2026-11-15T11:08:48.471Z"
     },
     "charging-stations": {
-      "count": 455,
+      "count": 462,
       "pois": [
         {
           "id": "node/3245916268",
@@ -1480,16 +1480,16 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 149,
+        "counted": 156,
         "covered": 29,
         "top": [
           {
-            "place": "Q2442419",
-            "count": 15
+            "place": "Q62101868",
+            "count": 21
           },
           {
-            "place": "Q62101868",
-            "count": 14
+            "place": "Q2442419",
+            "count": 15
           },
           {
             "place": "Q11946103",
@@ -1524,16 +1524,16 @@
         ]
       },
       "hours": {
-        "tagged": 49,
-        "parsed": 48,
-        "allDay": 48,
-        "sundayOpen": 48
+        "tagged": 51,
+        "parsed": 50,
+        "allDay": 49,
+        "sundayOpen": 50
       },
       "details": {
         "operators": [
           {
             "name": "Pražská energetika",
-            "count": 299
+            "count": 300
           },
           {
             "name": "ČEZ",
@@ -1541,10 +1541,10 @@
           },
           {
             "name": "TV Nova",
-            "count": 11
+            "count": 18
           }
         ],
-        "operated": 415,
+        "operated": 422,
         "price": {
           "currency": "CZK",
           "count": 6,
@@ -1554,13 +1554,13 @@
         "customersOnly": 4
       },
       "freshness": {
-        "dated": 455,
-        "recent": 414,
-        "checked": 3,
+        "dated": 462,
+        "recent": 422,
+        "checked": 7,
         "medianYear": 2026,
         "oldestYear": 2020
       },
-      "updatedAt": "2026-11-08T10:33:08.362Z"
+      "updatedAt": "2026-11-15T11:08:49.554Z"
     },
     "gas-stations": {
       "count": 145,
@@ -1852,15 +1852,15 @@
       },
       "freshness": {
         "dated": 145,
-        "recent": 75,
-        "checked": 7,
-        "medianYear": 2024,
+        "recent": 78,
+        "checked": 9,
+        "medianYear": 2025,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:33:09.087Z"
+      "updatedAt": "2026-11-15T11:08:50.706Z"
     },
     "ice-cream": {
-      "count": 60,
+      "count": 61,
       "pois": [
         {
           "id": "way/825356419",
@@ -1868,7 +1868,7 @@
           "lat": 50.074831,
           "lon": 14.436794,
           "address": "náměstí Míru",
-          "openingHours": "Mo-Fr 7:00-20:00; Sa 9:00-20:00; Su 10:00-20:00"
+          "openingHours": "Mo-Fr 07:00-20:00; Sa 09:00-20:00; Su 10:00-20:00"
         },
         {
           "id": "node/7147952158",
@@ -2059,7 +2059,8 @@
           "lat": 50.084774,
           "lon": 14.376022,
           "address": "Bělohorská 1390/50",
-          "openingHours": "Mo-Su 11:00-20:00"
+          "openingHours": "Mo-Su 11:00-20:00",
+          "wheelchair": "yes"
         },
         {
           "id": "node/5612300940",
@@ -2083,7 +2084,7 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 2,
+        "stepFree": 3,
         "partlyStepFree": 5
       },
       "districts": {
@@ -2143,13 +2144,13 @@
         "seasonal": 1
       },
       "freshness": {
-        "dated": 60,
-        "recent": 34,
+        "dated": 61,
+        "recent": 35,
         "checked": 5,
         "medianYear": 2025,
         "oldestYear": 2012
       },
-      "updatedAt": "2026-11-08T10:33:09.903Z"
+      "updatedAt": "2026-11-15T11:08:52.107Z"
     },
     "dog-parks": {
       "count": 49,
@@ -2279,7 +2280,7 @@
           },
           {
             "place": "Q62101868",
-            "distance": 2431
+            "distance": 2432
           },
           {
             "place": "Q12019028",
@@ -2293,13 +2294,13 @@
       "freshness": {
         "dated": 49,
         "recent": 28,
-        "medianYear": 2025,
+        "medianYear": 2026,
         "oldestYear": 2018
       },
-      "updatedAt": "2026-11-08T10:33:10.631Z"
+      "updatedAt": "2026-11-15T11:08:53.153Z"
     },
     "picnic-spots": {
-      "count": 280,
+      "count": 289,
       "pois": [
         {
           "id": "node/8556808728",
@@ -2340,8 +2341,8 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 101,
-        "covered": 19,
+        "counted": 107,
+        "covered": 20,
         "top": [
           {
             "place": "Q132797341",
@@ -2370,30 +2371,30 @@
         ],
         "farthest": [
           {
-            "place": "Q138306837",
-            "distance": 1509
-          },
-          {
-            "place": "Q135671538",
-            "distance": 1365
-          },
-          {
             "place": "Q10861149",
             "distance": 1335
+          },
+          {
+            "place": "Q64985846",
+            "distance": 1266
+          },
+          {
+            "place": "Q64985940",
+            "distance": 1236
           }
         ]
       },
       "freshness": {
-        "dated": 280,
-        "recent": 140,
-        "checked": 13,
-        "medianYear": 2024,
+        "dated": 289,
+        "recent": 162,
+        "checked": 14,
+        "medianYear": 2025,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:33:12.267Z"
+      "updatedAt": "2026-11-15T11:08:55.527Z"
     },
     "viewpoints": {
-      "count": 256,
+      "count": 258,
       "pois": [
         {
           "id": "node/6483803187",
@@ -2539,8 +2540,10 @@
         {
           "id": "node/2772119402",
           "name": "Vávrova vyhlídka",
-          "lat": 50.04244,
-          "lon": 14.413713
+          "lat": 50.042441,
+          "lon": 14.413716,
+          "openingHours": "24/7",
+          "fee": "no"
         },
         {
           "id": "node/13405299725",
@@ -2602,14 +2605,14 @@
         }
       ],
       "stats": {
-        "free": 8,
+        "free": 9,
         "paid": 7,
         "stepFree": 12,
         "partlyStepFree": 2
       },
       "districts": {
         "districts": 40,
-        "counted": 147,
+        "counted": 148,
         "covered": 19,
         "top": [
           {
@@ -2618,7 +2621,7 @@
           },
           {
             "place": "Q1734030",
-            "count": 17
+            "count": 18
           },
           {
             "place": "Q40094123",
@@ -2653,10 +2656,10 @@
         ]
       },
       "hours": {
-        "tagged": 9,
-        "parsed": 4,
-        "allDay": 0,
-        "sundayOpen": 4,
+        "tagged": 10,
+        "parsed": 5,
+        "allDay": 1,
+        "sundayOpen": 5,
         "medianClose": 1320
       },
       "details": {
@@ -2667,16 +2670,16 @@
           }
         ],
         "operated": 6,
-        "customersOnly": 1
+        "customersOnly": 2
       },
       "freshness": {
-        "dated": 256,
-        "recent": 52,
+        "dated": 258,
+        "recent": 57,
         "checked": 1,
         "medianYear": 2021,
         "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:33:13.608Z"
+      "updatedAt": "2026-11-15T11:08:57.169Z"
     },
     "beaches": {
       "count": 6,
@@ -2740,10 +2743,10 @@
         "medianYear": 2024,
         "oldestYear": 2021
       },
-      "updatedAt": "2026-11-08T10:33:14.435Z"
+      "updatedAt": "2026-11-15T11:08:58.435Z"
     },
     "atms": {
-      "count": 783,
+      "count": 780,
       "pois": [
         {
           "id": "node/3930699833",
@@ -2791,13 +2794,6 @@
           "openingHours": "Mo,We,Th 09:00-17:00; Tu 09:00-18:00; Fr 09:00-17:00"
         },
         {
-          "id": "node/10929238596",
-          "name": "BITCOINMAT.sk",
-          "lat": 50.072419,
-          "lon": 14.435037,
-          "openingHours": "Mo-Fr 11:30-24:00; Sa-Su 12:00-24:00"
-        },
-        {
           "id": "node/9113475142",
           "name": "Euronet",
           "lat": 50.075287,
@@ -2821,18 +2817,6 @@
           "wheelchair": "no"
         },
         {
-          "id": "node/13852824926",
-          "name": "ATM Point",
-          "lat": 50.080588,
-          "lon": 14.443028
-        },
-        {
-          "id": "node/3347435035",
-          "name": "UniCredit Bank",
-          "lat": 50.07948,
-          "lon": 14.429521
-        },
-        {
           "id": "node/860465477",
           "name": "Fio banka",
           "lat": 50.075661,
@@ -2842,11 +2826,10 @@
           "wheelchair": "yes"
         },
         {
-          "id": "node/12984260181",
-          "name": "Kvakomat Bitcoin ATM",
-          "lat": 50.077841,
-          "lon": 14.42479,
-          "openingHours": "Mo-Su 09:00-21:00"
+          "id": "node/4752753832",
+          "name": "UniCredit Bank",
+          "lat": 50.083253,
+          "lon": 14.434293
         },
         {
           "id": "node/3104085027",
@@ -2857,31 +2840,10 @@
           "openingHours": "Mo-Fr 09:00-19:00"
         },
         {
-          "id": "node/1252116713",
-          "name": "Citibank",
-          "lat": 50.085082,
-          "lon": 14.445298
-        },
-        {
-          "id": "node/6945979971",
-          "name": "Fio",
-          "lat": 50.06377,
-          "lon": 14.441776,
-          "openingHours": "24/7"
-        },
-        {
           "id": "node/3470882761",
           "name": "Travelex",
           "lat": 50.083767,
           "lon": 14.423666
-        },
-        {
-          "id": "node/13954686260",
-          "name": "Bitomat Bitcoin ATM",
-          "lat": 50.084281,
-          "lon": 14.423471,
-          "openingHours": "Mo-Fr 06:00-20:00; Sa 07:00-18:00; Su 08:00-19:00",
-          "wheelchair": "no"
         },
         {
           "id": "node/3512173733",
@@ -2891,12 +2853,6 @@
           "openingHours": "Mo-Su 10:00-20:00"
         },
         {
-          "id": "node/11160513690",
-          "name": "Unicredit ATM",
-          "lat": 50.085401,
-          "lon": 14.421315
-        },
-        {
           "id": "node/4796981143",
           "name": "Alfa Prague",
           "lat": 50.089201,
@@ -2904,25 +2860,6 @@
           "address": "náměstí Republiky 1078/1",
           "openingHours": "Mo-Su 09:00-21:00",
           "wheelchair": "no"
-        },
-        {
-          "id": "node/9062507332",
-          "name": "MONETA Bankomat",
-          "lat": 50.077653,
-          "lon": 14.461431,
-          "openingHours": "24/7"
-        },
-        {
-          "id": "node/11160518219",
-          "name": "Euronet ATM",
-          "lat": 50.086506,
-          "lon": 14.420646
-        },
-        {
-          "id": "node/11160514258",
-          "name": "Oberbank ATM",
-          "lat": 50.091462,
-          "lon": 14.427848
         },
         {
           "id": "node/11160510434",
@@ -2937,13 +2874,6 @@
           "lon": 14.406437
         },
         {
-          "id": "node/5507975182",
-          "name": "mBank",
-          "lat": 50.09485,
-          "lon": 14.450195,
-          "wheelchair": "yes"
-        },
-        {
           "id": "node/11633855656",
           "name": "Bitcoinmat",
           "lat": 50.067947,
@@ -2955,17 +2885,75 @@
           "name": "Partners Banka",
           "lat": 50.098139,
           "lon": 14.43345
+        },
+        {
+          "id": "node/305847983",
+          "name": "OK Point",
+          "lat": 50.088502,
+          "lon": 14.468622
+        },
+        {
+          "id": "node/295168426",
+          "name": "Pražský hrad",
+          "lat": 50.090489,
+          "lon": 14.399558,
+          "openingHours": "Mo-Su 09:00-17:00",
+          "wheelchair": "no"
+        },
+        {
+          "id": "node/1428686641",
+          "name": "Wüstenrot stavební spořitelna",
+          "lat": 50.103262,
+          "lon": 14.398035
+        },
+        {
+          "id": "node/360656973",
+          "name": "Kooperativa",
+          "lat": 50.083784,
+          "lon": 14.370429,
+          "address": "Bělohorská 245/71",
+          "wheelchair": "no"
+        },
+        {
+          "id": "node/11629857151",
+          "name": "Coinmat",
+          "lat": 50.026254,
+          "lon": 14.432345,
+          "openingHours": "Mo-Su 06:00-22:00"
+        },
+        {
+          "id": "node/4672011650",
+          "name": "Fio, Sokolovská",
+          "lat": 50.110189,
+          "lon": 14.497938,
+          "address": "Sokolovská 352/215",
+          "openingHours": "Mo-Th 08:30-18:00; Fr 08:30-17:00"
+        },
+        {
+          "id": "node/1272903713",
+          "name": "Praha 52",
+          "lat": 50.034422,
+          "lon": 14.376508,
+          "address": "Tilleho náměstí 792/2",
+          "openingHours": "Mo-Fr 08:00-19:00; Sa 09:00-13:00",
+          "wheelchair": "yes"
+        },
+        {
+          "id": "node/3472633638",
+          "name": "Pharro",
+          "lat": 50.05221,
+          "lon": 14.538706
         }
       ],
       "stats": {
         "free": 0,
         "paid": 3,
-        "stepFree": 104,
+        "stepFree": 107,
         "partlyStepFree": 10
       },
       "districts": {
         "districts": 40,
-        "counted": 461,
+        "counted": 458,
         "covered": 22,
         "top": [
           {
@@ -3009,9 +2997,9 @@
         ]
       },
       "hours": {
-        "tagged": 358,
-        "parsed": 347,
-        "allDay": 177,
+        "tagged": 359,
+        "parsed": 348,
+        "allDay": 178,
         "sundayOpen": 259,
         "medianClose": 1140
       },
@@ -3019,7 +3007,7 @@
         "operators": [
           {
             "name": "Euronet",
-            "count": 201
+            "count": 200
           },
           {
             "name": "Česká spořitelna",
@@ -3027,24 +3015,24 @@
           },
           {
             "name": "ČSOB",
-            "count": 71
+            "count": 72
           }
         ],
-        "operated": 749,
+        "operated": 750,
         "customersOnly": 2,
         "disused": 1
       },
       "freshness": {
-        "dated": 783,
-        "recent": 552,
-        "checked": 233,
-        "medianYear": 2025,
+        "dated": 780,
+        "recent": 576,
+        "checked": 245,
+        "medianYear": 2026,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:33:15.384Z"
+      "updatedAt": "2026-11-15T11:08:59.823Z"
     },
     "post-boxes": {
-      "count": 496,
+      "count": 493,
       "pois": [
         {
           "id": "node/3292070786",
@@ -3230,12 +3218,12 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 1,
+        "stepFree": 2,
         "partlyStepFree": 0
       },
       "districts": {
         "districts": 40,
-        "counted": 192,
+        "counted": 193,
         "covered": 33,
         "top": [
           {
@@ -3252,15 +3240,15 @@
           },
           {
             "place": "Q12019028",
-            "count": 10
+            "count": 13
           },
           {
             "place": "Q1734030",
             "count": 9
           },
           {
-            "place": "Q128625554",
-            "count": 9
+            "place": "Q40094123",
+            "count": 7
           }
         ],
         "farthest": [
@@ -3282,22 +3270,22 @@
         "operators": [
           {
             "name": "Česká pošta, s.p.",
-            "count": 494
+            "count": 491
           }
         ],
-        "operated": 494
+        "operated": 491
       },
       "freshness": {
-        "dated": 496,
-        "recent": 326,
-        "checked": 18,
+        "dated": 493,
+        "recent": 332,
+        "checked": 19,
         "medianYear": 2025,
         "oldestYear": 2024
       },
-      "updatedAt": "2026-11-08T10:33:16.872Z"
+      "updatedAt": "2026-11-15T11:09:02.076Z"
     },
     "recycling": {
-      "count": 2575,
+      "count": 2603,
       "pois": [
         {
           "id": "node/2919876683",
@@ -3502,12 +3490,12 @@
       "stats": {
         "free": 0,
         "paid": 0,
-        "stepFree": 26,
-        "partlyStepFree": 88
+        "stepFree": 27,
+        "partlyStepFree": 102
       },
       "districts": {
         "districts": 40,
-        "counted": 828,
+        "counted": 842,
         "covered": 40,
         "top": [
           {
@@ -3520,15 +3508,15 @@
           },
           {
             "place": "Q808825",
-            "count": 40
+            "count": 41
+          },
+          {
+            "place": "Q132730876",
+            "count": 38
           },
           {
             "place": "Q65006932",
             "count": 38
-          },
-          {
-            "place": "Q132730876",
-            "count": 37
           },
           {
             "place": "Q378120",
@@ -3537,17 +3525,17 @@
         ]
       },
       "hours": {
-        "tagged": 197,
-        "parsed": 187,
-        "allDay": 173,
-        "sundayOpen": 176,
+        "tagged": 212,
+        "parsed": 202,
+        "allDay": 188,
+        "sundayOpen": 191,
         "medianClose": 1020
       },
       "details": {
         "operators": [
           {
             "name": "KlokTex",
-            "count": 60
+            "count": 63
           },
           {
             "name": "Pražské služby",
@@ -3555,23 +3543,23 @@
           },
           {
             "name": "Potex",
-            "count": 21
+            "count": 22
           }
         ],
-        "operated": 175,
+        "operated": 179,
         "seasonal": 1
       },
       "freshness": {
-        "dated": 2575,
-        "recent": 1188,
-        "checked": 75,
+        "dated": 2603,
+        "recent": 1261,
+        "checked": 79,
         "medianYear": 2024,
-        "oldestYear": 2011
+        "oldestYear": 2013
       },
-      "updatedAt": "2026-11-08T10:33:18.964Z"
+      "updatedAt": "2026-11-15T11:09:05.973Z"
     },
     "luggage-storage": {
-      "count": 10,
+      "count": 12,
       "pois": [
         {
           "id": "node/4891911789",
@@ -3583,13 +3571,13 @@
       ],
       "stats": {
         "free": 0,
-        "paid": 5,
+        "paid": 6,
         "stepFree": 0,
         "partlyStepFree": 0
       },
       "districts": {
         "districts": 40,
-        "counted": 5,
+        "counted": 7,
         "covered": 3,
         "top": [
           {
@@ -3605,35 +3593,50 @@
             "count": 1
           },
           {
+            "place": "Q11876948",
+            "count": 1
+          },
+          {
+            "place": "Q132730876",
+            "count": 1
+          },
+          {
             "place": "Q92427867",
             "count": 1
           }
         ],
         "farthest": [
           {
-            "place": "Q64985940",
-            "distance": 7097
+            "place": "Q136687948",
+            "distance": 5744
           },
           {
-            "place": "Q59846279",
-            "distance": 6919
+            "place": "Q3490548",
+            "distance": 5549
           },
           {
-            "place": "Q64985846",
-            "distance": 6849
+            "place": "Q11946103",
+            "distance": 4995
           }
         ]
       },
+      "hours": {
+        "tagged": 4,
+        "parsed": 4,
+        "allDay": 1,
+        "sundayOpen": 4,
+        "medianClose": 1320
+      },
       "freshness": {
-        "dated": 10,
-        "recent": 6,
+        "dated": 12,
+        "recent": 8,
         "medianYear": 2026,
         "oldestYear": 2023
       },
-      "updatedAt": "2026-11-08T10:33:19.525Z"
+      "updatedAt": "2026-11-15T11:09:06.886Z"
     },
     "libraries": {
-      "count": 141,
+      "count": 142,
       "pois": [
         {
           "id": "node/3398286886",
@@ -3678,6 +3681,13 @@
           "lon": 14.450032,
           "address": "Korunní 2160/68",
           "openingHours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00"
+        },
+        {
+          "id": "node/296535453",
+          "name": "Matematický ústav AV ČR, Knihovna",
+          "lat": 50.077374,
+          "lon": 14.425585,
+          "address": "Žitná 609/25"
         },
         {
           "id": "node/2162576759",
@@ -3769,7 +3779,7 @@
           "lat": 50.065738,
           "lon": 14.424786,
           "address": "Ostrčilovo náměstí 518/1",
-          "openingHours": "Tu, Fr 09:00-16:00; We-Th 12:00-19:00; Mo 13:00-19:00",
+          "openingHours": "Mo 13:00-19:00; Tu,Fr 09:00-13:30,14:00-16:00; We,Sa-Su off; Th 12:00-13:30,14:00-19:00",
           "wheelchair": "yes"
         },
         {
@@ -3857,14 +3867,6 @@
           "lat": 50.088912,
           "lon": 14.416156,
           "openingHours": "Mo-Th 09:00-20:00; Fr 09:00-18:00"
-        },
-        {
-          "id": "node/11921665204",
-          "name": "Knihovna Ústavu filosofie a religionistiky",
-          "lat": 50.088745,
-          "lon": 14.415903,
-          "openingHours": "Mo-Th 10:00-19:00; Fr 10:00-16:00",
-          "wheelchair": "yes"
         }
       ],
       "stats": {
@@ -3875,7 +3877,7 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 67,
+        "counted": 68,
         "covered": 14,
         "top": [
           {
@@ -3888,7 +3890,7 @@
           },
           {
             "place": "Q753219",
-            "count": 6
+            "count": 7
           },
           {
             "place": "Q92427867",
@@ -3920,7 +3922,7 @@
       },
       "hours": {
         "tagged": 71,
-        "parsed": 54,
+        "parsed": 55,
         "allDay": 6,
         "sundayOpen": 13,
         "medianClose": 1140
@@ -3943,16 +3945,16 @@
         "operated": 58
       },
       "freshness": {
-        "dated": 141,
-        "recent": 97,
-        "checked": 29,
+        "dated": 142,
+        "recent": 100,
+        "checked": 31,
         "medianYear": 2025,
         "oldestYear": 2011
       },
-      "updatedAt": "2026-11-08T10:33:20.267Z"
+      "updatedAt": "2026-11-15T11:09:08.385Z"
     },
     "outdoor-gyms": {
-      "count": 210,
+      "count": 214,
       "pois": [
         {
           "id": "way/1423352318",
@@ -4014,7 +4016,7 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 75,
+        "counted": 76,
         "covered": 22,
         "top": [
           {
@@ -4026,6 +4028,10 @@
             "count": 6
           },
           {
+            "place": "Q65006932",
+            "count": 5
+          },
+          {
             "place": "Q3490548",
             "count": 4
           },
@@ -4035,10 +4041,6 @@
           },
           {
             "place": "Q12024224",
-            "count": 4
-          },
-          {
-            "place": "Q19602250",
             "count": 4
           }
         ],
@@ -4067,16 +4069,16 @@
         "customersOnly": 1
       },
       "freshness": {
-        "dated": 210,
-        "recent": 96,
-        "checked": 26,
+        "dated": 214,
+        "recent": 101,
+        "checked": 27,
         "medianYear": 2024,
         "oldestYear": 2017
       },
-      "updatedAt": "2026-11-08T10:33:21.684Z"
+      "updatedAt": "2026-11-15T11:09:10.549Z"
     },
     "camp-sites": {
-      "count": 16,
+      "count": 15,
       "pois": [
         {
           "id": "way/337435408",
@@ -4099,12 +4101,6 @@
           "lat": 50.092214,
           "lon": 14.473042,
           "wheelchair": "limited"
-        },
-        {
-          "id": "node/14203335201",
-          "name": "Prag",
-          "lat": 50.105928,
-          "lon": 14.442535
         },
         {
           "id": "way/627518567",
@@ -4230,15 +4226,15 @@
         "medianClose": 1320
       },
       "freshness": {
-        "dated": 16,
-        "recent": 12,
+        "dated": 15,
+        "recent": 11,
         "medianYear": 2026,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:33:22.403Z"
+      "updatedAt": "2026-11-15T11:09:11.786Z"
     },
     "shelters": {
-      "count": 51,
+      "count": 52,
       "pois": [
         {
           "id": "node/3206002655",
@@ -4299,13 +4295,9 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 14,
+        "counted": 13,
         "covered": 3,
         "top": [
-          {
-            "place": "Q11876948",
-            "count": 2
-          },
           {
             "place": "Q19602250",
             "count": 2
@@ -4325,6 +4317,10 @@
           {
             "place": "Q2982861",
             "count": 1
+          },
+          {
+            "place": "Q808825",
+            "count": 1
           }
         ],
         "farthest": [
@@ -4343,13 +4339,13 @@
         ]
       },
       "freshness": {
-        "dated": 51,
-        "recent": 17,
+        "dated": 52,
+        "recent": 20,
         "checked": 1,
-        "medianYear": 2022,
+        "medianYear": 2023,
         "oldestYear": 2015
       },
-      "updatedAt": "2026-11-08T10:33:24.885Z"
+      "updatedAt": "2026-11-15T11:09:16.154Z"
     },
     "rest-areas": {
       "count": 5,
@@ -4391,7 +4387,7 @@
         "medianYear": 2024,
         "oldestYear": 2023
       },
-      "updatedAt": "2026-11-08T10:33:25.606Z"
+      "updatedAt": "2026-11-15T11:09:17.288Z"
     },
     "dump-stations": {
       "count": 0,
@@ -4402,7 +4398,7 @@
         "stepFree": 0,
         "partlyStepFree": 0
       },
-      "updatedAt": "2026-11-08T10:33:26.146Z"
+      "updatedAt": "2026-11-15T11:09:17.893Z"
     },
     "post-offices": {
       "count": 53,
@@ -4437,7 +4433,8 @@
           "name": "DHL Express",
           "lat": 50.08425,
           "lon": 14.428572,
-          "openingHours": "Mo-Fr 09:00-18:30; Sa 09:00-15:00"
+          "openingHours": "Mo-Fr 09:00-18:30; Sa 09:00-15:00",
+          "wheelchair": "no"
         },
         {
           "id": "node/422868964",
@@ -4737,7 +4734,7 @@
         "medianYear": 2026,
         "oldestYear": 2022
       },
-      "updatedAt": "2026-11-08T10:33:26.906Z"
+      "updatedAt": "2026-11-15T11:09:18.875Z"
     },
     "showers": {
       "count": 16,
@@ -4778,7 +4775,7 @@
         ]
       },
       "details": {
-        "customersOnly": 10,
+        "customersOnly": 11,
         "seasonal": 4
       },
       "freshness": {
@@ -4787,7 +4784,7 @@
         "medianYear": 2023,
         "oldestYear": 2020
       },
-      "updatedAt": "2026-11-08T10:33:27.584Z"
+      "updatedAt": "2026-11-15T11:09:19.536Z"
     },
     "fireplaces": {
       "count": 73,
@@ -4853,7 +4850,7 @@
         "medianYear": 2024,
         "oldestYear": 2011
       },
-      "updatedAt": "2026-11-08T10:33:29.524Z"
+      "updatedAt": "2026-11-15T11:09:22.315Z"
     },
     "air-pumps": {
       "count": 0,
@@ -4861,7 +4858,7 @@
       "updatedAt": "2026-08-17T04:02:59.715Z"
     },
     "benches": {
-      "count": 13861,
+      "count": 14118,
       "pois": [
         {
           "id": "node/8240946933",
@@ -4992,24 +4989,24 @@
       },
       "districts": {
         "districts": 40,
-        "counted": 6043,
+        "counted": 6196,
         "covered": 40,
         "top": [
           {
             "place": "Q92427867",
-            "count": 668
+            "count": 675
           },
           {
             "place": "Q132797341",
-            "count": 460
+            "count": 473
           },
           {
             "place": "Q128625554",
-            "count": 398
+            "count": 402
           },
           {
             "place": "Q19602250",
-            "count": 330
+            "count": 344
           },
           {
             "place": "Q2982861",
@@ -5033,13 +5030,13 @@
         "seasonal": 8
       },
       "freshness": {
-        "dated": 13861,
-        "recent": 6253,
-        "checked": 1006,
+        "dated": 14118,
+        "recent": 6576,
+        "checked": 1076,
         "medianYear": 2024,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:33:33.997Z"
+      "updatedAt": "2026-11-15T11:09:28.561Z"
     },
     "compressed-air": {
       "count": 0,
@@ -5047,7 +5044,7 @@
       "updatedAt": "2026-08-18T03:58:06.780Z"
     },
     "bicycle-repair": {
-      "count": 35,
+      "count": 36,
       "pois": [
         {
           "id": "node/7209260409",
@@ -5096,8 +5093,8 @@
         },
         {
           "id": "node/11991572440",
-          "lat": 50.080863,
-          "lon": 14.485458,
+          "lat": 50.080855,
+          "lon": 14.485447,
           "openingHours": "24/7",
           "fee": "no",
           "street": "Nad Vodovodem"
@@ -5135,6 +5132,12 @@
           "lat": 50.057331,
           "lon": 14.512173,
           "street": "Švehlova"
+        },
+        {
+          "id": "node/14304673032",
+          "lat": 50.036069,
+          "lon": 14.387138,
+          "street": "Geologická"
         },
         {
           "id": "node/10975128450",
@@ -5183,16 +5186,20 @@
         }
       ],
       "stats": {
-        "free": 21,
-        "paid": 0,
+        "free": 20,
+        "paid": 1,
         "stepFree": 0,
         "partlyStepFree": 0
       },
       "districts": {
         "districts": 40,
-        "counted": 13,
+        "counted": 14,
         "covered": 7,
         "top": [
+          {
+            "place": "Q808825",
+            "count": 2
+          },
           {
             "place": "Q65006932",
             "count": 2
@@ -5203,10 +5210,6 @@
           },
           {
             "place": "Q1734030",
-            "count": 1
-          },
-          {
-            "place": "Q808825",
             "count": 1
           },
           {
@@ -5246,19 +5249,20 @@
             "count": 4
           }
         ],
-        "operated": 5
+        "operated": 6,
+        "customersOnly": 2
       },
       "freshness": {
-        "dated": 35,
-        "recent": 13,
+        "dated": 36,
+        "recent": 16,
         "checked": 7,
         "medianYear": 2024,
         "oldestYear": 2013
       },
-      "updatedAt": "2026-11-08T10:33:31.965Z"
+      "updatedAt": "2026-11-15T11:09:25.258Z"
     },
     "trash-bins": {
-      "count": 4898,
+      "count": 5030,
       "pois": [
         {
           "id": "node/12009097393",
@@ -5444,12 +5448,12 @@
       "stats": {
         "free": 1,
         "paid": 0,
-        "stepFree": 1,
+        "stepFree": 2,
         "partlyStepFree": 1
       },
       "districts": {
         "districts": 40,
-        "counted": 2015,
+        "counted": 2088,
         "covered": 39,
         "top": [
           {
@@ -5462,19 +5466,19 @@
           },
           {
             "place": "Q128625554",
-            "count": 173
+            "count": 179
           },
           {
             "place": "Q378120",
-            "count": 148
+            "count": 153
           },
           {
             "place": "Q65006932",
-            "count": 128
+            "count": 132
           },
           {
             "place": "Q1734030",
-            "count": 115
+            "count": 117
           }
         ],
         "farthest": [
@@ -5494,13 +5498,13 @@
         "operated": 12
       },
       "freshness": {
-        "dated": 4898,
-        "recent": 3178,
-        "checked": 353,
+        "dated": 5030,
+        "recent": 3326,
+        "checked": 375,
         "medianYear": 2025,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:33:35.862Z"
+      "updatedAt": "2026-11-15T11:09:31.852Z"
     }
   }
 }

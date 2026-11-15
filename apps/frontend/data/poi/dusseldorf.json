@@ -1,6 +1,6 @@
 {
   "city": "dusseldorf",
-  "generatedAt": "2026-11-08T10:41:57.279Z",
+  "generatedAt": "2026-11-15T11:19:46.234Z",
   "categories": {
     "toilets": {
       "count": 238,
@@ -272,12 +272,12 @@
       },
       "freshness": {
         "dated": 238,
-        "recent": 126,
+        "recent": 125,
         "checked": 53,
         "medianYear": 2025,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:41:22.510Z"
+      "updatedAt": "2026-11-15T11:19:03.749Z"
     },
     "drinking-water": {
       "count": 64,
@@ -540,12 +540,12 @@
       },
       "freshness": {
         "dated": 64,
-        "recent": 33,
-        "checked": 5,
+        "recent": 31,
+        "checked": 4,
         "medianYear": 2024,
         "oldestYear": 2019
       },
-      "updatedAt": "2026-11-08T10:41:25.650Z"
+      "updatedAt": "2026-11-15T11:19:07.058Z"
     },
     "playgrounds": {
       "count": 797,
@@ -673,6 +673,12 @@
           "wheelchair": "yes"
         },
         {
+          "id": "way/146786438",
+          "name": "Kinderspielplatz Hansaplatz",
+          "lat": 51.246807,
+          "lon": 6.802619
+        },
+        {
           "id": "way/144987485",
           "name": "Spielplatz - Standort 9763",
           "lat": 51.232287,
@@ -734,13 +740,6 @@
           "name": "Südpark vor dem Deich",
           "lat": 51.19813,
           "lon": 6.809577
-        },
-        {
-          "id": "way/492736000",
-          "name": "Abenteuerspielplatz Mörsenbroich",
-          "lat": 51.256147,
-          "lon": 6.812271,
-          "openingHours": "13:00-20:00"
         }
       ],
       "stats": {
@@ -787,24 +786,24 @@
           },
           {
             "name": "Landeshauptstadt Düsseldorf",
-            "count": 33
+            "count": 34
           },
           {
             "name": "Stadt Düsseldorf - Garten-, Friedhofs- und Forstamt",
             "count": 8
           }
         ],
-        "operated": 145,
+        "operated": 146,
         "customersOnly": 19
       },
       "freshness": {
         "dated": 797,
-        "recent": 235,
+        "recent": 236,
         "checked": 15,
         "medianYear": 2022,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:41:26.867Z"
+      "updatedAt": "2026-11-15T11:19:08.920Z"
     },
     "parking": {
       "count": 3244,
@@ -1063,13 +1062,13 @@
       ],
       "stats": {
         "free": 1110,
-        "paid": 265,
+        "paid": 264,
         "stepFree": 165,
         "partlyStepFree": 48
       },
       "districts": {
         "districts": 5,
-        "counted": 345,
+        "counted": 347,
         "covered": 5,
         "top": [
           {
@@ -1078,7 +1077,7 @@
           },
           {
             "place": "Q16499914",
-            "count": 136
+            "count": 138
           },
           {
             "place": "Q1272301",
@@ -1115,7 +1114,7 @@
         "operated": 211,
         "price": {
           "currency": "EUR",
-          "count": 23,
+          "count": 24,
           "min": 1,
           "max": 8.5
         },
@@ -1123,15 +1122,15 @@
       },
       "freshness": {
         "dated": 3244,
-        "recent": 1328,
+        "recent": 1326,
         "checked": 13,
         "medianYear": 2024,
         "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:41:28.629Z"
+      "updatedAt": "2026-11-15T11:19:11.323Z"
     },
     "charging-stations": {
-      "count": 505,
+      "count": 506,
       "pois": [
         {
           "id": "node/10047834920",
@@ -1346,7 +1345,7 @@
       ],
       "stats": {
         "free": 16,
-        "paid": 244,
+        "paid": 245,
         "stepFree": 4,
         "partlyStepFree": 3
       },
@@ -1386,7 +1385,7 @@
         "operators": [
           {
             "name": "Stadtwerke Düsseldorf",
-            "count": 239
+            "count": 240
           },
           {
             "name": "Stadtwerke Neuss",
@@ -1397,17 +1396,17 @@
             "count": 11
           }
         ],
-        "operated": 443,
+        "operated": 444,
         "customersOnly": 17
       },
       "freshness": {
-        "dated": 505,
-        "recent": 391,
+        "dated": 506,
+        "recent": 392,
         "checked": 30,
         "medianYear": 2025,
         "oldestYear": 2015
       },
-      "updatedAt": "2026-11-08T10:41:29.427Z"
+      "updatedAt": "2026-11-15T11:19:12.708Z"
     },
     "gas-stations": {
       "count": 84,
@@ -1445,6 +1444,14 @@
           "address": "Kruppstraße 55",
           "openingHours": "Mo-Su,PH 00:00-24:00",
           "wheelchair": "yes"
+        },
+        {
+          "id": "node/250219770",
+          "name": "SVG-Tankstelle",
+          "lat": 51.22029,
+          "lon": 6.806139,
+          "address": "Albertstraße 31",
+          "openingHours": "Mo-Fr 06:00-20:00; Sa 06:00-18:00; PH Su off"
         },
         {
           "id": "node/1342558112",
@@ -1639,14 +1646,6 @@
           "lat": 51.231553,
           "lon": 6.687031,
           "address": "Bataverstraße 93"
-        },
-        {
-          "id": "way/95409684",
-          "name": "Orlen",
-          "lat": 51.184472,
-          "lon": 6.719359,
-          "address": "Kölner Straße 270",
-          "openingHours": "Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 08:00-22:00"
         }
       ],
       "stats": {
@@ -1711,12 +1710,12 @@
       },
       "freshness": {
         "dated": 84,
-        "recent": 48,
-        "checked": 11,
+        "recent": 47,
+        "checked": 12,
         "medianYear": 2025,
         "oldestYear": 2015
       },
-      "updatedAt": "2026-11-08T10:41:30.248Z"
+      "updatedAt": "2026-11-15T11:19:13.835Z"
     },
     "ice-cream": {
       "count": 81,
@@ -2003,7 +2002,7 @@
         "medianYear": 2025,
         "oldestYear": 2012
       },
-      "updatedAt": "2026-11-08T10:41:31.187Z"
+      "updatedAt": "2026-11-15T11:19:15.194Z"
     },
     "dog-parks": {
       "count": 36,
@@ -2073,7 +2072,7 @@
         "medianYear": 2023,
         "oldestYear": 2014
       },
-      "updatedAt": "2026-11-08T10:41:31.832Z"
+      "updatedAt": "2026-11-15T11:19:15.874Z"
     },
     "picnic-spots": {
       "count": 189,
@@ -2140,7 +2139,7 @@
         "medianYear": 2024,
         "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:41:33.566Z"
+      "updatedAt": "2026-11-15T11:19:17.855Z"
     },
     "viewpoints": {
       "count": 41,
@@ -2253,7 +2252,7 @@
         "medianYear": 2022,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:41:34.603Z"
+      "updatedAt": "2026-11-15T11:19:19.087Z"
     },
     "beaches": {
       "count": 30,
@@ -2302,7 +2301,7 @@
         "medianYear": 2024,
         "oldestYear": 2019
       },
-      "updatedAt": "2026-11-08T10:41:35.343Z"
+      "updatedAt": "2026-11-15T11:19:19.964Z"
     },
     "atms": {
       "count": 175,
@@ -2611,7 +2610,7 @@
         "medianYear": 2025,
         "oldestYear": 2011
       },
-      "updatedAt": "2026-11-08T10:41:36.269Z"
+      "updatedAt": "2026-11-15T11:19:20.932Z"
     },
     "post-boxes": {
       "count": 424,
@@ -2853,15 +2852,15 @@
       },
       "freshness": {
         "dated": 424,
-        "recent": 201,
+        "recent": 205,
         "checked": 19,
         "medianYear": 2024,
         "oldestYear": 2016
       },
-      "updatedAt": "2026-11-08T10:41:37.982Z"
+      "updatedAt": "2026-11-15T11:19:22.902Z"
     },
     "recycling": {
-      "count": 1213,
+      "count": 1218,
       "pois": [
         {
           "id": "way/126404827",
@@ -3096,7 +3095,7 @@
         "operators": [
           {
             "name": "AWISTA",
-            "count": 346
+            "count": 353
           },
           {
             "name": "Malteser",
@@ -3107,16 +3106,16 @@
             "count": 13
           }
         ],
-        "operated": 438
+        "operated": 446
       },
       "freshness": {
-        "dated": 1213,
-        "recent": 762,
-        "checked": 43,
+        "dated": 1218,
+        "recent": 770,
+        "checked": 42,
         "medianYear": 2025,
         "oldestYear": 2008
       },
-      "updatedAt": "2026-11-08T10:41:40.312Z"
+      "updatedAt": "2026-11-15T11:19:26.000Z"
     },
     "luggage-storage": {
       "count": 2,
@@ -3152,7 +3151,7 @@
           }
         ]
       },
-      "updatedAt": "2026-11-08T10:41:40.876Z"
+      "updatedAt": "2026-11-15T11:19:26.768Z"
     },
     "libraries": {
       "count": 75,
@@ -3203,7 +3202,8 @@
           "lon": 6.77302,
           "address": "Bilker Straße 12-14",
           "openingHours": "Tu-Su 11:00-17:00; Sa 13:00-17:00",
-          "wheelchair": "no"
+          "wheelchair": "no",
+          "fee": "yes"
         },
         {
           "id": "node/13851626877",
@@ -3396,7 +3396,7 @@
       ],
       "stats": {
         "free": 2,
-        "paid": 0,
+        "paid": 1,
         "stepFree": 22,
         "partlyStepFree": 5
       },
@@ -3449,12 +3449,12 @@
       },
       "freshness": {
         "dated": 75,
-        "recent": 48,
+        "recent": 49,
         "checked": 15,
         "medianYear": 2025,
         "oldestYear": 2011
       },
-      "updatedAt": "2026-11-08T10:41:41.728Z"
+      "updatedAt": "2026-11-15T11:19:27.965Z"
     },
     "outdoor-gyms": {
       "count": 49,
@@ -3518,7 +3518,7 @@
         "medianYear": 2025,
         "oldestYear": 2017
       },
-      "updatedAt": "2026-11-08T10:41:43.154Z"
+      "updatedAt": "2026-11-15T11:19:29.311Z"
     },
     "camp-sites": {
       "count": 3,
@@ -3572,7 +3572,7 @@
           }
         ]
       },
-      "updatedAt": "2026-11-08T10:41:43.985Z"
+      "updatedAt": "2026-11-15T11:19:30.154Z"
     },
     "shelters": {
       "count": 57,
@@ -3661,7 +3661,7 @@
         "medianYear": 2020,
         "oldestYear": 2011
       },
-      "updatedAt": "2026-11-08T10:41:46.768Z"
+      "updatedAt": "2026-11-15T11:19:33.014Z"
     },
     "rest-areas": {
       "count": 1,
@@ -3699,7 +3699,7 @@
           }
         ]
       },
-      "updatedAt": "2026-11-08T10:41:47.406Z"
+      "updatedAt": "2026-11-15T11:19:33.860Z"
     },
     "dump-stations": {
       "count": 1,
@@ -3730,7 +3730,7 @@
           }
         ]
       },
-      "updatedAt": "2026-11-08T10:41:47.866Z"
+      "updatedAt": "2026-11-15T11:19:34.386Z"
     },
     "post-offices": {
       "count": 58,
@@ -4050,7 +4050,7 @@
         "medianYear": 2025,
         "oldestYear": 2013
       },
-      "updatedAt": "2026-11-08T10:41:48.527Z"
+      "updatedAt": "2026-11-15T11:19:35.054Z"
     },
     "showers": {
       "count": 19,
@@ -4095,7 +4095,7 @@
         "medianYear": 2021,
         "oldestYear": 2017
       },
-      "updatedAt": "2026-11-08T10:41:49.106Z"
+      "updatedAt": "2026-11-15T11:19:35.578Z"
     },
     "fireplaces": {
       "count": 17,
@@ -4133,7 +4133,7 @@
         "medianYear": 2025,
         "oldestYear": 2020
       },
-      "updatedAt": "2026-11-08T10:41:50.636Z"
+      "updatedAt": "2026-11-15T11:19:37.654Z"
     },
     "air-pumps": {
       "count": 0,
@@ -4141,7 +4141,7 @@
       "updatedAt": "2026-08-17T04:03:33.843Z"
     },
     "benches": {
-      "count": 5130,
+      "count": 5135,
       "pois": [
         {
           "id": "node/11687804769",
@@ -4297,13 +4297,13 @@
         "operated": 182
       },
       "freshness": {
-        "dated": 5130,
-        "recent": 1954,
-        "checked": 266,
+        "dated": 5135,
+        "recent": 1964,
+        "checked": 269,
         "medianYear": 2024,
         "oldestYear": 2009
       },
-      "updatedAt": "2026-11-08T10:41:55.040Z"
+      "updatedAt": "2026-11-15T11:19:43.441Z"
     },
     "compressed-air": {
       "count": 4,
@@ -4583,10 +4583,10 @@
         "medianYear": 2025,
         "oldestYear": 2015
       },
-      "updatedAt": "2026-11-08T10:41:53.318Z"
+      "updatedAt": "2026-11-15T11:19:40.890Z"
     },
     "trash-bins": {
-      "count": 3379,
+      "count": 3396,
       "pois": [
         {
           "id": "node/5054820276",
@@ -4725,7 +4725,7 @@
       },
       "districts": {
         "districts": 5,
-        "counted": 326,
+        "counted": 328,
         "covered": 5,
         "top": [
           {
@@ -4734,7 +4734,7 @@
           },
           {
             "place": "Q16499914",
-            "count": 88
+            "count": 90
           },
           {
             "place": "Q1272301",
@@ -4764,13 +4764,13 @@
         "operated": 75
       },
       "freshness": {
-        "dated": 3379,
-        "recent": 1139,
-        "checked": 214,
+        "dated": 3396,
+        "recent": 1149,
+        "checked": 212,
         "medianYear": 2024,
         "oldestYear": 2010
       },
-      "updatedAt": "2026-11-08T10:41:57.178Z"
+      "updatedAt": "2026-11-15T11:19:46.133Z"
     }
   }
 }
